@@ -770,10 +770,10 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "No Private Room \u00b7 Hotel Bars / Paid Suite HQ",
-        "mini": "Bars \u00b7 Paid Suite HQ",
-        "short_card": "Standard 2-queen rooms have no living room. Hang at rooftop/courtyard bars or add 1 Suite HQ (+~$55/pp).",
-        "how_it_works": "Standard Double Queen rooms are strictly for sleeping \u2014 no kitchen, no shared living room. Groups either use NOPSI's built-in public spaces (Above the Grid rooftop bar, Henry's Gin Yard courtyard, Public Service lobby bar) OR add 1 dedicated Hospitality/King Suite (~$55/pp extra across 12\u201318) with a parlor area as your private cooler & pre-game HQ."
+        "badge": "Hotel Bars \u00b7 Optional Suite HQ (800\u20131,100 sq ft)",
+        "mini": "Optional Suite HQ",
+        "short_card": "Standard 2-queen rooms are sleep-only. Hang at rooftop/courtyard bars or add a Corner (800+ sq ft) or Power Suite (1,100 sq ft + terrace).",
+        "how_it_works": "Standard Double Queen rooms are strictly for sleeping (no built-in shared lounge or kitchen). For common space you have two clean options: hang at NOPSI's public bars (Above the Grid rooftop, Henry's Gin Yard courtyard, lobby bar) OR upgrade 1 room to a Corner Deluxe King Suite (800+ sq ft w/ separate living area) or the flagship 1,100 sq ft Power Suite (living room, 6-seat dining table, wrap-around private rooftop terrace, connects to a second room)."
       }
     },
     {
@@ -897,10 +897,10 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "No Private Room \u00b7 Lobby Bars / Paid Suite HQ",
-        "mini": "Bars \u00b7 Paid Suite HQ",
-        "short_card": "Compact rooms have no living room. Hang at buzzy lobby bar/Three Keys/Alto or add 1 Loft Suite (+~$50/pp).",
-        "how_it_works": "Standard rooms are too compact to fit more than 3\u20134 guys at once. The Barnett compensates with the best public hangouts of any hotel here (big buzzing lobby lounge, Three Keys music room, Alto rooftop, Seaworthy next door) \u2014 if you want private coolers/pre-games, book 1 large Loft/Penthouse Suite (+~$50/pp split) as group HQ."
+        "badge": "Lobby Bars \u00b7 Optional Loft Suite HQ (650\u2013750 sq ft)",
+        "mini": "Optional Loft HQ",
+        "short_card": "Standard rooms are compact. Hang at lobby bar / Three Keys / Alto rooftop, or add the 750 sq ft Bi-Level Suite (living room, wet bar & terrace).",
+        "how_it_works": "Standard rooms are compact and sleep-only. The Barnett offsets that with the strongest public hangout energy of any hotel here (big buzzing lobby lounge, Three Keys music room, Alto rooftop, Seaworthy next door) \u2014 and if you want a private HQ for coolers and pre-games, add the 750 sq ft Bi-Level Suite with Terrace (downstairs living room + kitchen/wet bar + private outdoor terrace, sleeping loft upstairs) or a 650 sq ft Suite."
       }
     },
     {
@@ -1024,10 +1024,10 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "No Private Room \u00b7 Hotel Bar / Paid Suite HQ",
-        "mini": "Bars \u00b7 Paid Suite HQ",
-        "short_card": "Standard 2-queen rooms have no lounge. Meet at lobby/Carousel Bar or upgrade 1 Suite HQ (+~$70/pp).",
-        "how_it_works": "Classic luxury hotel rooms with zero kitchen or communal living space. Great if you'd rather step straight out onto Royal St or grab drinks in the grand lobby/Carousel Bar (note: Carousel Bar itself only has 25 seats). For private group pre-games, add 1 Luxury or Literary Suite (+~$70/pp split) \u2014 keep hallway noise respectful."
+        "badge": "Hotel Bars \u00b7 Optional Parlor Suite HQ (610\u20131,450 sq ft)",
+        "mini": "Optional Parlor HQ",
+        "short_card": "Standard 2-queen rooms are sleep-only. Meet at grand lobby/Carousel Bar or add a Literary Suite (610 sq ft) or 1,000\u20131,450 sq ft suite w/ wet bar.",
+        "how_it_works": "Standard 2-queen rooms have no kitchen or group living space. You can gather in the grand lobby/Carousel Bar (note: Carousel Bar itself only has 25 seats) or upgrade 1 room into a private parlor HQ: Literary Suites (~610 sq ft w/ separate parlor) or one of three 1,000+ sq ft grand suites \u2014 topped by the 1,450 sq ft F.J. Monteleone Suite with grand parlor and wet bar (keep hallway noise respectful for traditional hotel guests)."
       }
     },
     {
@@ -1151,10 +1151,10 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "Shared Courtyards \u00b7 Parlor Suite HQ",
-        "mini": "Courtyards \u00b7 Parlor HQ",
-        "short_card": "Lush shared brick courtyards + Ice House Bar on-site; book 1\u20132 Parlor Suites for an indoor lounge.",
-        "how_it_works": "No full private house kitchen, but Hotel Provincial's shaded brick courtyards and wrought-iron balconies sit right outside your doors alongside the on-site Ice House Bar \u2014 easy for 12\u201318 guys to grab morning coffee or pre-dinner drinks outside. Add 1\u20132 Courtyard Parlor Suites (with wet bar & seating area) if you want an indoor AC hangout room."
+        "badge": "Shared Courtyards \u00b7 Optional Parlor Suite",
+        "mini": "Courtyards \u00b7 Parlor",
+        "short_card": "Shaded historic brick courtyards + on-site Ice House Bar outside your rooms; Luxury Suites add a cozy separate parlor + balcony.",
+        "how_it_works": "Standard rooms are historic boutique rooms without a full kitchen, but Hotel Provincial's shaded brick courtyards and wrought-iron balconies sit right outside your doors beside the on-site Ice House Bar \u2014 great for morning coffee or pre-dinner drinks together. For an indoor hangout room, add 1\u20132 Luxury Suites (separate parlor sitting area + private balcony, cozier historic footprint ~250\u2013350+ sq ft)."
       }
     },
     {
