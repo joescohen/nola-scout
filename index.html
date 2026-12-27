@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>NOLA Scout — New Orleans Bachelor Party Research Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-row1">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+        </span>
+        <span class="brand-title">NOLA Scout</span>
+        <span class="brand-sub">Aug / Sep 2027 · Thu–Sun Research Hub</span>
+      </div>
+
+      <div class="global-controls">
+        <label class="anchor-select-wrap" title="Selecting a Home Base recalculates walk/Uber times across all Day, Eat & Night cards">
+          <span class="anchor-label">
+            <svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+            Home Base
+          </span>
+          <select id="baseSelect" class="anchor-select" aria-label="Select Home Base"></select>
+        </label>
+
+        <div class="hc-group" role="group" aria-label="Group size">
+          <button type="button" class="hc-btn" data-hc="12">12 guys</button>
+          <button type="button" class="hc-btn" data-hc="15">15 guys</button>
+          <button type="button" class="hc-btn" data-hc="18">18 guys</button>
+        </div>
+
+        <div class="top-actions">
+          <button type="button" class="btn-chip" id="btnWeights" aria-expanded="false" title="Adjust category scoring weights">
+            <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+            Weights
+          </button>
+          <button type="button" class="btn-chip" id="btnTray" aria-expanded="false">
+            <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Weekend Tray <span class="badge-count num" id="trayBadge">0</span>
+          </button>
+          <button type="button" class="btn-chip" id="btnShare" title="Copy shareable URL with your current base, headcount, shortlist & tray">
+            <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Share
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-row2">
+      <nav class="tabs" role="tablist" aria-label="Research categories" id="tabBar"></nav>
+
+      <div class="filter-bar">
+        <button type="button" class="pill-filter" id="fltFits">Fits <span id="fltFitsNum">12</span></button>
+        <button type="button" class="pill-filter" id="fltWalk">Walkable</button>
+        <button type="button" class="pill-filter" id="fltShort">In / Maybe</button>
+        <select id="clusterSelect" class="filter-select" aria-label="Filter by neighborhood"></select>
+        <select id="sortSelect" class="filter-select" aria-label="Sort cards">
+          <option value="score">Sort: Rubric Score</option>
+          <option value="dist">Sort: Closest to Base</option>
+          <option value="price">Sort: Lowest $/pp</option>
+        </select>
+        <input id="searchInput" class="search-in" type="search" placeholder="Search spots..." aria-label="Search spots" />
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="split">
+      <section class="listpane" aria-label="Research cards">
+        <div class="list-meta">
+          <div class="list-summary" id="listSummary">Loading research dossier...</div>
+          <div class="base-banner" id="baseBanner"></div>
+        </div>
+        <div class="grid" id="cardGrid"></div>
+      </section>
+
+      <aside class="mappane" id="mapPane" aria-label="Interactive New Orleans map">
+        <div class="map-shell">
+          <button type="button" class="map-close" id="mapClose" aria-label="Close map">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+          <div class="map-overlay-top">
+            <label class="map-pill">
+              <input type="checkbox" id="chkAllPins" />
+              Show all categories on map
+            </label>
+            <button type="button" class="map-pill" id="btnRecenter">Recenter on Base</button>
+          </div>
+          <div id="map"></div>
+        </div>
+        <div class="map-legend">
+          <div class="legend-items">
+            <span class="leg-dot"><span class="leg-swatch" style="background:#174a3a"></span>Home Base / In</span>
+            <span class="leg-dot"><span class="leg-swatch" style="background:#9e6216"></span>Maybe</span>
+            <span class="leg-dot"><span class="leg-swatch" style="background:#2e3431"></span>Unrated</span>
+            <span class="leg-dot"><span class="leg-swatch" style="background:transparent;border:1.5px dashed #174a3a"></span>10m / 20m walk rings</span>
+          </div>
+          <span>Click any pin to inspect dossier</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <button type="button" class="mapfab" id="mapFab" aria-label="Toggle map view">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+    <span id="mapFabLbl">Map</span>
+  </button>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Slide-over Detail Dossier -->
+  <div class="sheet" id="dossierSheet" role="dialog" aria-modal="true" aria-labelledby="dossierTitle">
+    <div class="sheet-head">
+      <div>
+        <h2 id="dossierTitle"></h2>
+        <p id="dossierSub"></p>
+      </div>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Close dossier">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="dossierBody"></div>
+  </div>
+
+  <!-- Collapsed-by-Default Weights Drawer -->
+  <div class="sheet narrow" id="weightsSheet" role="dialog" aria-modal="true" aria-labelledby="weightsTitle">
+    <div class="sheet-head">
+      <div>
+        <h2 id="weightsTitle">Category Rubric Weights</h2>
+        <p id="weightsSub">Adjust ranking priorities without altering verified facts.</p>
+      </div>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Close weights">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="weightsBody"></div>
+  </div>
+
+  <!-- Weekend Tray Drawer -->
+  <div class="sheet narrow" id="traySheet" role="dialog" aria-modal="true" aria-labelledby="trayTitle">
+    <div class="sheet-head">
+      <div>
+        <h2 id="trayTitle">Thu–Sun Weekend Tray</h2>
+        <p>Assemble slots & test whether the weekend breaks at 12, 15, or 18 guys.</p>
+      </div>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Close weekend tray">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="trayBody"></div>
+  </div>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo gallery lightbox">
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-bar">
+      <button type="button" class="lb-btn" id="lbPrev">Prev</button>
+      <span id="lbCount" class="num">1 / 1</span>
+      <button type="button" class="lb-btn" id="lbNext">Next</button>
+      <button type="button" class="lb-btn" id="lbClose">Close</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/places.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
