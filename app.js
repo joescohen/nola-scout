@@ -77,6 +77,7 @@
     hc: DATA.meta.default_headcount,
     fltFits: false,
     fltWalk: false,
+    fltCommon: false,
     fltShort: false,
     cluster: "all",
     sort: "score",
@@ -219,6 +220,10 @@
       if (state.fltWalk && p.tab !== "stay") {
         const r = getRoute(p);
         if (!r || (r.mode !== "walk" && r.mode !== "walk_or_ride")) return false;
+      }
+      if (state.fltCommon && p.tab === "stay") {
+        const tier = p.common_space_info?.tier;
+        if (tier !== "private_all" && tier !== "split_units") return false;
       }
       if (q) {
         const hay = `${p.name} ${p.subtitle} ${p.neighborhood} ${p.cluster} ${p.social_pulse?.summary || ""}`.toLowerCase();
@@ -455,6 +460,7 @@
       state.fltFits,
       state.fltShort,
       state.fltWalk && !stay,
+      state.fltCommon && stay,
       state.cluster !== "all",
       state.q.trim() !== "",
       state.sort !== "score" && !(state.sort === "dist" && stay),
@@ -496,8 +502,8 @@
 
     const quick = document.getElementById("quickToggle");
     const stay = state.tab === "stay";
-    const on = stay ? state.fltFits : state.fltWalk;
-    quick.textContent = stay ? `Fits ${state.hc}` : "Walkable";
+    const on = stay ? state.fltCommon : state.fltWalk;
+    quick.textContent = stay ? "Private lounge" : "Walkable";
     quick.classList.toggle("active", on);
     quick.setAttribute("aria-pressed", on);
     renderDock();
@@ -571,6 +577,7 @@
       const stay = p.tab === "stay";
       const price = getPrice(p);
       const meta = [p.cluster, stay ? `${price} (3 nights)` : price, stay ? "" : metaDistance(p)].filter(Boolean).join(" · ");
+      const cs = stay ? p.common_space_info : null;
       const topPro = p.pros?.[0]?.text || "";
       const topCatch = p.catches?.[0]?.text || "";
       const n = p.photos?.length || 0;
@@ -585,6 +592,7 @@
             <span class="card-score num" title="Rubric score">${svgIcon("star", 12)} ${computeScore(p)}</span>
           </div>
           <p class="card-meta num">${esc(meta)}</p>
+          ${cs ? `<div class="card-cs"><span class="cs-pill cs-${esc(cs.tier)}">${esc(cs.badge)}</span><span class="card-cs-desc">${esc(cs.short_card)}</span></div>` : ""}
           ${topPro ? `<p class="card-pro"><strong>Pro:</strong> ${esc(topPro)}</p>` : ""}
           ${topCatch ? `<p class="card-catch"><strong>Catch:</strong> ${esc(topCatch)}</p>` : ""}
         </div>
@@ -624,7 +632,7 @@
                 <span class="base-fits">${[12, 15, 18].map((n) => {
                   const s = getFit(p, n).status;
                   return `<span class="mini fit-${s} ${n === state.hc ? "cur" : ""}">${n} ${s === "works" ? "fits" : s === "breaks" ? "breaks" : "conditional"}</span>`;
-                }).join("")}</span>
+                }).join("")}${p.common_space_info ? `<span class="mini cs-${esc(p.common_space_info.tier)}">${esc(p.common_space_info.mini)}</span>` : ""}</span>
               </span>
               <span class="base-check">${p.id === state.baseId ? svgIcon("check", 18) : ""}</span>
             </button>`).join("")}
@@ -660,7 +668,7 @@
     document.getElementById("filterChips").innerHTML = `
       <div><div class="sec-lbl">Show</div><div class="chips">
         ${chip('data-flt="fltFits"', `Fits ${state.hc}`, state.fltFits)}
-        ${stay ? "" : chip('data-flt="fltWalk"', "Walkable only", state.fltWalk)}
+        ${stay ? chip('data-flt="fltCommon"', "Private common space", state.fltCommon) : chip('data-flt="fltWalk"', "Walkable only", state.fltWalk)}
         ${chip('data-flt="fltShort"', "In / Maybe only", state.fltShort)}
       </div></div>
       <div><div class="sec-lbl">Area</div><div class="chips">
@@ -687,7 +695,7 @@
   }
 
   function resetFilters() {
-    Object.assign(state, { fltFits: false, fltWalk: false, fltShort: false, cluster: "all", sort: "score", q: "" });
+    Object.assign(state, { fltFits: false, fltWalk: false, fltCommon: false, fltShort: false, cluster: "all", sort: "score", q: "" });
     renderAll();
     if (state.activeSheet === "filter") renderFilter();
   }
@@ -850,6 +858,14 @@
           ${photos.length > 1 ? `<div class="gal-thumbs">${photos.map((src, i) =>
             `<button type="button" class="gal-thumb ${i === idx ? "active" : ""}" data-gal-idx="${i}" aria-label="Show photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy" /></button>`).join("")}</div>` : ""}
         </div>` : ""}
+
+      ${p.common_space_info ? `<section>
+        <div class="sec-lbl">Common space for all 12–18 guys</div>
+        <div class="cs-dossier-box tier-${esc(p.common_space_info.tier)}">
+          <span class="cs-pill cs-${esc(p.common_space_info.tier)}">${esc(p.common_space_info.badge)}</span>
+          <p>${esc(p.common_space_info.how_it_works)}</p>
+        </div>
+      </section>` : ""}
 
       <section>
         <div class="sec-lbl">Pros · ${esc(p.social_pulse?.consensus || "Verified")}</div>
@@ -1043,7 +1059,7 @@
       setBase(el.dataset.pickBase);
       closeSheets();
     } else if (t("#quickToggle")) {
-      const key = state.tab === "stay" ? "fltFits" : "fltWalk";
+      const key = state.tab === "stay" ? "fltCommon" : "fltWalk";
       state[key] = !state[key];
       renderAll();
     } else if ((el = t("[data-flt]"))) {

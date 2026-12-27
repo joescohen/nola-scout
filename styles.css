@@ -175,6 +175,40 @@ img { display: block; max-width: 100%; }
 .card-score { flex: none; display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 700; }
 .card-score .ic { fill: currentColor; }
 .card-meta { margin-top: 2px; font-size: 13px; color: var(--mut); }
+.card-cs {
+  margin-top: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.cs-pill {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.cs-private_all { background: var(--pine-soft); color: var(--pine); }
+.cs-split_units { background: #ebf1f6; color: #264866; }
+.cs-hotel_hq { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+.card-cs-desc { font-size: 12.5px; line-height: 1.4; color: var(--ink-2); }
+.cs-dossier-box {
+  border-radius: 14px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.cs-dossier-box.tier-private_all { background: #eef6f2; border-color: #cfe4d9; }
+.cs-dossier-box.tier-split_units { background: #f2f6fa; border-color: #d4e1ec; }
+.cs-dossier-box.tier-hotel_hq { background: #faf8f3; border-color: var(--line); }
+.cs-dossier-box p { font-size: 13.5px; line-height: 1.48; color: var(--ink); }
 .card-pro {
   margin-top: 6px;
   font-size: 13px;

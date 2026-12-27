@@ -244,7 +244,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/hotel-perle_4.jpg",
         "photos/hotel-perle_5.jpg",
         "photos/hotel-perle_6.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "private_all",
+        "badge": "Private Suite Lounge (12\u201318)",
+        "mini": "Private lounge",
+        "short_card": "Full living room, kitchen & dining table inside your suite \u2014 all 12\u201315 hang privately (2 suites at 18).",
+        "how_it_works": "Every large suite includes an actual private living room, full kitchen, full-size fridge for coolers/drinks, and communal dining table. At 12\u201315 guys, one flagship suite acts as private HQ for everyone; at 18, book 2\u20133 adjacent suites on the same floor so the biggest suite is your central hangout plus access to the shared rooftop deck."
+      }
     },
     {
       "id": "the-revelry",
@@ -369,7 +376,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/the-revelry_5.jpg",
         "photos/the-revelry_6.jpg",
         "photos/the-revelry_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "private_all",
+        "badge": "Private House Lounge + 12-Seat Table",
+        "mini": "Private house HQ",
+        "short_card": "Biggest single-roof hangout: giant open living room, chef kitchen, 12-seat table & courtyard/grill.",
+        "how_it_works": "Closest thing in NOLA to a legal private mansion HQ. The flagship 9-room suite has one huge open-concept living room, full chef kitchen, and 12-seat dining table where all 12\u201318 guys can pre-game, eat, and chill together privately, plus a shared courtyard and grill downstairs. No hotel lobby or noise-sensitive hallway neighbors."
+      }
     },
     {
       "id": "888-baronne",
@@ -489,7 +503,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/888-baronne_5.jpg",
         "photos/888-baronne_6.jpg",
         "photos/888-baronne_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "split_units",
+        "badge": "Split Loft Lounges + Game Room",
+        "mini": "Split loft lounges",
+        "short_card": "Each loft has a full kitchen & living room (~6\u20138 guys) + shared building game room & rooftop.",
+        "how_it_works": "Because units are 2-to-3-room lofts, there is no single 18-person private living room. Instead, every unit has a full stainless kitchen and sectional lounge (~6\u20138 guys comfortably), and the crew uses the largest penthouse loft + the building's shared game room and rooftop terrace to gather. Watch building quiet hours at night."
+      }
     },
     {
       "id": "roami-factors-row",
@@ -614,7 +635,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/roami-factors-row_5.jpg",
         "photos/roami-factors-row_6.jpg",
         "photos/roami-factors-row_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "split_units",
+        "badge": "Split Apt Lounges + Courtyard",
+        "mini": "Split apt lounges",
+        "short_card": "Each apartment has a living room & kitchen (~6\u20138 guys) + shared courtyard & lobby coffee bar.",
+        "how_it_works": "Grouped multi-room apartments give you full kitchens, fridges, and living rooms across 2\u20135 adjacent units, plus a shared ground-floor courtyard and complimentary coffee lobby. Works well for 10\u201312 rotating around one main apartment, tighter for all 18 in one indoor room \u2014 and automated noise monitors enforce quiet hours."
+      }
     },
     {
       "id": "nopsi-hotel",
@@ -739,7 +767,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/nopsi-hotel_5.jpg",
         "photos/nopsi-hotel_6.jpg",
         "photos/nopsi-hotel_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "hotel_hq",
+        "badge": "No Private Room \u00b7 Hotel Bars / Paid Suite HQ",
+        "mini": "Bars \u00b7 Paid Suite HQ",
+        "short_card": "Standard 2-queen rooms have no living room. Hang at rooftop/courtyard bars or add 1 Suite HQ (+~$55/pp).",
+        "how_it_works": "Standard Double Queen rooms are strictly for sleeping \u2014 no kitchen, no shared living room. Groups either use NOPSI's built-in public spaces (Above the Grid rooftop bar, Henry's Gin Yard courtyard, Public Service lobby bar) OR add 1 dedicated Hospitality/King Suite (~$55/pp extra across 12\u201318) with a parlor area as your private cooler & pre-game HQ."
+      }
     },
     {
       "id": "the-barnett",
@@ -859,7 +894,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/the-barnett_5.jpg",
         "photos/the-barnett_6.jpg",
         "photos/the-barnett_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "hotel_hq",
+        "badge": "No Private Room \u00b7 Lobby Bars / Paid Suite HQ",
+        "mini": "Bars \u00b7 Paid Suite HQ",
+        "short_card": "Compact rooms have no living room. Hang at buzzy lobby bar/Three Keys/Alto or add 1 Loft Suite (+~$50/pp).",
+        "how_it_works": "Standard rooms are too compact to fit more than 3\u20134 guys at once. The Barnett compensates with the best public hangouts of any hotel here (big buzzing lobby lounge, Three Keys music room, Alto rooftop, Seaworthy next door) \u2014 if you want private coolers/pre-games, book 1 large Loft/Penthouse Suite (+~$50/pp split) as group HQ."
+      }
     },
     {
       "id": "hotel-monteleone",
@@ -979,7 +1021,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/hotel-monteleone_5.jpg",
         "photos/hotel-monteleone_6.jpg",
         "photos/hotel-monteleone_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "hotel_hq",
+        "badge": "No Private Room \u00b7 Hotel Bar / Paid Suite HQ",
+        "mini": "Bars \u00b7 Paid Suite HQ",
+        "short_card": "Standard 2-queen rooms have no lounge. Meet at lobby/Carousel Bar or upgrade 1 Suite HQ (+~$70/pp).",
+        "how_it_works": "Classic luxury hotel rooms with zero kitchen or communal living space. Great if you'd rather step straight out onto Royal St or grab drinks in the grand lobby/Carousel Bar (note: Carousel Bar itself only has 25 seats). For private group pre-games, add 1 Luxury or Literary Suite (+~$70/pp split) \u2014 keep hallway noise respectful."
+      }
     },
     {
       "id": "hotel-provincial",
@@ -1099,7 +1148,14 @@ window.NOLA_SCOUT_DATA = {
         "photos/hotel-provincial_5.jpg",
         "photos/hotel-provincial_6.jpg",
         "photos/hotel-provincial_7.jpg"
-      ]
+      ],
+      "common_space_info": {
+        "tier": "hotel_hq",
+        "badge": "Shared Courtyards \u00b7 Parlor Suite HQ",
+        "mini": "Courtyards \u00b7 Parlor HQ",
+        "short_card": "Lush shared brick courtyards + Ice House Bar on-site; book 1\u20132 Parlor Suites for an indoor lounge.",
+        "how_it_works": "No full private house kitchen, but Hotel Provincial's shaded brick courtyards and wrought-iron balconies sit right outside your doors alongside the on-site Ice House Bar \u2014 easy for 12\u201318 guys to grab morning coffee or pre-dinner drinks outside. Add 1\u20132 Courtyard Parlor Suites (with wet bar & seating area) if you want an indoor AC hangout room."
+      }
     },
     {
       "id": "airboat-arthur",
