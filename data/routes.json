@@ -15,11 +15,6 @@
       "lon": -90.07427,
       "address": "888 Baronne St, New Orleans, LA 70113"
     },
-    "roami-factors-row": {
-      "lat": 29.95082,
-      "lon": -90.07218,
-      "address": "822 Perdido St, New Orleans, LA 70112"
-    },
     "nopsi-hotel": {
       "lat": 29.95215,
       "lon": -90.07303,
@@ -29,6 +24,21 @@
       "lat": 29.94831,
       "lon": -90.07195,
       "address": "600 Carondelet St, New Orleans, LA 70130"
+    },
+    "virgin-hotels": {
+      "lat": 29.94989,
+      "lon": -90.07342,
+      "address": "550 Baronne St, New Orleans, LA 70113"
+    },
+    "residence-inn-cbd": {
+      "lat": 29.95088,
+      "lon": -90.06998,
+      "address": "360 St Charles Ave, New Orleans, LA 70130"
+    },
+    "the-eliza-jane": {
+      "lat": 29.95055,
+      "lon": -90.06808,
+      "address": "315 Magazine St, New Orleans, LA 70130"
     },
     "hotel-monteleone": {
       "lat": 29.95419,
@@ -46,9 +56,9 @@
       "address": "4262 Highway 90, Des Allemands, LA 70030"
     },
     "nola-party-barge": {
-      "lat": 29.8685,
-      "lon": -89.8458,
-      "address": "2401 Bayou Rd, St Bernard, LA 70085"
+      "lat": 29.9442,
+      "lon": -89.9612,
+      "address": "2101 Paris Rd, Chalmette, LA 70043"
     },
     "tchoupitoulas-brewery-crawl": {
       "lat": 29.92715,
@@ -89,6 +99,16 @@
       "lat": 29.95464,
       "lon": -90.06896,
       "address": "739 Iberville St, New Orleans, LA 70130"
+    },
+    "rock-n-bowl": {
+      "lat": 29.96523,
+      "lon": -90.11572,
+      "address": "3016 S Carrollton Ave, New Orleans, LA 70118"
+    },
+    "in-suite-boil-chef": {
+      "lat": 29.94595,
+      "lon": -90.07152,
+      "address": "757 St Charles Ave, New Orleans, LA 70130"
     },
     "cochon": {
       "lat": 29.94226,
@@ -160,6 +180,21 @@
       "lon": -90.06868,
       "address": "813 Bienville St, New Orleans, LA 70112"
     },
+    "galatoires": {
+      "lat": 29.95476,
+      "lon": -90.06884,
+      "address": "209 Bourbon St, New Orleans, LA 70130"
+    },
+    "compere-lapin": {
+      "lat": 29.94788,
+      "lon": -90.06595,
+      "address": "535 Tchoupitoulas St, New Orleans, LA 70130"
+    },
+    "herbsaint": {
+      "lat": 29.94691,
+      "lon": -90.07133,
+      "address": "701 St Charles Ave, New Orleans, LA 70130"
+    },
     "frenchmen-street": {
       "lat": 29.96408,
       "lon": -90.05763,
@@ -204,6 +239,21 @@
       "lat": 29.95855,
       "lon": -90.06951,
       "address": "1026 St Louis St, New Orleans, LA 70112"
+    },
+    "preservation-hall": {
+      "lat": 29.95855,
+      "lon": -90.06541,
+      "address": "726 St Peter St, New Orleans, LA 70116"
+    },
+    "bayou-beer-garden": {
+      "lat": 29.96935,
+      "lon": -90.09722,
+      "address": "326 N Norman C Francis Pkwy, New Orleans, LA 70119"
+    },
+    "tipitinas": {
+      "lat": 29.91821,
+      "lon": -90.09778,
+      "address": "501 Napoleon Ave, New Orleans, LA 70115"
     }
   },
   "matrix": {
@@ -216,9 +266,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 318,
-        "walk_mi": 18.42,
-        "ride_min": 44,
+        "walk_min": 185,
+        "walk_mi": 8.6,
+        "ride_min": 26,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -277,6 +327,20 @@
         "ride_min": 6,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "rock-n-bowl": {
+        "walk_min": 71,
+        "walk_mi": 3.31,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 10,
@@ -376,6 +440,27 @@
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
       },
+      "galatoires": {
+        "walk_min": 15,
+        "walk_mi": 0.68,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "compere-lapin": {
+        "walk_min": 11,
+        "walk_mi": 0.52,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 2,
+        "walk_mi": 0.08,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
       "frenchmen-street": {
         "walk_min": 35,
         "walk_mi": 1.65,
@@ -438,6 +523,27 @@
         "ride_min": 7,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 22,
+        "walk_mi": 1.02,
+        "ride_min": 8,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 57,
+        "walk_mi": 2.67,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 61,
+        "walk_mi": 2.85,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
       }
     },
     "the-revelry": {
@@ -449,9 +555,9 @@
         "late_note": "Ride late night (2-3 Uber XLs)"
       },
       "nola-party-barge": {
-        "walk_min": 331,
-        "walk_mi": 19.04,
-        "ride_min": 45,
+        "walk_min": 198,
+        "walk_mi": 9.22,
+        "ride_min": 26,
         "mode": "ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
       },
@@ -510,6 +616,20 @@
         "ride_min": 8,
         "mode": "ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "rock-n-bowl": {
+        "walk_min": 67,
+        "walk_mi": 3.1,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 18,
@@ -609,6 +729,27 @@
         "mode": "ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
       },
+      "galatoires": {
+        "walk_min": 26,
+        "walk_mi": 1.2,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "compere-lapin": {
+        "walk_min": 24,
+        "walk_mi": 1.14,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "herbsaint": {
+        "walk_min": 15,
+        "walk_mi": 0.69,
+        "ride_min": 6,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
       "frenchmen-street": {
         "walk_min": 49,
         "walk_mi": 2.27,
@@ -671,6 +812,27 @@
         "ride_min": 8,
         "mode": "ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 33,
+        "walk_mi": 1.54,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 62,
+        "walk_mi": 2.9,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "tipitinas": {
+        "walk_min": 52,
+        "walk_mi": 2.44,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
       }
     },
     "888-baronne": {
@@ -682,9 +844,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 322,
-        "walk_mi": 18.63,
-        "ride_min": 44,
+        "walk_min": 189,
+        "walk_mi": 8.81,
+        "ride_min": 26,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -743,6 +905,20 @@
         "ride_min": 6,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "rock-n-bowl": {
+        "walk_min": 68,
+        "walk_mi": 3.15,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 12,
@@ -842,6 +1018,27 @@
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
       },
+      "galatoires": {
+        "walk_min": 17,
+        "walk_mi": 0.78,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "compere-lapin": {
+        "walk_min": 16,
+        "walk_mi": 0.73,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "herbsaint": {
+        "walk_min": 6,
+        "walk_mi": 0.27,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
       "frenchmen-street": {
         "walk_min": 40,
         "walk_mi": 1.86,
@@ -904,239 +1101,27 @@
         "ride_min": 7,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
-      }
-    },
-    "roami-factors-row": {
-      "airboat-arthur": {
-        "walk_min": 818,
-        "walk_mi": 38.1,
-        "ride_min": 51,
-        "mode": "ride",
-        "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
-      "nola-party-barge": {
-        "walk_min": 316,
-        "walk_mi": 18.35,
-        "ride_min": 43,
-        "mode": "ride",
-        "late_note": "Charter Sprinter van or 3 Uber XLs"
-      },
-      "tchoupitoulas-brewery-crawl": {
-        "walk_min": 41,
-        "walk_mi": 1.92,
+      "preservation-hall": {
+        "walk_min": 24,
+        "walk_mi": 1.12,
         "ride_min": 9,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
       },
-      "wwii-museum": {
-        "walk_min": 17,
-        "walk_mi": 0.79,
-        "ride_min": 6,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "sazerac-house": {
-        "walk_min": 9,
-        "walk_mi": 0.4,
-        "ride_min": 5,
-        "mode": "walk",
-        "late_note": null
-      },
-      "seven-three-distilling": {
-        "walk_min": 22,
-        "walk_mi": 1.03,
-        "ride_min": 6,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "nola-motorsports": {
-        "walk_min": 294,
-        "walk_mi": 13.67,
-        "ride_min": 30,
-        "mode": "ride",
-        "late_note": "Charter Sprinter van or 3 Uber XLs"
-      },
-      "inshore-redfish-charter": {
-        "walk_min": 495,
-        "walk_mi": 23.04,
-        "ride_min": 44,
-        "mode": "ride",
-        "late_note": "Charter Sprinter van or 3 Uber XLs"
-      },
-      "commanders-friday-lunch": {
-        "walk_min": 42,
-        "walk_mi": 1.97,
-        "ride_min": 9,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "oyster-shucker-crawl": {
-        "walk_min": 8,
-        "walk_mi": 0.36,
-        "ride_min": 5,
-        "mode": "walk",
-        "late_note": null
-      },
-      "cochon": {
-        "walk_min": 18,
-        "walk_mi": 0.86,
-        "ride_min": 6,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "peche": {
-        "walk_min": 12,
-        "walk_mi": 0.57,
-        "ride_min": 5,
-        "mode": "walk",
-        "late_note": null
-      },
-      "gw-fins": {
-        "walk_min": 9,
-        "walk_mi": 0.44,
-        "ride_min": 6,
-        "mode": "walk",
-        "late_note": null
-      },
-      "mr-bs-bistro": {
-        "walk_min": 9,
-        "walk_mi": 0.41,
-        "ride_min": 7,
-        "mode": "walk",
-        "late_note": null
-      },
-      "dickie-brennans": {
-        "walk_min": 8,
-        "walk_mi": 0.39,
-        "ride_min": 5,
-        "mode": "walk",
-        "late_note": null
-      },
-      "la-boca": {
-        "walk_min": 17,
-        "walk_mi": 0.77,
-        "ride_min": 6,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "toups-meatery": {
+      "bayou-beer-garden": {
         "walk_min": 55,
         "walk_mi": 2.55,
         "ride_min": 10,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
       },
-      "paladar-511": {
-        "walk_min": 33,
-        "walk_mi": 1.54,
-        "ride_min": 9,
-        "mode": "ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "napoleon-house": {
-        "walk_min": 14,
-        "walk_mi": 0.67,
-        "ride_min": 7,
-        "mode": "walk",
-        "late_note": null
-      },
-      "parkway-bakery": {
-        "walk_min": 51,
-        "walk_mi": 2.37,
-        "ride_min": 9,
+      "tipitinas": {
+        "walk_min": 61,
+        "walk_mi": 2.85,
+        "ride_min": 10,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
-      },
-      "willie-maes-nola": {
-        "walk_min": 9,
-        "walk_mi": 0.42,
-        "ride_min": 5,
-        "mode": "walk",
-        "late_note": null
-      },
-      "neyows-creole": {
-        "walk_min": 47,
-        "walk_mi": 2.17,
-        "ride_min": 9,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "central-grocery": {
-        "walk_min": 22,
-        "walk_mi": 1.05,
-        "ride_min": 8,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "arnauds-brunch": {
-        "walk_min": 10,
-        "walk_mi": 0.45,
-        "ride_min": 6,
-        "mode": "walk",
-        "late_note": null
-      },
-      "frenchmen-street": {
-        "walk_min": 31,
-        "walk_mi": 1.42,
-        "ride_min": 8,
-        "mode": "ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "bacchanal-wine": {
-        "walk_min": 62,
-        "walk_mi": 2.87,
-        "ride_min": 12,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "bourbon-balcony-circuit": {
-        "walk_min": 12,
-        "walk_mi": 0.57,
-        "ride_min": 6,
-        "mode": "walk",
-        "late_note": null
-      },
-      "barrel-proof": {
-        "walk_min": 22,
-        "walk_mi": 1.0,
-        "ride_min": 6,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
-      },
-      "erin-rose": {
-        "walk_min": 11,
-        "walk_mi": 0.51,
-        "ride_min": 6,
-        "mode": "walk",
-        "late_note": null
-      },
-      "carousel-bar": {
-        "walk_min": 9,
-        "walk_mi": 0.42,
-        "ride_min": 7,
-        "mode": "walk",
-        "late_note": null
-      },
-      "hot-tin-rooftop": {
-        "walk_min": 28,
-        "walk_mi": 1.33,
-        "ride_min": 7,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "tchoup-yard": {
-        "walk_min": 40,
-        "walk_mi": 1.88,
-        "ride_min": 8,
-        "mode": "ride",
-        "late_note": "2-3 Uber XLs"
-      },
-      "jewel-of-the-south": {
-        "walk_min": 15,
-        "walk_mi": 0.71,
-        "ride_min": 6,
-        "mode": "walk_or_ride",
-        "late_note": "Ride late night (2-3 Uber XLs)"
       }
     },
     "nopsi-hotel": {
@@ -1148,9 +1133,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 393,
-        "walk_mi": 18.29,
-        "ride_min": 42,
+        "walk_min": 182,
+        "walk_mi": 8.48,
+        "ride_min": 25,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -1209,6 +1194,20 @@
         "ride_min": 5,
         "mode": "walk",
         "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 73,
+        "walk_mi": 3.41,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 21,
@@ -1308,6 +1307,27 @@
         "mode": "walk",
         "late_note": null
       },
+      "galatoires": {
+        "walk_min": 9,
+        "walk_mi": 0.4,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 13,
+        "walk_mi": 0.63,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 11,
+        "walk_mi": 0.49,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
       "frenchmen-street": {
         "walk_min": 32,
         "walk_mi": 1.47,
@@ -1370,6 +1390,27 @@
         "ride_min": 5,
         "mode": "walk",
         "late_note": null
+      },
+      "preservation-hall": {
+        "walk_min": 16,
+        "walk_mi": 0.75,
+        "ride_min": 8,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 45,
+        "walk_mi": 2.08,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 71,
+        "walk_mi": 3.31,
+        "ride_min": 12,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
       }
     },
     "the-barnett": {
@@ -1381,9 +1422,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 316,
-        "walk_mi": 18.34,
-        "ride_min": 43,
+        "walk_min": 183,
+        "walk_mi": 8.51,
+        "ride_min": 25,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -1442,6 +1483,20 @@
         "ride_min": 5,
         "mode": "walk",
         "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 73,
+        "walk_mi": 3.41,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 15,
@@ -1541,6 +1596,27 @@
         "mode": "walk",
         "late_note": null
       },
+      "galatoires": {
+        "walk_min": 11,
+        "walk_mi": 0.51,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 10,
+        "walk_mi": 0.45,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 3,
+        "walk_mi": 0.16,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
       "frenchmen-street": {
         "walk_min": 33,
         "walk_mi": 1.52,
@@ -1603,6 +1679,894 @@
         "ride_min": 6,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 18,
+        "walk_mi": 0.85,
+        "ride_min": 7,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 53,
+        "walk_mi": 2.48,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 65,
+        "walk_mi": 3.03,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      }
+    },
+    "virgin-hotels": {
+      "airboat-arthur": {
+        "walk_min": 818,
+        "walk_mi": 38.13,
+        "ride_min": 51,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "nola-party-barge": {
+        "walk_min": 184,
+        "walk_mi": 8.56,
+        "ride_min": 25,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "tchoupitoulas-brewery-crawl": {
+        "walk_min": 41,
+        "walk_mi": 1.89,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "wwii-museum": {
+        "walk_min": 16,
+        "walk_mi": 0.77,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "sazerac-house": {
+        "walk_min": 11,
+        "walk_mi": 0.52,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "seven-three-distilling": {
+        "walk_min": 23,
+        "walk_mi": 1.07,
+        "ride_min": 6,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "nola-motorsports": {
+        "walk_min": 294,
+        "walk_mi": 13.7,
+        "ride_min": 29,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "inshore-redfish-charter": {
+        "walk_min": 495,
+        "walk_mi": 23.06,
+        "ride_min": 44,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "commanders-friday-lunch": {
+        "walk_min": 41,
+        "walk_mi": 1.92,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "oyster-shucker-crawl": {
+        "walk_min": 11,
+        "walk_mi": 0.5,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 73,
+        "walk_mi": 3.38,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
+      },
+      "cochon": {
+        "walk_min": 18,
+        "walk_mi": 0.84,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "peche": {
+        "walk_min": 12,
+        "walk_mi": 0.55,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "gw-fins": {
+        "walk_min": 12,
+        "walk_mi": 0.56,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "mr-bs-bistro": {
+        "walk_min": 12,
+        "walk_mi": 0.55,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "dickie-brennans": {
+        "walk_min": 11,
+        "walk_mi": 0.52,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "la-boca": {
+        "walk_min": 16,
+        "walk_mi": 0.75,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "toups-meatery": {
+        "walk_min": 56,
+        "walk_mi": 2.6,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "paladar-511": {
+        "walk_min": 36,
+        "walk_mi": 1.66,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "napoleon-house": {
+        "walk_min": 17,
+        "walk_mi": 0.8,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "parkway-bakery": {
+        "walk_min": 52,
+        "walk_mi": 2.42,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "willie-maes-nola": {
+        "walk_min": 7,
+        "walk_mi": 0.32,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "neyows-creole": {
+        "walk_min": 48,
+        "walk_mi": 2.21,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "central-grocery": {
+        "walk_min": 25,
+        "walk_mi": 1.17,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "arnauds-brunch": {
+        "walk_min": 12,
+        "walk_mi": 0.56,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "galatoires": {
+        "walk_min": 11,
+        "walk_mi": 0.5,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 11,
+        "walk_mi": 0.5,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 7,
+        "walk_mi": 0.35,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "frenchmen-street": {
+        "walk_min": 33,
+        "walk_mi": 1.56,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bacchanal-wine": {
+        "walk_min": 64,
+        "walk_mi": 2.99,
+        "ride_min": 13,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "bourbon-balcony-circuit": {
+        "walk_min": 15,
+        "walk_mi": 0.7,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "barrel-proof": {
+        "walk_min": 21,
+        "walk_mi": 0.97,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "erin-rose": {
+        "walk_min": 13,
+        "walk_mi": 0.63,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "carousel-bar": {
+        "walk_min": 12,
+        "walk_mi": 0.55,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "hot-tin-rooftop": {
+        "walk_min": 27,
+        "walk_mi": 1.26,
+        "ride_min": 6,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tchoup-yard": {
+        "walk_min": 40,
+        "walk_mi": 1.85,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "jewel-of-the-south": {
+        "walk_min": 16,
+        "walk_mi": 0.76,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 18,
+        "walk_mi": 0.84,
+        "ride_min": 7,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 48,
+        "walk_mi": 2.24,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 68,
+        "walk_mi": 3.17,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      }
+    },
+    "residence-inn-cbd": {
+      "airboat-arthur": {
+        "walk_min": 814,
+        "walk_mi": 37.94,
+        "ride_min": 51,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "nola-party-barge": {
+        "walk_min": 178,
+        "walk_mi": 8.3,
+        "ride_min": 26,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "tchoupitoulas-brewery-crawl": {
+        "walk_min": 39,
+        "walk_mi": 1.84,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "wwii-museum": {
+        "walk_min": 15,
+        "walk_mi": 0.71,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "sazerac-house": {
+        "walk_min": 6,
+        "walk_mi": 0.26,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "seven-three-distilling": {
+        "walk_min": 22,
+        "walk_mi": 1.03,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "nola-motorsports": {
+        "walk_min": 290,
+        "walk_mi": 13.5,
+        "ride_min": 30,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "inshore-redfish-charter": {
+        "walk_min": 491,
+        "walk_mi": 22.87,
+        "ride_min": 44,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "commanders-friday-lunch": {
+        "walk_min": 42,
+        "walk_mi": 1.95,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "oyster-shucker-crawl": {
+        "walk_min": 7,
+        "walk_mi": 0.33,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 77,
+        "walk_mi": 3.58,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
+      },
+      "cochon": {
+        "walk_min": 17,
+        "walk_mi": 0.78,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "peche": {
+        "walk_min": 10,
+        "walk_mi": 0.49,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "gw-fins": {
+        "walk_min": 9,
+        "walk_mi": 0.4,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "mr-bs-bistro": {
+        "walk_min": 6,
+        "walk_mi": 0.27,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "dickie-brennans": {
+        "walk_min": 6,
+        "walk_mi": 0.28,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "la-boca": {
+        "walk_min": 15,
+        "walk_mi": 0.69,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "toups-meatery": {
+        "walk_min": 55,
+        "walk_mi": 2.56,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "paladar-511": {
+        "walk_min": 30,
+        "walk_mi": 1.41,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "napoleon-house": {
+        "walk_min": 11,
+        "walk_mi": 0.52,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "parkway-bakery": {
+        "walk_min": 51,
+        "walk_mi": 2.38,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "willie-maes-nola": {
+        "walk_min": 12,
+        "walk_mi": 0.56,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "neyows-creole": {
+        "walk_min": 47,
+        "walk_mi": 2.17,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "central-grocery": {
+        "walk_min": 19,
+        "walk_mi": 0.9,
+        "ride_min": 9,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "arnauds-brunch": {
+        "walk_min": 9,
+        "walk_mi": 0.41,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "galatoires": {
+        "walk_min": 7,
+        "walk_mi": 0.33,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 9,
+        "walk_mi": 0.42,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 6,
+        "walk_mi": 0.29,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "frenchmen-street": {
+        "walk_min": 27,
+        "walk_mi": 1.27,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bacchanal-wine": {
+        "walk_min": 59,
+        "walk_mi": 2.74,
+        "ride_min": 13,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "bourbon-balcony-circuit": {
+        "walk_min": 11,
+        "walk_mi": 0.53,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "barrel-proof": {
+        "walk_min": 20,
+        "walk_mi": 0.92,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "erin-rose": {
+        "walk_min": 10,
+        "walk_mi": 0.48,
+        "ride_min": 7,
+        "mode": "walk",
+        "late_note": null
+      },
+      "carousel-bar": {
+        "walk_min": 6,
+        "walk_mi": 0.27,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "hot-tin-rooftop": {
+        "walk_min": 28,
+        "walk_mi": 1.32,
+        "ride_min": 6,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tchoup-yard": {
+        "walk_min": 39,
+        "walk_mi": 1.8,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "jewel-of-the-south": {
+        "walk_min": 15,
+        "walk_mi": 0.7,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 14,
+        "walk_mi": 0.67,
+        "ride_min": 7,
+        "mode": "walk",
+        "late_note": null
+      },
+      "bayou-beer-garden": {
+        "walk_min": 50,
+        "walk_mi": 2.32,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 69,
+        "walk_mi": 3.2,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      }
+    },
+    "the-eliza-jane": {
+      "airboat-arthur": {
+        "walk_min": 811,
+        "walk_mi": 37.77,
+        "ride_min": 52,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "nola-party-barge": {
+        "walk_min": 175,
+        "walk_mi": 8.13,
+        "ride_min": 26,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "tchoupitoulas-brewery-crawl": {
+        "walk_min": 39,
+        "walk_mi": 1.82,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "wwii-museum": {
+        "walk_min": 14,
+        "walk_mi": 0.63,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "sazerac-house": {
+        "walk_min": 2,
+        "walk_mi": 0.09,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "seven-three-distilling": {
+        "walk_min": 24,
+        "walk_mi": 1.11,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "nola-motorsports": {
+        "walk_min": 287,
+        "walk_mi": 13.34,
+        "ride_min": 29,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "inshore-redfish-charter": {
+        "walk_min": 487,
+        "walk_mi": 22.71,
+        "ride_min": 43,
+        "mode": "ride",
+        "late_note": "Charter Sprinter van or 3 Uber XLs"
+      },
+      "commanders-friday-lunch": {
+        "walk_min": 43,
+        "walk_mi": 2.02,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "oyster-shucker-crawl": {
+        "walk_min": 9,
+        "walk_mi": 0.41,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 79,
+        "walk_mi": 3.67,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
+      },
+      "cochon": {
+        "walk_min": 15,
+        "walk_mi": 0.69,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "peche": {
+        "walk_min": 9,
+        "walk_mi": 0.4,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "gw-fins": {
+        "walk_min": 10,
+        "walk_mi": 0.48,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "mr-bs-bistro": {
+        "walk_min": 8,
+        "walk_mi": 0.35,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "dickie-brennans": {
+        "walk_min": 8,
+        "walk_mi": 0.36,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "la-boca": {
+        "walk_min": 13,
+        "walk_mi": 0.6,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "toups-meatery": {
+        "walk_min": 57,
+        "walk_mi": 2.64,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "paladar-511": {
+        "walk_min": 27,
+        "walk_mi": 1.24,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "napoleon-house": {
+        "walk_min": 10,
+        "walk_mi": 0.49,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "parkway-bakery": {
+        "walk_min": 53,
+        "walk_mi": 2.46,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "willie-maes-nola": {
+        "walk_min": 15,
+        "walk_mi": 0.71,
+        "ride_min": 6,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "neyows-creole": {
+        "walk_min": 48,
+        "walk_mi": 2.26,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "central-grocery": {
+        "walk_min": 16,
+        "walk_mi": 0.74,
+        "ride_min": 8,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "arnauds-brunch": {
+        "walk_min": 11,
+        "walk_mi": 0.49,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "galatoires": {
+        "walk_min": 9,
+        "walk_mi": 0.41,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 6,
+        "walk_mi": 0.27,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 9,
+        "walk_mi": 0.43,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "frenchmen-street": {
+        "walk_min": 25,
+        "walk_mi": 1.19,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bacchanal-wine": {
+        "walk_min": 55,
+        "walk_mi": 2.57,
+        "ride_min": 13,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "bourbon-balcony-circuit": {
+        "walk_min": 13,
+        "walk_mi": 0.61,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "barrel-proof": {
+        "walk_min": 21,
+        "walk_mi": 0.97,
+        "ride_min": 5,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "erin-rose": {
+        "walk_min": 12,
+        "walk_mi": 0.56,
+        "ride_min": 7,
+        "mode": "walk",
+        "late_note": null
+      },
+      "carousel-bar": {
+        "walk_min": 8,
+        "walk_mi": 0.35,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "hot-tin-rooftop": {
+        "walk_min": 31,
+        "walk_mi": 1.46,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tchoup-yard": {
+        "walk_min": 38,
+        "walk_mi": 1.76,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "jewel-of-the-south": {
+        "walk_min": 17,
+        "walk_mi": 0.78,
+        "ride_min": 7,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 16,
+        "walk_mi": 0.74,
+        "ride_min": 7,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "bayou-beer-garden": {
+        "walk_min": 51,
+        "walk_mi": 2.4,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 71,
+        "walk_mi": 3.33,
+        "ride_min": 12,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
       }
     },
     "hotel-monteleone": {
@@ -1614,9 +2578,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 383,
-        "walk_mi": 17.86,
-        "ride_min": 42,
+        "walk_min": 173,
+        "walk_mi": 8.04,
+        "ride_min": 25,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -1675,6 +2639,20 @@
         "ride_min": 4,
         "mode": "walk",
         "late_note": null
+      },
+      "rock-n-bowl": {
+        "walk_min": 79,
+        "walk_mi": 3.66,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 20,
@@ -1774,6 +2752,27 @@
         "mode": "walk",
         "late_note": null
       },
+      "galatoires": {
+        "walk_min": 2,
+        "walk_mi": 0.1,
+        "ride_min": 4,
+        "mode": "walk",
+        "late_note": null
+      },
+      "compere-lapin": {
+        "walk_min": 12,
+        "walk_mi": 0.54,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "herbsaint": {
+        "walk_min": 12,
+        "walk_mi": 0.56,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
       "frenchmen-street": {
         "walk_min": 22,
         "walk_mi": 1.01,
@@ -1836,6 +2835,27 @@
         "ride_min": 5,
         "mode": "walk",
         "late_note": null
+      },
+      "preservation-hall": {
+        "walk_min": 8,
+        "walk_mi": 0.38,
+        "ride_min": 6,
+        "mode": "walk",
+        "late_note": null
+      },
+      "bayou-beer-garden": {
+        "walk_min": 49,
+        "walk_mi": 2.26,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 75,
+        "walk_mi": 3.48,
+        "ride_min": 12,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
       }
     },
     "hotel-provincial": {
@@ -1847,9 +2867,9 @@
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
       "nola-party-barge": {
-        "walk_min": 372,
-        "walk_mi": 17.31,
-        "ride_min": 40,
+        "walk_min": 161,
+        "walk_mi": 7.49,
+        "ride_min": 23,
         "mode": "ride",
         "late_note": "Charter Sprinter van or 3 Uber XLs"
       },
@@ -1908,6 +2928,20 @@
         "ride_min": 8,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "rock-n-bowl": {
+        "walk_min": 92,
+        "walk_mi": 4.29,
+        "ride_min": 13,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "in-suite-boil-chef": {
+        "walk_min": 0,
+        "walk_mi": 0.0,
+        "ride_min": 0,
+        "mode": "walk",
+        "late_note": "Hosted right inside your suite (Perle/Revelry)"
       },
       "cochon": {
         "walk_min": 30,
@@ -2007,6 +3041,27 @@
         "mode": "walk",
         "late_note": null
       },
+      "galatoires": {
+        "walk_min": 15,
+        "walk_mi": 0.7,
+        "ride_min": 8,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "compere-lapin": {
+        "walk_min": 21,
+        "walk_mi": 0.97,
+        "ride_min": 10,
+        "mode": "walk_or_ride",
+        "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "herbsaint": {
+        "walk_min": 25,
+        "walk_mi": 1.18,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
       "frenchmen-street": {
         "walk_min": 8,
         "walk_mi": 0.38,
@@ -2069,6 +3124,27 @@
         "ride_min": 7,
         "mode": "walk_or_ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "preservation-hall": {
+        "walk_min": 8,
+        "walk_mi": 0.35,
+        "ride_min": 5,
+        "mode": "walk",
+        "late_note": null
+      },
+      "bayou-beer-garden": {
+        "walk_min": 62,
+        "walk_mi": 2.89,
+        "ride_min": 12,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
+      },
+      "tipitinas": {
+        "walk_min": 87,
+        "walk_mi": 4.03,
+        "ride_min": 16,
+        "mode": "ride",
+        "late_note": "2-3 Uber XLs"
       }
     }
   }

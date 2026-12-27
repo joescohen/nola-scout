@@ -10,6 +10,8 @@
   const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
   const ROUTES = DATA.routes;
   const RUBRICS = DATA.rubrics;
+  const HEADCOUNTS = DATA.meta.headcounts || [10, 12, 15, 18];
+  const TRIP_BASICS = DATA.trip_basics || [];
 
   const TABS = [
     { id: "stay", label: "Stay", icon: "home" },
@@ -19,17 +21,17 @@
   ];
 
   const TRAY_SLOTS = [
-    { id: "thu_night", label: "Thu Night (Arrival Dinner / Drinks)" },
-    { id: "fri_day", label: "Fri Day (Activity / Lunch)" },
-    { id: "fri_dinner", label: "Fri Dinner" },
-    { id: "fri_night", label: "Fri Night" },
-    { id: "sat_day", label: "Sat Day (Main Activity)" },
-    { id: "sat_dinner", label: "Sat Dinner (Flagship)" },
-    { id: "sat_night", label: "Sat Night" },
-    { id: "sun_brunch", label: "Sun Brunch / Send-Off" },
+    { id: "thu_night", day: "Thursday", label: "Thu Night (Arrival Dinner / Drinks)" },
+    { id: "fri_day", day: "Friday", label: "Fri Day (Activity / Lunch)" },
+    { id: "fri_dinner", day: "Friday", label: "Fri Dinner" },
+    { id: "fri_night", day: "Friday", label: "Fri Night" },
+    { id: "sat_day", day: "Saturday", label: "Sat Day (Main Activity)" },
+    { id: "sat_dinner", day: "Saturday", label: "Sat Dinner (Flagship)" },
+    { id: "sat_night", day: "Saturday", label: "Sat Night" },
+    { id: "sun_brunch", day: "Sunday", label: "Sun Brunch / Send-Off" },
   ];
 
-  const STORAGE_KEY = "nola_scout_state_v1";
+  const STORAGE_KEY = "nola_scout_state_v2";
 
   const ICONS = {
     home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',
@@ -86,6 +88,8 @@
     triage: {}, // placeId -> "in" | "maybe" | "out"
     tray: {},   // slotId -> placeId
     weights: defaultWeights(),
+    prefOpen: false,
+    compareIds: [],
     reelIdx: {}, // placeId -> active photo index
     activeDossierId: null,
     activeSheet: null, // "context" | "filter" | "more" | "tray" | "dossier"
@@ -107,14 +111,17 @@
     } catch (_) {}
     if (!loaded || typeof loaded !== "object") return;
     if (loaded.baseId && BY_ID[loaded.baseId]) state.baseId = loaded.baseId;
-    if ([12, 15, 18].includes(Number(loaded.hc))) state.hc = Number(loaded.hc);
+    if (HEADCOUNTS.includes(Number(loaded.hc))) state.hc = Number(loaded.hc);
     if (TABS.some((t) => t.id === loaded.tab)) state.tab = loaded.tab;
     if (loaded.triage && typeof loaded.triage === "object") state.triage = loaded.triage;
     if (loaded.tray && typeof loaded.tray === "object") state.tray = loaded.tray;
     if (loaded.weights && typeof loaded.weights === "object") {
       for (const tab of Object.keys(RUBRICS)) {
         if (loaded.weights[tab]) {
-          state.weights[tab] = { ...state.weights[tab], ...loaded.weights[tab] };
+          for (const item of RUBRICS[tab]) {
+            const v = loaded.weights[tab][item.key];
+            if (typeof v === "number" && v >= 0 && v <= 10) state.weights[tab][item.key] = v;
+          }
         }
       }
     }
@@ -155,7 +162,16 @@
     showToast._t = setTimeout(() => el.classList.remove("show"), 2400);
   }
 
-  // Deterministic Rubric Score (Astra 6.3 fix: never drops missing observations from denominator)
+  // Deterministic Headcount-Aware Rubric Score (0-10 normalized weights; symmetric ties)
+  function normalizedPcts(tab) {
+    const rubric = RUBRICS[tab] || [];
+    const wMap = state.weights[tab] || {};
+    const vals = rubric.map((it) => Number(wMap[it.key] ?? it.default));
+    const sum = vals.reduce((a, b) => a + b, 0);
+    if (sum <= 0) return Object.fromEntries(rubric.map((it) => [it.key, Math.round(100 / rubric.length)]));
+    return Object.fromEntries(rubric.map((it, i) => [it.key, Math.round((vals[i] / sum) * 100)]));
+  }
+
   function computeScore(place) {
     const rubric = RUBRICS[place.tab] || [];
     const wMap = state.weights[place.tab] || {};
@@ -168,7 +184,11 @@
       sum += w * val;
     }
     if (totalW <= 0) return 0;
-    return Math.round(sum / totalW);
+    let score = sum / totalW;
+    const fitStatus = getFit(place).status;
+    if (fitStatus === "conditional") score -= 5;
+    else if (fitStatus === "breaks") score -= 16;
+    return Math.max(0, Math.min(100, Math.round(score)));
   }
 
   function getRoute(place) {
@@ -195,14 +215,24 @@
     return { text: `~${r.ride_min} min Uber XL`, cls: "dist-ride", icon: "car" };
   }
 
-  function getFit(place, hc = state.hc) {
+  function getFit(place, hc = state.hc, slotId = null) {
+    if (slotId && place.slot_fit_override?.[slotId]?.[String(hc)]) {
+      return place.slot_fit_override[slotId][String(hc)];
+    }
     return place.fit[String(hc)] || { status: "conditional", label: "Verify", detail: "" };
   }
 
-  function getPrice(place, hc = state.hc) {
-    const val = place.price_pp[String(hc)];
+  function getPriceNum(place, hc = state.hc, slotId = null) {
+    if (slotId && place.slot_price_pp && typeof place.slot_price_pp[slotId] === "number") {
+      return place.slot_price_pp[slotId];
+    }
+    return place.price_pp[String(hc)];
+  }
+
+  function getPrice(place, hc = state.hc, slotId = null) {
+    const val = getPriceNum(place, hc, slotId);
     if (!val && val !== 0) return "—";
-    if (val === 0 && getFit(place, hc).status === "breaks") return "N/A";
+    if (val === 0 && getFit(place, hc, slotId).status === "breaks") return "N/A";
     if (val === 0) return "Free";
     return `$${val}/pp`;
   }
@@ -222,8 +252,7 @@
         if (!r || (r.mode !== "walk" && r.mode !== "walk_or_ride")) return false;
       }
       if (state.fltCommon && p.tab === "stay") {
-        const tier = p.common_space_info?.tier;
-        if (tier !== "private_all" && tier !== "split_units") return false;
+        if (p.common_space_info?.tier !== "private_all") return false;
       }
       if (q) {
         const hay = `${p.name} ${p.subtitle} ${p.neighborhood} ${p.cluster} ${p.social_pulse?.summary || ""}`.toLowerCase();
@@ -344,7 +373,10 @@
         <div class="pop-title">${esc(p.name)}</div>
         <div class="pop-meta">${esc(p.neighborhood)} · ${esc(getPrice(p))} · ${esc(dist.text)}</div>
         <div class="pop-meta" style="color:${fit.status === "works" ? "#13553c" : fit.status === "breaks" ? "#9c2322" : "#8c510a"};font-weight:700">${state.hc} guys: ${esc(fit.label)}</div>
-        <button type="button" class="pop-btn" data-open-dossier="${esc(p.id)}">View dossier</button>
+        <div class="pop-acts">
+          <button type="button" class="pop-btn" data-open-dossier="${esc(p.id)}">View dossier</button>
+          <button type="button" class="pop-btn sec" data-scroll-card="${esc(p.id)}">Show card</button>
+        </div>
       `;
       const m = L.marker([p.lat, p.lon], { icon, zIndexOffset: isBase ? 1000 : inCurrent ? 500 : 100 })
         .addTo(markersLayer)
@@ -506,7 +538,74 @@
     quick.textContent = stay ? "Private lounge" : "Walkable";
     quick.classList.toggle("active", on);
     quick.setAttribute("aria-pressed", on);
+    document.getElementById("btnCompare").hidden = !stay;
+    renderPrefDropdown();
     renderDock();
+  }
+
+  function shortRubricLabel(label) {
+    return label
+      .replace("Common Hangout Space", "Common Space")
+      .replace("Location & Walkability", "Location")
+      .replace("Headcount Flex (10→18)", "Headcount Flex")
+      .replace("Lower Cost / Person", "Lower Cost")
+      .replace("Zero Logistics Drama", "Zero Drama")
+      .replace("Aug/Sep Heat & Rain Proof", "Heat/Rain Proof")
+      .replace("Food Quality & Consensus", "Food Quality")
+      .replace("10–18 Group & PDR Fit", "Group Fit")
+      .replace("10–18 Door & Space Ease", "Door Ease");
+  }
+
+  function renderPrefDropdown() {
+    const tabMeta = TABS.find((t) => t.id === state.tab);
+    const rubric = RUBRICS[state.tab] || [];
+    const wMap = state.weights[state.tab] || {};
+    const pcts = normalizedPcts(state.tab);
+    const top = [...rubric].sort((a, b) => (wMap[b.key] ?? b.default) - (wMap[a.key] ?? a.default))[0];
+    document.getElementById("prefLabel").textContent = `${tabMeta?.label || ""} preferences`;
+    document.getElementById("prefSummary").textContent = top ? `Top: ${shortRubricLabel(top.label)} ${pcts[top.key]}%` : "";
+    const drop = document.getElementById("prefDrop");
+    const body = document.getElementById("prefBody");
+    drop.classList.toggle("open", state.prefOpen);
+    document.getElementById("prefToggle").setAttribute("aria-expanded", String(state.prefOpen));
+    body.hidden = !state.prefOpen;
+    if (!state.prefOpen) return;
+    body.innerHTML = `
+      <div class="pref-grid">
+        ${rubric.map((item) => {
+          const val = wMap[item.key] ?? item.default;
+          return `<label class="pref-item">
+            <span class="pref-head"><span>${esc(item.label)}</span><span class="pref-pct num" id="pv_${item.key}">${val}/10 · ${pcts[item.key]}%</span></span>
+            <input type="range" min="0" max="10" step="1" value="${val}" data-wkey="${item.key}" />
+          </label>`;
+        }).join("")}
+      </div>
+      <div class="pref-foot">
+        <span>${state.tab === "stay" ? "Hard gate: 1 separate non-sofa bed/guy · Sliders auto-normalize" : "0–10 importance, auto-normalized"}</span>
+        <button type="button" class="pref-reset" id="btnResetWeights">Reset defaults</button>
+      </div>`;
+    body.querySelectorAll('input[type="range"]').forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state.weights[state.tab][inp.dataset.wkey] = Number(inp.value);
+        saveState();
+        const np = normalizedPcts(state.tab);
+        for (const it of rubric) {
+          const el = document.getElementById(`pv_${it.key}`);
+          if (el) el.textContent = `${state.weights[state.tab][it.key] ?? it.default}/10 · ${np[it.key]}%`;
+        }
+        const nt = [...rubric].sort((a, b) => (state.weights[state.tab][b.key] ?? b.default) - (state.weights[state.tab][a.key] ?? a.default))[0];
+        if (nt) document.getElementById("prefSummary").textContent = `Top: ${shortRubricLabel(nt.label)} ${np[nt.key]}%`;
+        const vis = getFilteredPlaces();
+        renderCards(vis);
+        renderMap(vis);
+      });
+    });
+    document.getElementById("btnResetWeights").addEventListener("click", () => {
+      state.weights[state.tab] = defaultWeights()[state.tab];
+      saveState();
+      renderAll();
+      showToast(`${tabMeta?.label} preferences reset`);
+    });
   }
 
   // ---- PHOTO REEL (native swipe + hover arrows + dots) ----
@@ -577,9 +676,8 @@
       const stay = p.tab === "stay";
       const price = getPrice(p);
       const meta = [p.cluster, stay ? `${price} (3 nights)` : price, stay ? "" : metaDistance(p)].filter(Boolean).join(" · ");
-      const cs = stay ? p.common_space_info : null;
-      const topPro = p.pros?.[0]?.text || "";
-      const topCatch = p.catches?.[0]?.text || "";
+      const topPro = p.card_pro || p.pros?.[0]?.text || "";
+      const topCatch = p.card_catch || p.catches?.[0]?.text || "";
       const n = p.photos?.length || 0;
       const overlays = `
         <span class="fit-pill fit-${fit.status}">${esc(fitShort(p))}</span>
@@ -588,11 +686,10 @@
         <div class="card-media" data-open-dossier="${esc(p.id)}">${reelHtml(p, overlays, i < 2)}</div>
         <div class="card-info" data-open-dossier="${esc(p.id)}" role="button" tabindex="0" aria-label="Open dossier for ${esc(p.name)}">
           <div class="card-row1">
-            <h3 class="card-title">${esc(p.name)}</h3>
-            <span class="card-score num" title="Rubric score">${svgIcon("star", 12)} ${computeScore(p)}</span>
+            <h3 class="card-title"><span class="card-rank num">#${i + 1}</span>${esc(p.name)}</h3>
+            <span class="card-score num" title="Preference score at ${state.hc} guys">${svgIcon("star", 12)} ${computeScore(p)}</span>
           </div>
           <p class="card-meta num">${esc(meta)}</p>
-          ${cs ? `<div class="card-cs"><span class="cs-pill cs-${esc(cs.tier)}">${esc(cs.badge)}</span><span class="card-cs-desc">${esc(cs.short_card)}</span></div>` : ""}
           ${topPro ? `<p class="card-pro"><strong>Pro:</strong> ${esc(topPro)}</p>` : ""}
           ${topCatch ? `<p class="card-catch"><strong>Catch:</strong> ${esc(topCatch)}</p>` : ""}
         </div>
@@ -619,20 +716,20 @@
   function renderContext() {
     document.getElementById("contextBody").innerHTML = `
       <div class="segmented" role="group" aria-label="Group size">
-        ${[12, 15, 18].map((n) => `<button type="button" class="${state.hc === n ? "active" : ""}" aria-pressed="${state.hc === n}" data-hc="${n}">${n} guys</button>`).join("")}
+        ${HEADCOUNTS.map((n) => `<button type="button" class="${state.hc === n ? "active" : ""}" aria-pressed="${state.hc === n}" data-hc="${n}">${n} guys</button>`).join("")}
       </div>
       <div>
-        <div class="sec-lbl">Home Base · all distances start here</div>
+        <div class="sec-lbl">Home Base · 1 separate bed/guy gate · distances start here</div>
         <div class="base-list">
           ${PLACES.filter((p) => p.tab === "stay").map((p) => `
             <button type="button" class="base-row ${p.id === state.baseId ? "active" : ""}" aria-pressed="${p.id === state.baseId}" data-pick-base="${esc(p.id)}">
               <span class="base-main">
                 <span class="base-name">${esc(shortName(p))}</span>
                 <span class="base-hood num">${esc(p.cluster)} · ${esc(getPrice(p))} · 3 nights</span>
-                <span class="base-fits">${[12, 15, 18].map((n) => {
+                <span class="base-fits">${HEADCOUNTS.map((n) => {
                   const s = getFit(p, n).status;
-                  return `<span class="mini fit-${s} ${n === state.hc ? "cur" : ""}">${n} ${s === "works" ? "fits" : s === "breaks" ? "breaks" : "conditional"}</span>`;
-                }).join("")}${p.common_space_info ? `<span class="mini cs-${esc(p.common_space_info.tier)}">${esc(p.common_space_info.mini)}</span>` : ""}</span>
+                  return `<span class="mini fit-${s} ${n === state.hc ? "cur" : ""}">${n} ${s === "works" ? "fits" : s === "breaks" ? "breaks" : "check"}</span>`;
+                }).join("")}${p.common_space_info ? `<span class="mini cs-mini-${esc(p.common_space_info.tier)}">${esc(p.common_space_info.mini)}</span>` : ""}</span>
               </span>
               <span class="base-check">${p.id === state.baseId ? svgIcon("check", 18) : ""}</span>
             </button>`).join("")}
@@ -668,7 +765,7 @@
     document.getElementById("filterChips").innerHTML = `
       <div><div class="sec-lbl">Show</div><div class="chips">
         ${chip('data-flt="fltFits"', `Fits ${state.hc}`, state.fltFits)}
-        ${stay ? chip('data-flt="fltCommon"', "Private common space", state.fltCommon) : chip('data-flt="fltWalk"', "Walkable only", state.fltWalk)}
+        ${stay ? chip('data-flt="fltCommon"', "Private lounge", state.fltCommon) : chip('data-flt="fltWalk"', "Walkable only", state.fltWalk)}
         ${chip('data-flt="fltShort"', "In / Maybe only", state.fltShort)}
       </div></div>
       <div><div class="sec-lbl">Area</div><div class="chips">
@@ -700,53 +797,110 @@
     if (state.activeSheet === "filter") renderFilter();
   }
 
-  // ---- WEIGHTS & SHARE SHEET ----
+  // ---- TRIP INTEL & SHARE SHEET ----
   function renderMore() {
-    const label = TABS.find((t) => t.id === state.tab).label;
-    document.getElementById("moreSub").textContent = `${label} rubric and board link`;
-    const body = document.getElementById("moreBody");
-    body.innerHTML = `
+    document.getElementById("moreSub").textContent = "Aug / Sep 2027 planning intel & shareable link";
+    document.getElementById("moreBody").innerHTML = `
       <div class="share-card">
         <h3>Copy Shareable Board Link</h3>
-        <p>The link encodes your Home Base, headcount, In / Maybe / Out picks, Weekend Tray and rubric weights in the URL hash.</p>
+        <p>Encodes your Home Base, group size, In / Maybe / Out picks, Weekend Tray, and preferences in the URL hash.</p>
         <button type="button" class="btn primary" data-share>Copy Shareable Board Link</button>
       </div>
       <div class="stack tight">
-        <div class="sec-lbl">${esc(label)} rubric weights</div>
-        ${(RUBRICS[state.tab] || []).map((item) => {
-          const val = state.weights[state.tab]?.[item.key] ?? item.default;
-          return `<label class="weight-item">
-            <span class="weight-head"><span>${esc(item.label)}</span><span class="num" id="wval_${item.key}">${val}%</span></span>
-            <input type="range" min="0" max="60" step="5" value="${val}" data-wkey="${item.key}" />
-          </label>`;
-        }).join("")}
-        <button type="button" class="btn" id="btnResetWeights">Reset defaults</button>
+        <div class="sec-lbl">Aug / Sep 2027 NOLA Trip Basics</div>
+        ${TRIP_BASICS.map((item) => `
+          <div class="intel-card">
+            <div class="intel-top"><h3>${esc(item.title)}</h3><span class="intel-tag">${esc(item.tag)}</span></div>
+            <p>${esc(item.body)}</p>
+            ${item.url ? `<a class="src-tag" style="align-self:flex-start;margin-left:0" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.url_label)} ${svgIcon("ext", 11)}</a>` : ""}
+          </div>
+        `).join("")}
       </div>`;
-    body.querySelectorAll('input[type="range"]').forEach((inp) => {
-      inp.addEventListener("input", () => {
-        state.weights[state.tab][inp.dataset.wkey] = Number(inp.value);
-        document.getElementById(`wval_${inp.dataset.wkey}`).textContent = `${inp.value}%`;
-        saveState();
-        renderAll();
-      });
-    });
-    document.getElementById("btnResetWeights").addEventListener("click", () => {
-      state.weights[state.tab] = defaultWeights()[state.tab];
-      saveState();
-      renderMore();
-      renderAll();
-      showToast("Weights reset to defaults");
-    });
   }
 
-  // ---- WEEKEND TRAY SHEET ----
+  // ---- SIDE-BY-SIDE STAY COMPARE SHEET ----
+  function defaultCompareIds() {
+    const stays = PLACES.filter((p) => p.tab === "stay").sort((a, b) => computeScore(b) - computeScore(a));
+    const short = stays.filter((p) => state.triage[p.id] === "in" || state.triage[p.id] === "maybe");
+    const pick = short.length >= 2 ? short.slice(0, 3) : stays.slice(0, 3);
+    return pick.map((p) => p.id);
+  }
+
+  function renderCompare() {
+    const stays = PLACES.filter((p) => p.tab === "stay").sort((a, b) => computeScore(b) - computeScore(a));
+    if (!state.compareIds.length) state.compareIds = defaultCompareIds();
+    state.compareIds = state.compareIds.filter((id) => BY_ID[id]);
+    const cols = state.compareIds.map((id) => BY_ID[id]);
+    const row = (label, fn) => `<tr><th>${esc(label)}</th>${cols.map((p) => `<td>${fn(p)}</td>`).join("")}</tr>`;
+    document.getElementById("compareBody").innerHTML = `
+      <div>
+        <div class="sec-lbl">Pick 2–4 stays to compare</div>
+        <div class="chips">
+          ${stays.map((s) => chip(`data-cmp-toggle="${esc(s.id)}"`, shortName(s), state.compareIds.includes(s.id))).join("")}
+        </div>
+      </div>
+      ${cols.length ? `<div class="cmp-wrap"><table class="cmp-table">
+        <thead><tr><th>Factor</th>${cols.map((p) => `<th>${esc(shortName(p))}<div style="font-size:11.5px;font-weight:500;color:var(--mut)">★ ${computeScore(p)} · ${esc(p.cluster)}</div></th>`).join("")}</tr></thead>
+        <tbody>
+          ${row("Common Space", (p) => esc(p.facts?.common_space || "—"))}
+          ${row("10–12 Guys", (p) => `<span class="mini fit-${getFit(p, 12).status}">${esc(getFit(p, 12).label)}</span><div style="margin-top:4px">${esc(p.facts?.layout_12 || "")}</div>`)}
+          ${row("15–18 Guys", (p) => `<span class="mini fit-${getFit(p, 18).status}">${esc(getFit(p, 18).label)}</span><div style="margin-top:4px">${esc(p.facts?.layout_18 || "")}</div>`)}
+          ${row("3-Night $/pp", (p) => `<span class="num">10p: $${p.price_pp["10"]}<br/>12p: $${p.price_pp["12"]}<br/>15p: $${p.price_pp["15"]}<br/>18p: $${p.price_pp["18"]}</span>`)}
+          ${row("Legality", (p) => esc(p.facts?.str_legality || "—"))}
+          ${row("Sunday Bags", (p) => esc(p.facts?.sunday_bag_hold || "—"))}
+          ${row("Cancel / Block", (p) => esc(p.facts?.cancellation_terms || "—"))}
+          ${row("Key Catch", (p) => `<span style="color:var(--catch)">${esc(p.card_catch || p.catches?.[0]?.text || "")}</span>`)}
+        </tbody>
+      </table></div>` : `<p style="color:var(--mut)">Select at least one stay above.</p>`}`;
+  }
+
+  // ---- SCHEDULE-AWARE WEEKEND TRAY SHEET ----
+  function resolveCoords(p) {
+    if (p.id === "in-suite-boil-chef") {
+      const b = BY_ID[state.baseId];
+      if (b) return { lat: b.lat, lon: b.lon };
+    }
+    return { lat: p.lat, lon: p.lon };
+  }
+
+  function legEstimate(a, b) {
+    if (!a || !b || a.id === b.id) return null;
+    const ca = resolveCoords(a);
+    const cb = resolveCoords(b);
+    const R = 3958.8;
+    const dLat = ((cb.lat - ca.lat) * Math.PI) / 180;
+    const dLon = ((cb.lon - ca.lon) * Math.PI) / 180;
+    const la1 = (ca.lat * Math.PI) / 180;
+    const la2 = (cb.lat * Math.PI) / 180;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(la1) * Math.cos(la2) * Math.sin(dLon / 2) ** 2;
+    const mi = 2 * R * Math.asin(Math.sqrt(h)) * 1.25;
+    if (mi <= 0.05) return "Same block / at your suite (~0m)";
+    if (mi <= 0.65) return `~${Math.max(2, Math.round((mi / 3) * 60))}m walk between stops`;
+    return `~${Math.max(5, Math.round(mi * 2.7) + 4)}m Uber between stops`;
+  }
+
   function trayIssues(hc) {
     const out = [];
     const base = BY_ID[state.baseId];
     if (base && getFit(base, hc).status !== "works") out.push(`${shortName(base)}: ${getFit(base, hc).label}`);
     for (const sl of TRAY_SLOTS) {
       const p = BY_ID[state.tray[sl.id]];
-      if (p && getFit(p, hc).status !== "works") out.push(`${sl.label.split(" (")[0]}, ${p.name}: ${getFit(p, hc).label}`);
+      if (p && getFit(p, hc, sl.id).status !== "works") out.push(`${sl.label.split(" (")[0]}, ${p.name}: ${getFit(p, hc, sl.id).label}`);
+    }
+    const friDay = BY_ID[state.tray.fri_day];
+    const thuNight = BY_ID[state.tray.thu_night];
+    if (friDay?.sober_morning && thuNight?.tab === "night") {
+      out.push(`Schedule conflict: ${friDay.name} requires a sober/early Friday morning after ${thuNight.name}.`);
+    }
+    const satDay = BY_ID[state.tray.sat_day];
+    const friNight = BY_ID[state.tray.fri_night];
+    if (satDay?.sober_morning && friNight?.tab === "night") {
+      out.push(`Schedule conflict: ${satDay.name} requires a sober/early Saturday morning after ${friNight.name}.`);
+    }
+    for (const sl of TRAY_SLOTS) {
+      if (state.tray[sl.id] === "in-suite-boil-chef" && base?.common_space_info?.tier !== "private_all") {
+        out.push(`In-suite boil needs a Private Lounge stay (Hotel Perle or The Revelry), not ${shortName(base)}.`);
+      }
     }
     return out;
   }
@@ -756,30 +910,51 @@
     const baseCost = base ? base.price_pp[String(state.hc)] || 0 : 0;
     let slotCost = 0;
     let maxRide = 0;
-    const cands = PLACES.filter((x) => x.tab !== "stay");
+    let filled = 0;
+    let lastDay = "";
+    let prevPlace = null;
+
     const slotRows = TRAY_SLOTS.map((sl) => {
+      const dayHdr = sl.day !== lastDay ? `<div class="tray-day-lbl">${esc(sl.day)}</div>` : "";
+      if (sl.day !== lastDay) prevPlace = null;
+      lastDay = sl.day;
+
       const p = BY_ID[state.tray[sl.id]];
+      let legHtml = "";
       if (p) {
-        slotCost += p.price_pp[String(state.hc)] || 0;
+        filled++;
+        slotCost += getPriceNum(p, state.hc, sl.id) || 0;
         const rt = getRoute(p);
         if (rt && rt.ride_min > maxRide) maxRide = rt.ride_min;
+        if (prevPlace) {
+          const leg = legEstimate(prevPlace, p);
+          if (leg) legHtml = `<div class="tray-leg">From ${esc(shortName(prevPlace))}: ${esc(leg)}</div>`;
+        }
+        prevPlace = p;
       }
-      return `<div class="tray-slot">
-        <div class="tray-slot-head"><span>${esc(sl.label)}</span>${p ? `<span class="num">${esc(getPrice(p))}</span>` : ""}</div>
+      const cands = PLACES.filter((x) =>
+        x.tab !== "stay" &&
+        state.triage[x.id] !== "out" &&
+        (!x.valid_slots || x.valid_slots.includes(sl.id)) &&
+        getFit(x, state.hc, sl.id).status !== "breaks"
+      );
+      const fitSl = p ? getFit(p, state.hc, sl.id) : null;
+      return `${dayHdr}${legHtml}<div class="tray-slot">
+        <div class="tray-slot-head"><span>${esc(sl.label)}</span>${p ? `<span class="num">${esc(getPrice(p, state.hc, sl.id))}</span>` : ""}</div>
         ${p ? `
           <div class="tray-pick">
             <button type="button" class="tray-name" data-open-dossier="${esc(p.id)}">
               <strong>${esc(p.name)}</strong>
-              <span class="num">${esc(formatDistBadge(p).text)} · <span class="txt-${getFit(p).status}">${esc(getFit(p).label)}</span></span>
+              <span class="num">${esc(formatDistBadge(p).text)} · <span class="txt-${fitSl.status}">${esc(fitSl.label)}</span></span>
             </button>
             <button type="button" class="btn" data-clear-slot="${sl.id}">Remove</button>
           </div>` : `
           <select class="field" data-pick-slot="${sl.id}" aria-label="Choose a venue for ${esc(sl.label)}">
-            <option value="">Choose a venue</option>
+            <option value="">Choose an open spot (${cands.length} valid)...</option>
             ${cands.map((c) => {
               const tr = state.triage[c.id];
               const prefix = tr === "in" ? "[IN] " : tr === "maybe" ? "[MAYBE] " : "";
-              return `<option value="${esc(c.id)}">${prefix}${esc(c.name)} (${esc(c.tab.toUpperCase())} · ${esc(getPrice(c))})</option>`;
+              return `<option value="${esc(c.id)}">${prefix}${esc(c.name)} (${esc(c.tab.toUpperCase())} · ${esc(getPrice(c, state.hc, sl.id))})</option>`;
             }).join("")}
           </select>`}
       </div>`;
@@ -788,19 +963,21 @@
     const warnings = trayIssues(state.hc);
     document.getElementById("trayBody").innerHTML = `
       <div class="tray-totals">
-        <div><div class="tray-stat-k">Est. Total / Person</div><div class="tray-stat-v num">$${(baseCost + slotCost).toLocaleString()}</div></div>
-        <div><div class="tray-stat-k">Longest Transfer</div><div class="tray-stat-v num">${maxRide ? `~${maxRide} min` : "Walkable"}</div></div>
-        <div class="tray-basis">${esc(base?.name || "")} ($${baseCost}/pp) + planned slots ($${slotCost}/pp) at ${state.hc} guys. Excludes flights and extra Ubers.</div>
+        <div><div class="tray-stat-k">${filled ? "Est. Planned / Person" : "Lodging Baseline / Person"}</div><div class="tray-stat-v num">$${(baseCost + slotCost).toLocaleString()}</div></div>
+        <div><div class="tray-stat-k">Longest Base Transfer</div><div class="tray-stat-v num">${!filled ? "—" : maxRide ? `~${maxRide} min` : "Walkable"}</div></div>
+        <div class="tray-basis">${filled} of 8 slots filled · ${esc(base?.name || "")} ($${baseCost}/pp) + planned slots ($${slotCost}/pp) at ${state.hc} guys. Excludes flights &amp; extra Ubers.</div>
       </div>
       <div class="hc-check">
-        ${[12, 15, 18].map((n) => {
+        ${HEADCOUNTS.map((n) => {
           const k = trayIssues(n).length;
-          return `<span class="fit-${k ? (n === state.hc ? "breaks" : "conditional") : "works"} num ${n === state.hc ? "cur" : ""}">${n} guys: ${k ? `${k} to check` : "all fit"}</span>`;
+          return `<span class="fit-${k ? (n === state.hc ? "breaks" : "conditional") : "works"} num ${n === state.hc ? "cur" : ""}">${n}p: ${!filled && !k ? "base fits" : k ? `${k} to check` : "all fit"}</span>`;
         }).join("")}
       </div>
       ${warnings.length
-        ? `<div class="note-row catch"><strong>Check at ${state.hc} guys</strong>${warnings.map((w) => `<div>${esc(w)}</div>`).join("")}</div>`
-        : `<div class="note-row pro">All selected housing and slots fit cleanly at <strong>${state.hc} guys</strong>.</div>`}
+        ? `<div class="note-row catch"><strong>Check at ${state.hc} guys</strong>${warnings.map((w) => `<div>• ${esc(w)}</div>`).join("")}</div>`
+        : filled
+          ? `<div class="note-row pro">All ${filled} planned slots and your Home Base fit cleanly at <strong>${state.hc} guys</strong>.</div>`
+          : `<div class="note-row pro">0 of 8 slots planned yet — pick slots below (each dropdown only shows spots open for that day/time).</div>`}
       ${slotRows}
       <div class="row-btns">
         <button type="button" class="btn primary grow" data-share>Copy Shareable Board Link</button>
@@ -814,13 +991,18 @@
     if (!p) return;
     const slot = Object.entries(state.tray).find(([, pid]) => pid === p.id)?.[0] || "";
     const isBase = p.id === state.baseId;
+    const validSlots = p.valid_slots ? TRAY_SLOTS.filter((sl) => p.valid_slots.includes(sl.id)) : TRAY_SLOTS;
     document.getElementById("dossierFoot").innerHTML = `
       ${triageHtml(p)}
       ${p.tab === "stay"
         ? `<button type="button" class="btn grow ${isBase ? "soft" : "primary"}" data-set-base="${esc(p.id)}">${isBase ? "Active Home Base" : "Set as Home Base"}</button>`
         : `<select class="field grow ${slot ? "assigned" : ""}" data-assign="${esc(p.id)}" aria-label="Weekend Tray slot">
             <option value="">Add to Tray</option>
-            ${TRAY_SLOTS.map((sl) => `<option value="${sl.id}" ${slot === sl.id ? "selected" : ""}>${esc(sl.label)}</option>`).join("")}
+            ${validSlots.map((sl) => {
+              const cur = state.tray[sl.id];
+              const occ = cur && cur !== p.id ? ` (replaces ${shortName(BY_ID[cur])})` : "";
+              return `<option value="${sl.id}" ${slot === sl.id ? "selected" : ""}>${esc(sl.label)}${esc(occ)}</option>`;
+            }).join("")}
           </select>`}`;
   }
 
@@ -859,30 +1041,10 @@
             `<button type="button" class="gal-thumb ${i === idx ? "active" : ""}" data-gal-idx="${i}" aria-label="Show photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy" /></button>`).join("")}</div>` : ""}
         </div>` : ""}
 
-      ${p.common_space_info ? `<section>
-        <div class="sec-lbl">Common space for all 12–18 guys</div>
-        <div class="cs-dossier-box tier-${esc(p.common_space_info.tier)}">
-          <span class="cs-pill cs-${esc(p.common_space_info.tier)}">${esc(p.common_space_info.badge)}</span>
-          <p>${esc(p.common_space_info.how_it_works)}</p>
-        </div>
-      </section>` : ""}
-
       <section>
-        <div class="sec-lbl">Pros · ${esc(p.social_pulse?.consensus || "Verified")}</div>
-        <p class="lede">${esc(p.social_pulse?.summary || "")}</p>
-        <div class="notes-list">${(p.pros || []).map((pr) => `<div class="note-row pro">${esc(pr.text)} ${sourceTag(pr)}</div>`).join("")}</div>
-        ${p.also_works?.length ? `<div class="chips also">${p.also_works.map((a) => `<span class="also-chip">Also works: ${esc(a)}</span>`).join("")}</div>` : ""}
-      </section>
-
-      <section>
-        <div class="sec-lbl">Catches &amp; tradeoffs</div>
-        <div class="notes-list">${(p.catches || []).map((c) => `<div class="note-row catch">${esc(c.text)} ${sourceTag(c)}</div>`).join("")}</div>
-      </section>
-
-      <section>
-        <div class="sec-lbl">12 / 15 / 18 guys · ${esc(p.price_pp.basis)}</div>
+        <div class="sec-lbl">10 / 12 / 15 / 18 guys · ${esc(p.price_pp.basis)}</div>
         <div class="hc-matrix">
-          ${[12, 15, 18].map((n) => {
+          ${HEADCOUNTS.map((n) => {
             const f = getFit(p, n);
             return `<div class="hc-cell ${state.hc === n ? "active-hc" : ""}">
               <div class="hc-cell-top"><span>${n} guys</span><span class="num">${esc(getPrice(p, n))}</span></div>
@@ -897,6 +1059,18 @@
         <div class="sec-lbl">Transit from ${esc(base?.name || "Home Base")}</div>
         <p class="transit num">${r.walk_min} min walk (${r.walk_mi} mi) · ~${r.ride_min} min Uber XL${r.late_note ? ` · ${esc(r.late_note)}` : ""}</p>
       </section>` : ""}
+
+      <section>
+        <div class="sec-lbl">Pros · ${esc(p.social_pulse?.consensus || "Verified")}</div>
+        <p class="lede">${esc(p.social_pulse?.summary || "")}</p>
+        <div class="notes-list">${(p.pros || []).map((pr) => `<div class="note-row pro">${esc(pr.text)} ${sourceTag(pr)}</div>`).join("")}</div>
+        ${p.also_works?.length ? `<div class="chips also">${p.also_works.map((a) => `<span class="also-chip">Also works: ${esc(a)}</span>`).join("")}</div>` : ""}
+      </section>
+
+      <section>
+        <div class="sec-lbl">Catches &amp; tradeoffs</div>
+        <div class="notes-list">${(p.catches || []).map((c) => `<div class="note-row catch">${esc(c.text)} ${sourceTag(c)}</div>`).join("")}</div>
+      </section>
 
       <section>
         <div class="sec-lbl">Verified facts</div>
@@ -1042,6 +1216,32 @@
     else if ((el = t("#dossierBody .reel"))) {
       const p = BY_ID[el.dataset.reelId];
       openLightbox(p.photos, state.reelIdx[p.id] || 0, p.name);
+    } else if ((el = t("[data-scroll-card]"))) {
+      const pid = el.dataset.scrollCard;
+      const target = BY_ID[pid];
+      if (!target) return;
+      if (state.tab !== target.tab) { state.tab = target.tab; state.cluster = "all"; renderAll(); }
+      if (state.mapOpen) openMobileMap(false);
+      setTimeout(() => {
+        const card = document.querySelector(`.card[data-id="${pid}"]`);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+          card.classList.add("flash");
+          setTimeout(() => card.classList.remove("flash"), 1400);
+        }
+      }, 60);
+    } else if (t("#prefToggle")) {
+      state.prefOpen = !state.prefOpen;
+      renderPrefDropdown();
+    } else if (t("#btnCompare")) {
+      renderCompare();
+      openSheet("compare");
+    } else if ((el = t("[data-cmp-toggle]"))) {
+      const id = el.dataset.cmpToggle;
+      if (state.compareIds.includes(id)) state.compareIds = state.compareIds.filter((x) => x !== id);
+      else if (state.compareIds.length < 4) state.compareIds.push(id);
+      else showToast("Compare up to 4 stays at once");
+      renderCompare();
     } else if ((el = t("[data-open-dossier]"))) openDossier(el.dataset.openDossier);
     else if ((el = t("[data-tab]"))) setTab(el.dataset.tab);
     else if (t("[data-map-toggle]")) openMobileMap(!state.mapOpen);

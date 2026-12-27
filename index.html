@@ -34,7 +34,17 @@
     <section class="listpane" aria-label="Research cards">
       <div class="substrip">
         <p class="list-summary num" id="listSummary">Loading research dossier...</p>
-        <button type="button" class="chip quick" id="quickToggle"></button>
+        <div class="substrip-acts">
+          <button type="button" class="chip quick" id="btnCompare" hidden>Compare</button>
+          <button type="button" class="chip quick" id="quickToggle"></button>
+        </div>
+      </div>
+      <div class="pref-drop" id="prefDrop">
+        <button type="button" class="pref-toggle" id="prefToggle" aria-expanded="false">
+          <span class="pref-toggle-l"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg><span id="prefLabel">Preferences</span></span>
+          <span class="pref-toggle-r"><span id="prefSummary" class="pref-sum"></span><svg class="ic pref-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+        </button>
+        <div class="pref-body" id="prefBody" hidden></div>
       </div>
       <div class="grid" id="cardGrid"></div>
     </section>
@@ -85,12 +95,23 @@
     <div class="sheet-grab" aria-hidden="true"></div>
     <div class="sheet-head">
       <div class="sheet-titles">
-        <h2 id="moreTitle">Weights &amp; share</h2>
+        <h2 id="moreTitle">Trip intel &amp; share</h2>
         <p id="moreSub"></p>
       </div>
       <button type="button" class="sheet-close" data-close-sheet aria-label="Close"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="sheet-body" id="moreBody"></div>
+  </div>
+  <div class="sheet" id="compareSheet" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div class="sheet-titles">
+        <h2 id="compareTitle">Compare stays side-by-side</h2>
+        <p id="compareSub">Beds, common space, all-in $/pp &amp; policies</p>
+      </div>
+      <button type="button" class="sheet-close" data-close-sheet aria-label="Close"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="sheet-body" id="compareBody"></div>
   </div>
   <div class="sheet narrow" id="traySheet" role="dialog" aria-modal="true" aria-labelledby="trayTitle">
     <div class="sheet-grab" aria-hidden="true"></div>
