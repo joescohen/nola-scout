@@ -175,6 +175,17 @@ img { display: block; max-width: 100%; }
 .card-score { flex: none; display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 700; }
 .card-score .ic { fill: currentColor; }
 .card-meta { margin-top: 2px; font-size: 13px; color: var(--mut); }
+.card-pro {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--pine);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.card-pro strong, .card-catch strong { font-weight: 700; }
 .card-catch {
   margin-top: 4px;
   font-size: 13px;

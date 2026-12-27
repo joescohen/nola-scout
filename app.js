@@ -571,6 +571,7 @@
       const stay = p.tab === "stay";
       const price = getPrice(p);
       const meta = [p.cluster, stay ? `${price} (3 nights)` : price, stay ? "" : metaDistance(p)].filter(Boolean).join(" · ");
+      const topPro = p.pros?.[0]?.text || "";
       const topCatch = p.catches?.[0]?.text || "";
       const n = p.photos?.length || 0;
       const overlays = `
@@ -584,7 +585,8 @@
             <span class="card-score num" title="Rubric score">${svgIcon("star", 12)} ${computeScore(p)}</span>
           </div>
           <p class="card-meta num">${esc(meta)}</p>
-          ${topCatch ? `<p class="card-catch">Catch: ${esc(topCatch)}</p>` : ""}
+          ${topPro ? `<p class="card-pro"><strong>Pro:</strong> ${esc(topPro)}</p>` : ""}
+          ${topCatch ? `<p class="card-catch"><strong>Catch:</strong> ${esc(topCatch)}</p>` : ""}
         </div>
         <div class="card-foot">
           ${triageHtml(p)}
@@ -850,7 +852,14 @@
         </div>` : ""}
 
       <section>
-        <div class="sec-lbl">Catches first</div>
+        <div class="sec-lbl">Pros · ${esc(p.social_pulse?.consensus || "Verified")}</div>
+        <p class="lede">${esc(p.social_pulse?.summary || "")}</p>
+        <div class="notes-list">${(p.pros || []).map((pr) => `<div class="note-row pro">${esc(pr.text)} ${sourceTag(pr)}</div>`).join("")}</div>
+        ${p.also_works?.length ? `<div class="chips also">${p.also_works.map((a) => `<span class="also-chip">Also works: ${esc(a)}</span>`).join("")}</div>` : ""}
+      </section>
+
+      <section>
+        <div class="sec-lbl">Catches &amp; tradeoffs</div>
         <div class="notes-list">${(p.catches || []).map((c) => `<div class="note-row catch">${esc(c.text)} ${sourceTag(c)}</div>`).join("")}</div>
       </section>
 
@@ -872,13 +881,6 @@
         <div class="sec-lbl">Transit from ${esc(base?.name || "Home Base")}</div>
         <p class="transit num">${r.walk_min} min walk (${r.walk_mi} mi) · ~${r.ride_min} min Uber XL${r.late_note ? ` · ${esc(r.late_note)}` : ""}</p>
       </section>` : ""}
-
-      <section>
-        <div class="sec-lbl">Why it made the cut · ${esc(p.social_pulse?.consensus || "Verified")}</div>
-        <p class="lede">${esc(p.social_pulse?.summary || "")}</p>
-        <div class="notes-list">${(p.pros || []).map((pr) => `<div class="note-row pro">${esc(pr.text)} ${sourceTag(pr)}</div>`).join("")}</div>
-        ${p.also_works?.length ? `<div class="chips also">${p.also_works.map((a) => `<span class="also-chip">Also works: ${esc(a)}</span>`).join("")}</div>` : ""}
-      </section>
 
       <section>
         <div class="sec-lbl">Verified facts</div>
