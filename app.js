@@ -43,6 +43,10 @@
     chevR: '<path d="M9 18l6-6-6-6"/>',
     ext: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
     check: '<polyline points="20 6 9 17 4 12"/>',
+    map: '<polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><path d="M8 2v16M16 6v16"/>',
+    tray: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    star: '<polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
   };
 
   function svgIcon(name, size = 14) {
@@ -81,9 +85,10 @@
     triage: {}, // placeId -> "in" | "maybe" | "out"
     tray: {},   // slotId -> placeId
     weights: defaultWeights(),
-    reelIdx: {}, // placeId -> active photo index on card
+    reelIdx: {}, // placeId -> active photo index
     activeDossierId: null,
-    activeSheet: null, // "dossier" | "weights" | "tray"
+    activeSheet: null, // "context" | "filter" | "more" | "tray" | "dossier"
+    mapOpen: false,
     lbPhotos: [],
     lbIdx: 0,
   };
@@ -334,169 +339,13 @@
         <div class="pop-title">${esc(p.name)}</div>
         <div class="pop-meta">${esc(p.neighborhood)} · ${esc(getPrice(p))} · ${esc(dist.text)}</div>
         <div class="pop-meta" style="color:${fit.status === "works" ? "#13553c" : fit.status === "breaks" ? "#9c2322" : "#8c510a"};font-weight:700">${state.hc} guys: ${esc(fit.label)}</div>
-        <button type="button" class="pop-btn" data-open-dossier="${esc(p.id)}">Open Dossier →</button>
+        <button type="button" class="pop-btn" data-open-dossier="${esc(p.id)}">View dossier</button>
       `;
       const m = L.marker([p.lat, p.lon], { icon, zIndexOffset: isBase ? 1000 : inCurrent ? 500 : 100 })
         .addTo(markersLayer)
         .bindPopup(popHtml, { maxWidth: 260 });
       markerById[p.id] = m;
     }
-  }
-
-  function flyToPlace(id) {
-    const p = BY_ID[id];
-    if (!p || !map) return;
-    if (window.innerWidth < 1024) {
-      openMobileMap(true);
-    }
-    setTimeout(() => {
-      map.invalidateSize();
-      map.flyTo([p.lat, p.lon], p.cluster.includes("Outside") ? 12 : 15, { duration: 0.45 });
-      const m = markerById[id];
-      if (m) m.openPopup();
-    }, 60);
-  }
-
-  function recenterOnBase() {
-    const b = BY_ID[state.baseId];
-    if (!b || !map) return;
-    const sz = map.getSize();
-    if (sz.x > 0 && sz.y > 0) {
-      map.flyTo([b.lat, b.lon], 14, { duration: 0.45 });
-    } else {
-      map.setView([b.lat, b.lon], 14, { animate: false });
-    }
-  }
-
-  // ---- RENDER TOPBAR & CARDS ----
-  function renderTopbar() {
-    const baseSelect = document.getElementById("baseSelect");
-    const stays = PLACES.filter((p) => p.tab === "stay");
-    if (!baseSelect.options.length) {
-      baseSelect.innerHTML = stays.map((s) => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("");
-    }
-    baseSelect.value = state.baseId;
-
-    document.querySelectorAll(".hc-btn").forEach((btn) => {
-      btn.classList.toggle("active", Number(btn.dataset.hc) === state.hc);
-    });
-
-    document.getElementById("fltFitsNum").textContent = String(state.hc);
-    document.getElementById("fltFits").classList.toggle("active", state.fltFits);
-    document.getElementById("fltWalk").classList.toggle("active", state.fltWalk);
-    document.getElementById("fltWalk").style.display = state.tab === "stay" ? "none" : "";
-    document.getElementById("fltShort").classList.toggle("active", state.fltShort);
-
-    const tabBar = document.getElementById("tabBar");
-    tabBar.innerHTML = TABS.map((t) => {
-      const cnt = PLACES.filter((p) => p.tab === t.id).length;
-      return `<button type="button" role="tab" aria-selected="${state.tab === t.id}" class="tab-btn ${state.tab === t.id ? "active" : ""}" data-tab="${t.id}">
-        ${svgIcon(t.icon, 14)} ${t.label} <span class="cnt num">${cnt}</span>
-      </button>`;
-    }).join("");
-
-    // Populate cluster filter dynamically for active tab
-    const clusters = ["all", ...new Set(PLACES.filter((p) => p.tab === state.tab).map((p) => p.cluster))];
-    const clusterSel = document.getElementById("clusterSelect");
-    if (!clusters.includes(state.cluster)) state.cluster = "all";
-    clusterSel.innerHTML = clusters.map((c) => `<option value="${esc(c)}">${c === "all" ? "All Areas" : esc(c)}</option>`).join("");
-    clusterSel.value = state.cluster;
-
-    // Tray count
-    const trayCount = Object.values(state.tray).filter(Boolean).length;
-    document.getElementById("trayBadge").textContent = String(trayCount);
-
-    // Sync sticky map top offset with actual header height
-    const tb = document.getElementById("topbar");
-    if (tb) {
-      document.documentElement.style.setProperty("--topbar-h", `${tb.offsetHeight}px`);
-    }
-  }
-
-  function renderCards(places) {
-    const base = BY_ID[state.baseId];
-    const fitsCnt = places.filter((p) => getFit(p).status === "works").length;
-    document.getElementById("listSummary").innerHTML =
-      `Showing <strong>${places.length}</strong> ${state.tab === "stay" ? "legal housing bases" : "verified spots"} · <strong>${fitsCnt}</strong> fit ${state.hc} guys cleanly`;
-    document.getElementById("baseBanner").innerHTML =
-      `${svgIcon("home", 13)} Distances from ${esc(base ? base.name : "")}`;
-
-    const grid = document.getElementById("cardGrid");
-    if (!places.length) {
-      grid.innerHTML = `<div style="grid-column:1/-1;padding:34px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;color:var(--mut)">
-        No spots match these filters. Try clearing <strong>Fits ${state.hc}</strong>, <strong>Walkable</strong>, or your search query.
-      </div>`;
-      return;
-    }
-
-    grid.innerHTML = places.map((p) => {
-      const photos = p.photos && p.photos.length ? p.photos : [];
-      const pIdx = Math.min(state.reelIdx[p.id] || 0, Math.max(0, photos.length - 1));
-      const heroSrc = photos[pIdx] || "";
-      const score = computeScore(p);
-      const fit = getFit(p);
-      const dist = formatDistBadge(p);
-      const tr = state.triage[p.id] || "";
-      const isBase = p.id === state.baseId;
-      const topCatch = p.catches && p.catches[0] ? p.catches[0].text : "";
-      const pulse = p.social_pulse?.consensus || "";
-      const pulseCls = pulse.includes("Watch") ? "pulse-warn" : pulse.includes("Gold") ? "pulse-gold" : "";
-
-      return `<article class="card ${isBase ? "is-base" : ""} ${tr ? "triage-" + tr : ""}" data-id="${esc(p.id)}">
-        <div class="reel" data-open-dossier="${esc(p.id)}">
-          ${heroSrc ? `<img src="${esc(heroSrc)}" alt="${esc(p.name)}" loading="lazy" />` : ""}
-          <div class="reel-top">
-            <span class="score-pill num">${score} / 100</span>
-            <span class="fit-pill fit-${fit.status}">${state.hc}p · ${esc(fit.label)}</span>
-          </div>
-          ${photos.length > 1 ? `
-            <button type="button" class="reel-nav reel-prev" data-reel="-1" data-pid="${esc(p.id)}" aria-label="Previous photo">${svgIcon("chevL", 15)}</button>
-            <button type="button" class="reel-nav reel-next" data-reel="1" data-pid="${esc(p.id)}" aria-label="Next photo">${svgIcon("chevR", 15)}</button>
-          ` : ""}
-          <div class="reel-bottom">
-            <span class="photo-count num">${photos.length ? `${pIdx + 1} / ${photos.length} photos` : "No photo"}</span>
-            ${p.also_works && p.also_works.length ? `<span class="also-chip">Also: ${esc(p.also_works.join(" · "))}</span>` : ""}
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="card-head" data-open-dossier="${esc(p.id)}">
-            <div>
-              <h3 class="card-title">${esc(p.name)}</h3>
-              <div class="card-hood">${esc(p.neighborhood)}</div>
-            </div>
-          </div>
-          <p class="card-sub">${esc(p.subtitle)}</p>
-
-          <div class="fact-strip">
-            <span class="fchip num">${esc(getPrice(p))}</span>
-            <span class="fchip ${dist.cls} num">${svgIcon(dist.icon, 13)} ${esc(dist.text)}</span>
-            ${pulse ? `<span class="fchip ${pulseCls}">${esc(pulse)}</span>` : ""}
-          </div>
-
-          ${topCatch ? `<div class="catch-line"><strong>Catch:</strong>${esc(topCatch)}</div>` : ""}
-
-          <div class="card-foot">
-            <div class="triage-grp" role="group" aria-label="Shortlist triage">
-              <button type="button" class="tbtn ${tr === "in" ? "on-in" : ""}" data-triage="in" data-pid="${esc(p.id)}">In</button>
-              <button type="button" class="tbtn ${tr === "maybe" ? "on-maybe" : ""}" data-triage="maybe" data-pid="${esc(p.id)}">Maybe</button>
-              <button type="button" class="tbtn ${tr === "out" ? "on-out" : ""}" data-triage="out" data-pid="${esc(p.id)}">Out</button>
-            </div>
-            <div class="card-acts">
-              ${p.tab === "stay" ? `
-                <button type="button" class="act-btn ${isBase ? "is-active-base" : "primary"}" data-set-base="${esc(p.id)}">
-                  ${isBase ? `${svgIcon("check", 13)} Base` : "Set Base"}
-                </button>
-              ` : ""}
-              <button type="button" class="act-btn" data-locate="${esc(p.id)}" title="Show on map" aria-label="Show ${esc(p.name)} on map">
-                ${svgIcon("pin", 13)}
-              </button>
-              <button type="button" class="act-btn" data-open-dossier="${esc(p.id)}">Dossier →</button>
-            </div>
-          </div>
-        </div>
-      </article>`;
-    }).join("");
   }
 
   // ---- DETAIL DOSSIER SHEET ----
@@ -535,381 +384,581 @@
     return map[k] || k.replace(/_/g, " ");
   }
 
-  function openDossier(id) {
+  // Leaflet cannot animate inside a hidden (zero-size) container.
+  function mapVisible() {
+    if (!map || !map.getContainer().offsetWidth) return false;
+    const sz = map.getSize();
+    return sz.x > 0 && sz.y > 0;
+  }
+
+  function moveMap(latlng, zoom) {
+    if (!map) return;
+    if (mapVisible()) map.flyTo(latlng, zoom, { duration: 0.45 });
+    else map.setView(latlng, zoom, { animate: false });
+  }
+
+  function flyToPlace(id) {
     const p = BY_ID[id];
-    if (!p) return;
-    state.activeDossierId = id;
-    document.getElementById("dossierTitle").textContent = p.name;
-    document.getElementById("dossierSub").textContent = `${p.neighborhood} · ${p.address} · Verified ${p.verified_date}`;
+    if (!p || !map) return;
+    if (!isDesktop()) openMobileMap(true);
+    clearTimeout(flyToPlace._t);
+    flyToPlace._t = setTimeout(() => {
+      if (!map.getContainer().offsetWidth) return;
+      map.invalidateSize();
+      moveMap([p.lat, p.lon], p.cluster.includes("Outside") ? 12 : 15);
+      markerById[id]?.openPopup();
+    }, 80);
+  }
 
-    const photos = p.photos || [];
-    const activeIdx = Math.min(state.reelIdx[id] || 0, Math.max(0, photos.length - 1));
-    const r = getRoute(p);
-    const base = BY_ID[state.baseId];
-    const rubric = RUBRICS[p.tab] || [];
-    const score = computeScore(p);
+  function recenterOnBase() {
+    const b = BY_ID[state.baseId];
+    if (b) moveMap([b.lat, b.lon], 14);
+  }
 
-    // Current slot assignment if any
-    const assignedSlot = Object.entries(state.tray).find(([, pid]) => pid === p.id)?.[0] || "";
-
-    const body = document.getElementById("dossierBody");
-    body.innerHTML = `
-      ${photos.length ? `
-        <div>
-          <div class="gal-main" id="galMain">
-            <img id="galHero" src="${esc(photos[activeIdx])}" alt="${esc(p.name)}" />
-            <div class="reel-bottom">
-              <span class="photo-count num" id="galCounter">${activeIdx + 1} / ${photos.length} real photos (tap to zoom)</span>
-            </div>
-          </div>
-          ${photos.length > 1 ? `
-            <div class="gal-thumbs">
-              ${photos.map((src, i) => `<button type="button" class="gal-thumb ${i === activeIdx ? "active" : ""}" data-gal-idx="${i}">
-                <img src="${esc(src)}" alt="${esc(p.name)} photo ${i + 1}" loading="lazy" />
-              </button>`).join("")}
-            </div>
-          ` : ""}
-        </div>
-      ` : ""}
-
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
-        <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center">
-          <span class="score-pill num">Rubric: ${score} / 100</span>
-          ${p.tab === "stay" ? `
-            <button type="button" class="act-btn ${p.id === state.baseId ? "is-active-base" : "primary"}" data-set-base="${esc(p.id)}">
-              ${p.id === state.baseId ? "Active Home Base" : "Set as Home Base"}
-            </button>
-          ` : `
-            <select id="assignSlotSelect" class="filter-select" aria-label="Assign to Weekend Tray">
-              <option value="">+ Assign to Weekend Tray...</option>
-              ${TRAY_SLOTS.map((sl) => `<option value="${sl.id}" ${assignedSlot === sl.id ? "selected" : ""}>${esc(sl.label)}</option>`).join("")}
-            </select>
-          `}
-        </div>
-        <div class="triage-grp">
-          ${["in", "maybe", "out"].map((st) => `
-            <button type="button" class="tbtn ${state.triage[p.id] === st ? "on-" + st : ""}" data-triage="${st}" data-pid="${esc(p.id)}">${st[0].toUpperCase() + st.slice(1)}</button>
-          `).join("")}
-        </div>
-      </div>
-
-      ${r ? `
-        <div class="fact-box" style="background:var(--pine-soft);border-color:rgba(23,74,58,0.2)">
-          <div class="fact-k" style="color:var(--pine)">Transit from ${esc(base?.name || "Home Base")}</div>
-          <div class="fact-v num">${r.walk_min} min walk (${r.walk_mi} mi) · ~${r.ride_min} min Uber XL${r.late_note ? ` · ${esc(r.late_note)}` : ""}</div>
-        </div>
-      ` : ""}
-
-      <div>
-        <div class="sec-lbl">Headcount Reality (12 vs 15 vs 18 Guys) · ${esc(p.price_pp.basis)}</div>
-        <div class="hc-matrix">
-          ${[12, 15, 18].map((n) => {
-            const f = getFit(p, n);
-            return `<div class="hc-cell ${state.hc === n ? "active-hc" : ""}">
-              <div class="hc-cell-top"><span>${n} Guys</span><span class="num">${esc(getPrice(p, n))}</span></div>
-              <span class="hc-cell-status fit-${f.status}">${esc(f.label)}</span>
-              <div class="hc-cell-desc">${esc(f.detail)}</div>
-            </div>`;
-          }).join("")}
-        </div>
-      </div>
-
-      <div>
-        <div class="sec-lbl">Catches & Real Tradeoffs (Read First)</div>
-        <div class="notes-list">
-          ${(p.catches || []).map((c) => `<div class="note-row catch">
-            ${esc(c.text)}
-            <a class="src-tag" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">${esc(c.source_label)} ${svgIcon("ext", 10)}</a>
-          </div>`).join("")}
-        </div>
-      </div>
-
-      <div>
-        <div class="sec-lbl">Why It Made the Cut (${esc(p.social_pulse?.consensus || "Verified")})</div>
-        <p style="font-size:13px;color:var(--ink-2);margin-bottom:8px">${esc(p.social_pulse?.summary || "")}</p>
-        <div class="notes-list">
-          ${(p.pros || []).map((pr) => `<div class="note-row pro">
-            ${esc(pr.text)}
-            <a class="src-tag" href="${esc(pr.source_url)}" target="_blank" rel="noopener noreferrer">${esc(pr.source_label)} ${svgIcon("ext", 10)}</a>
-          </div>`).join("")}
-        </div>
-      </div>
-
-      <div>
-        <div class="sec-lbl">Standardized Facts · Hours & Next Action</div>
-        <div class="facts-grid">
-          <div class="fact-box"><div class="fact-k">Hours</div><div class="fact-v">${esc(p.hours)}</div></div>
-          <div class="fact-box"><div class="fact-k">Next Concrete Step</div><div class="fact-v">${esc(p.next_step)}</div></div>
-          ${Object.entries(p.facts || {}).map(([k, v]) => `
-            <div class="fact-box"><div class="fact-k">${esc(formatFactLabel(k))}</div><div class="fact-v">${esc(v)}</div></div>
-          `).join("")}
-        </div>
-      </div>
-
-      <div>
-        <div class="sec-lbl">Deterministic Score Breakdown</div>
-        <div class="score-rows">
-          ${rubric.map((item) => {
-            const val = p.scores?.[item.key] ?? 0;
-            return `<div class="score-row">
-              <span>${esc(item.label)}</span>
-              <div class="score-track"><div class="score-fill" style="width:${val}%"></div></div>
-              <strong class="num" style="text-align:right">${val}</strong>
-            </div>`;
-          }).join("")}
-        </div>
-      </div>
-
-      <div>
-        <div class="sec-lbl">Research Sources (Click to Verify)</div>
-        <div class="sources-row">
-          ${(p.sources || []).map((s) => `<a class="source-pill" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">
-            ${esc(s.label)} ${svgIcon("ext", 12)}
-          </a>`).join("")}
-        </div>
-      </div>
-    `;
-
-    // Wire gallery thumbs & lightbox inside dossier
-    let curGalIdx = activeIdx;
-    body.querySelectorAll(".gal-thumb").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        curGalIdx = Number(btn.dataset.galIdx);
-        document.getElementById("galHero").src = photos[curGalIdx];
-        document.getElementById("galCounter").textContent = `${curGalIdx + 1} / ${photos.length} real photos (tap to zoom)`;
-        body.querySelectorAll(".gal-thumb").forEach((b, i) => b.classList.toggle("active", i === curGalIdx));
-      });
-    });
-    const galMain = document.getElementById("galMain");
-    if (galMain) {
-      galMain.addEventListener("click", () => openLightbox(photos, curGalIdx, p.name));
+  function openMobileMap(open) {
+    if (!open && map) map.stop();
+    state.mapOpen = open;
+    document.getElementById("mapPane").classList.toggle("open", open);
+    document.body.classList.toggle("map-open", open);
+    renderDock();
+    if (open && map) {
+      map.invalidateSize();
+      const b = BY_ID[state.baseId];
+      if (b) map.setView([b.lat, b.lon], 14, { animate: false });
     }
+  }
 
-    const slotSel = document.getElementById("assignSlotSelect");
-    if (slotSel) {
-      slotSel.addEventListener("change", () => {
-        // remove existing slot for this place
-        for (const [k, v] of Object.entries(state.tray)) {
-          if (v === p.id) delete state.tray[k];
-        }
-        if (slotSel.value) {
-          state.tray[slotSel.value] = p.id;
-          state.triage[p.id] = "in";
-          showToast(`Assigned to ${TRAY_SLOTS.find((s) => s.id === slotSel.value)?.label}`);
-        }
+  const isDesktop = () => window.matchMedia("(min-width: 1024px)").matches;
+
+  function shortName(p) {
+    return p.name.replace(/\s*\(.*\)\s*$/, "");
+  }
+
+  function fitShort(place, hc = state.hc) {
+    const s = getFit(place, hc).status;
+    return s === "works" ? `Fits ${hc}` : s === "breaks" ? `Breaks at ${hc}` : "Conditional";
+  }
+
+  function metaDistance(place) {
+    const r = getRoute(place);
+    if (!r) return "";
+    return r.mode === "ride" || (r.mode !== "walk" && r.mode !== "walk_or_ride") ? `${r.ride_min}m Uber` : `${r.walk_min}m walk`;
+  }
+
+  function trayCount() {
+    return Object.values(state.tray).filter(Boolean).length;
+  }
+
+  function activeFilterCount() {
+    const stay = state.tab === "stay";
+    return [
+      state.fltFits,
+      state.fltShort,
+      state.fltWalk && !stay,
+      state.cluster !== "all",
+      state.q.trim() !== "",
+      state.sort !== "score" && !(state.sort === "dist" && stay),
+    ].filter(Boolean).length;
+  }
+
+  // ---- CHROME ----
+  function renderDock() {
+    const item = (attr, icon, label, on, extra = "") =>
+      `<button type="button" class="dock-btn ${on ? "active" : ""}" ${attr} ${on ? 'aria-current="page"' : ""}>
+        <span class="dock-ic">${svgIcon(icon, 21)}${extra}</span><span class="dock-lbl">${label}</span></button>`;
+    const n = trayCount();
+    document.getElementById("dock").innerHTML =
+      TABS.map((t) => item(`data-tab="${t.id}"`, t.icon, t.label, !state.mapOpen && state.tab === t.id)).join("") +
+      item('data-map-toggle aria-pressed="' + state.mapOpen + '"', "map", "Map", state.mapOpen) +
+      item("data-open-tray", "tray", "Tray", false, n ? `<span class="badge num">${n}</span>` : "");
+  }
+
+  function renderChrome(places) {
+    const base = BY_ID[state.baseId];
+    document.getElementById("ctxName").textContent = base ? shortName(base) : "Choose base";
+    document.getElementById("ctxHc").textContent = `· ${state.hc} guys`;
+    document.getElementById("btnContext").setAttribute("aria-label", `Trip setup: ${base?.name}, ${state.hc} guys`);
+    document.getElementById("tabBar").innerHTML = TABS.map((t) =>
+      `<button type="button" class="tab-btn ${state.tab === t.id ? "active" : ""}" data-tab="${t.id}" ${state.tab === t.id ? 'aria-current="page"' : ""}>${t.label} <span class="cnt num">${PLACES.filter((p) => p.tab === t.id).length}</span></button>`
+    ).join("");
+
+    const n = activeFilterCount();
+    const badge = document.getElementById("filterBadge");
+    badge.hidden = !n;
+    badge.textContent = String(n);
+    document.getElementById("btnFilter").setAttribute("aria-label", n ? `Filter and sort, ${n} active` : "Filter and sort");
+    document.getElementById("trayCountTop").textContent = String(trayCount());
+
+    const fits = places.filter((p) => getFit(p).status === "works").length;
+    const noun = state.tab === "stay" ? "legal stay" : "spot";
+    document.getElementById("listSummary").textContent =
+      `${places.length} ${noun}${places.length === 1 ? "" : "s"} · ${fits} fit ${state.hc}`;
+
+    const quick = document.getElementById("quickToggle");
+    const stay = state.tab === "stay";
+    const on = stay ? state.fltFits : state.fltWalk;
+    quick.textContent = stay ? `Fits ${state.hc}` : "Walkable";
+    quick.classList.toggle("active", on);
+    quick.setAttribute("aria-pressed", on);
+    renderDock();
+  }
+
+  // ---- PHOTO REEL (native swipe + hover arrows + dots) ----
+  function reelHtml(p, overlays = "", eagerFirst = false) {
+    const photos = p.photos || [];
+    const idx = Math.min(state.reelIdx[p.id] || 0, Math.max(0, photos.length - 1));
+    return `<div class="reel" data-reel-id="${esc(p.id)}">
+      <div class="reel-track">
+        ${photos.map((src, i) => `<img src="${esc(src)}" alt="${esc(p.name)} photo ${i + 1} of ${photos.length}" ${eagerFirst && i === idx ? "" : 'loading="lazy"'} draggable="false" />`).join("")}
+      </div>
+      ${overlays}
+      ${photos.length > 1 ? `
+        <button type="button" class="reel-nav reel-prev" data-reel="-1" aria-label="Previous photo">${svgIcon("chevL", 16)}</button>
+        <button type="button" class="reel-nav reel-next" data-reel="1" aria-label="Next photo">${svgIcon("chevR", 16)}</button>
+        <div class="dots" aria-hidden="true">${photos.slice(0, 7).map((_, i) => `<i class="${i === idx ? "on" : ""}"></i>`).join("")}</div>
+      ` : ""}
+    </div>`;
+  }
+
+  function syncReel(reel, idx) {
+    const id = reel.dataset.reelId;
+    state.reelIdx[id] = idx;
+    reel.querySelectorAll(".dots i").forEach((d, i) => d.classList.toggle("on", i === idx));
+    const count = reel.querySelector("[data-count]");
+    if (count) count.textContent = `${idx + 1}/${BY_ID[id].photos.length}`;
+    const scope = reel.closest("#dossierBody");
+    if (scope) scope.querySelectorAll(".gal-thumb").forEach((b, i) => {
+      b.classList.toggle("active", i === idx);
+      if (i === idx) b.parentElement.scrollTo({ left: b.offsetLeft - b.parentElement.clientWidth / 2 + 36, behavior: "smooth" });
+    });
+  }
+
+  function mountReels(root) {
+    root.querySelectorAll(".reel").forEach((reel) => {
+      const track = reel.querySelector(".reel-track");
+      track.scrollLeft = (state.reelIdx[reel.dataset.reelId] || 0) * track.clientWidth;
+      track.addEventListener("scroll", () => {
+        if (!track.clientWidth) return;
+        const idx = Math.round(track.scrollLeft / track.clientWidth);
+        if (idx !== (state.reelIdx[reel.dataset.reelId] || 0)) syncReel(reel, idx);
+      }, { passive: true });
+    });
+  }
+
+  function goToPhoto(reel, idx, smooth = true) {
+    const track = reel.querySelector(".reel-track");
+    track.scrollTo({ left: idx * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
+  }
+
+  // ---- CARDS ----
+  function triageHtml(p) {
+    const tr = state.triage[p.id];
+    return `<div class="triage-grp" role="group" aria-label="Shortlist ${esc(p.name)}">
+      ${[["in", "In"], ["maybe", "Maybe"], ["out", "Out"]].map(([v, l]) =>
+        `<button type="button" class="tbtn ${tr === v ? "on-" + v : ""}" aria-pressed="${tr === v}" data-triage="${v}" data-pid="${esc(p.id)}">${l}</button>`).join("")}
+    </div>`;
+  }
+
+  function renderCards(places) {
+    const grid = document.getElementById("cardGrid");
+    if (!places.length) {
+      grid.innerHTML = `<div class="empty">No spots match these filters.<button type="button" class="btn" data-reset-filters>Reset filters</button></div>`;
+      return;
+    }
+    grid.innerHTML = places.map((p, i) => {
+      const fit = getFit(p);
+      const isBase = p.id === state.baseId;
+      const stay = p.tab === "stay";
+      const price = getPrice(p);
+      const meta = [p.cluster, stay ? `${price} (3 nights)` : price, stay ? "" : metaDistance(p)].filter(Boolean).join(" · ");
+      const topCatch = p.catches?.[0]?.text || "";
+      const n = p.photos?.length || 0;
+      const overlays = `
+        <span class="fit-pill fit-${fit.status}">${esc(fitShort(p))}</span>
+        ${isBase ? `<span class="corner-pill">Home Base</span>` : n ? `<span class="corner-pill num" data-count>${(state.reelIdx[p.id] || 0) + 1}/${n}</span>` : ""}`;
+      return `<article class="card ${state.triage[p.id] === "out" ? "triage-out" : ""}" data-id="${esc(p.id)}">
+        <div class="card-media" data-open-dossier="${esc(p.id)}">${reelHtml(p, overlays, i < 2)}</div>
+        <div class="card-info" data-open-dossier="${esc(p.id)}" role="button" tabindex="0" aria-label="Open dossier for ${esc(p.name)}">
+          <div class="card-row1">
+            <h3 class="card-title">${esc(p.name)}</h3>
+            <span class="card-score num" title="Rubric score">${svgIcon("star", 12)} ${computeScore(p)}</span>
+          </div>
+          <p class="card-meta num">${esc(meta)}</p>
+          ${topCatch ? `<p class="card-catch">Catch: ${esc(topCatch)}</p>` : ""}
+        </div>
+        <div class="card-foot">
+          ${triageHtml(p)}
+          <div class="card-acts">
+            ${stay ? `<button type="button" class="base-toggle ${isBase ? "on" : ""}" aria-pressed="${isBase}" data-set-base="${esc(p.id)}">${isBase ? "Active Base" : "Set Base"}</button>` : ""}
+            <button type="button" class="pin-btn" data-locate="${esc(p.id)}" title="Locate on map" aria-label="Locate ${esc(p.name)} on map">${svgIcon("pin", 17)}</button>
+          </div>
+        </div>
+      </article>`;
+    }).join("");
+    mountReels(grid);
+  }
+
+  function renderAll() {
+    const visible = getFilteredPlaces();
+    renderChrome(visible);
+    renderCards(visible);
+    renderMap(visible);
+  }
+
+  // ---- CONTEXT SHEET ----
+  function renderContext() {
+    document.getElementById("contextBody").innerHTML = `
+      <div class="segmented" role="group" aria-label="Group size">
+        ${[12, 15, 18].map((n) => `<button type="button" class="${state.hc === n ? "active" : ""}" aria-pressed="${state.hc === n}" data-hc="${n}">${n} guys</button>`).join("")}
+      </div>
+      <div>
+        <div class="sec-lbl">Home Base · all distances start here</div>
+        <div class="base-list">
+          ${PLACES.filter((p) => p.tab === "stay").map((p) => `
+            <button type="button" class="base-row ${p.id === state.baseId ? "active" : ""}" aria-pressed="${p.id === state.baseId}" data-pick-base="${esc(p.id)}">
+              <span class="base-main">
+                <span class="base-name">${esc(shortName(p))}</span>
+                <span class="base-hood num">${esc(p.cluster)} · ${esc(getPrice(p))} · 3 nights</span>
+                <span class="base-fits">${[12, 15, 18].map((n) => {
+                  const s = getFit(p, n).status;
+                  return `<span class="mini fit-${s} ${n === state.hc ? "cur" : ""}">${n} ${s === "works" ? "fits" : s === "breaks" ? "breaks" : "conditional"}</span>`;
+                }).join("")}</span>
+              </span>
+              <span class="base-check">${p.id === state.baseId ? svgIcon("check", 18) : ""}</span>
+            </button>`).join("")}
+        </div>
+      </div>`;
+  }
+
+  function setBase(id) {
+    state.baseId = id;
+    saveState();
+    renderAll();
+    recenterOnBase();
+    showToast(`Home Base set to ${shortName(BY_ID[id])}`);
+  }
+
+  // ---- FILTER SHEET ----
+  function chip(attr, label, on) {
+    return `<button type="button" class="chip ${on ? "active" : ""}" aria-pressed="${on}" ${attr}>${esc(label)}</button>`;
+  }
+
+  function renderFilterFoot() {
+    const n = getFilteredPlaces().length;
+    document.getElementById("filterFoot").innerHTML =
+      `<button type="button" class="link-btn" data-reset-filters>Reset</button>
+       <button type="button" class="btn primary grow" data-close-sheet>Show ${n} spot${n === 1 ? "" : "s"}</button>`;
+  }
+
+  function renderFilterChips() {
+    const stay = state.tab === "stay";
+    const clusters = [...new Set(PLACES.filter((p) => p.tab === state.tab).map((p) => p.cluster))];
+    const sorts = [["score", "Rubric Score"], ...(stay ? [] : [["dist", "Closest to Base"]]), ["price", "Lowest $/pp"]];
+    const sort = stay && state.sort === "dist" ? "score" : state.sort;
+    document.getElementById("filterChips").innerHTML = `
+      <div><div class="sec-lbl">Show</div><div class="chips">
+        ${chip('data-flt="fltFits"', `Fits ${state.hc}`, state.fltFits)}
+        ${stay ? "" : chip('data-flt="fltWalk"', "Walkable only", state.fltWalk)}
+        ${chip('data-flt="fltShort"', "In / Maybe only", state.fltShort)}
+      </div></div>
+      <div><div class="sec-lbl">Area</div><div class="chips">
+        ${chip('data-cluster="all"', "All areas", state.cluster === "all")}
+        ${clusters.map((c) => chip(`data-cluster="${esc(c)}"`, c, state.cluster === c)).join("")}
+      </div></div>
+      <div><div class="sec-lbl">Sort</div><div class="chips">
+        ${sorts.map(([v, l]) => chip(`data-sort="${v}"`, l, sort === v)).join("")}
+      </div></div>`;
+    renderFilterFoot();
+  }
+
+  function renderFilter() {
+    document.getElementById("filterSub").textContent = `${TABS.find((t) => t.id === state.tab).label} list`;
+    document.getElementById("filterBody").innerHTML = `
+      <label class="search">${svgIcon("search", 17)}<input id="searchInput" type="search" enterkeyhint="search" placeholder="Search spots" aria-label="Search spots" value="${esc(state.q)}" /></label>
+      <div id="filterChips" class="stack"></div>`;
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.q = e.target.value;
+      renderAll();
+      renderFilterFoot();
+    });
+    renderFilterChips();
+  }
+
+  function resetFilters() {
+    Object.assign(state, { fltFits: false, fltWalk: false, fltShort: false, cluster: "all", sort: "score", q: "" });
+    renderAll();
+    if (state.activeSheet === "filter") renderFilter();
+  }
+
+  // ---- WEIGHTS & SHARE SHEET ----
+  function renderMore() {
+    const label = TABS.find((t) => t.id === state.tab).label;
+    document.getElementById("moreSub").textContent = `${label} rubric and board link`;
+    const body = document.getElementById("moreBody");
+    body.innerHTML = `
+      <div class="share-card">
+        <h3>Copy Shareable Board Link</h3>
+        <p>The link encodes your Home Base, headcount, In / Maybe / Out picks, Weekend Tray and rubric weights in the URL hash.</p>
+        <button type="button" class="btn primary" data-share>Copy Shareable Board Link</button>
+      </div>
+      <div class="stack tight">
+        <div class="sec-lbl">${esc(label)} rubric weights</div>
+        ${(RUBRICS[state.tab] || []).map((item) => {
+          const val = state.weights[state.tab]?.[item.key] ?? item.default;
+          return `<label class="weight-item">
+            <span class="weight-head"><span>${esc(item.label)}</span><span class="num" id="wval_${item.key}">${val}%</span></span>
+            <input type="range" min="0" max="60" step="5" value="${val}" data-wkey="${item.key}" />
+          </label>`;
+        }).join("")}
+        <button type="button" class="btn" id="btnResetWeights">Reset defaults</button>
+      </div>`;
+    body.querySelectorAll('input[type="range"]').forEach((inp) => {
+      inp.addEventListener("input", () => {
+        state.weights[state.tab][inp.dataset.wkey] = Number(inp.value);
+        document.getElementById(`wval_${inp.dataset.wkey}`).textContent = `${inp.value}%`;
         saveState();
         renderAll();
       });
-    }
-
-    openSheet("dossier");
-  }
-
-  // ---- WEIGHTS DRAWER (Collapsed by default) ----
-  function renderWeightsDrawer() {
-    const tabMeta = TABS.find((t) => t.id === state.tab);
-    document.getElementById("weightsTitle").textContent = `${tabMeta?.label || ""} Rubric Weights`;
-    const rubric = RUBRICS[state.tab] || [];
-    const wMap = state.weights[state.tab] || {};
-    const body = document.getElementById("weightsBody");
-    body.innerHTML = `
-      <p style="font-size:13px;color:var(--ink-2)">Slide to emphasize what matters most for <strong>${esc(tabMeta?.label)}</strong>. Underlying facts never change — only the deterministic ranking updates live.</p>
-      ${rubric.map((item) => {
-        const val = wMap[item.key] ?? item.default;
-        return `<div class="weight-item">
-          <div class="weight-head"><span>${esc(item.label)}</span><span class="num" id="wval_${item.key}">${val}%</span></div>
-          <input type="range" min="0" max="60" step="5" value="${val}" data-wkey="${item.key}" />
-        </div>`;
-      }).join("")}
-      <button type="button" class="act-btn" id="btnResetWeights" style="align-self:flex-start">Reset ${esc(tabMeta?.label)} Defaults</button>
-    `;
-
-    body.querySelectorAll('input[type="range"]').forEach((inp) => {
-      inp.addEventListener("input", () => {
-        const k = inp.dataset.wkey;
-        state.weights[state.tab][k] = Number(inp.value);
-        document.getElementById(`wval_${k}`).textContent = `${inp.value}%`;
-        saveState();
-        renderAll(false);
-      });
     });
-
     document.getElementById("btnResetWeights").addEventListener("click", () => {
-      const def = defaultWeights();
-      state.weights[state.tab] = def[state.tab];
+      state.weights[state.tab] = defaultWeights()[state.tab];
       saveState();
-      renderWeightsDrawer();
-      renderAll(false);
+      renderMore();
+      renderAll();
       showToast("Weights reset to defaults");
     });
   }
 
-  // ---- WEEKEND TRAY DRAWER ----
-  function renderTrayDrawer() {
+  // ---- WEEKEND TRAY SHEET ----
+  function trayIssues(hc) {
+    const out = [];
+    const base = BY_ID[state.baseId];
+    if (base && getFit(base, hc).status !== "works") out.push(`${shortName(base)}: ${getFit(base, hc).label}`);
+    for (const sl of TRAY_SLOTS) {
+      const p = BY_ID[state.tray[sl.id]];
+      if (p && getFit(p, hc).status !== "works") out.push(`${sl.label.split(" (")[0]}, ${p.name}: ${getFit(p, hc).label}`);
+    }
+    return out;
+  }
+
+  function renderTray() {
     const base = BY_ID[state.baseId];
     const baseCost = base ? base.price_pp[String(state.hc)] || 0 : 0;
     let slotCost = 0;
     let maxRide = 0;
-    const warnings = [];
-
-    if (base && getFit(base).status !== "works") {
-      warnings.push(`${base.name}: ${getFit(base).label} at ${state.hc} guys`);
-    }
-
+    const cands = PLACES.filter((x) => x.tab !== "stay");
     const slotRows = TRAY_SLOTS.map((sl) => {
-      const pid = state.tray[sl.id];
-      const p = pid ? BY_ID[pid] : null;
+      const p = BY_ID[state.tray[sl.id]];
       if (p) {
         slotCost += p.price_pp[String(state.hc)] || 0;
         const rt = getRoute(p);
         if (rt && rt.ride_min > maxRide) maxRide = rt.ride_min;
-        const fit = getFit(p);
-        if (fit.status !== "works") {
-          warnings.push(`${sl.label.split(" ")[0]} — ${p.name}: ${fit.label}`);
-        }
       }
-      // Options for quick picker: prioritize "in" & "maybe" venues matching non-stay
-      const cands = PLACES.filter((x) => x.tab !== "stay");
       return `<div class="tray-slot">
-        <div class="tray-slot-head">
-          <span>${esc(sl.label)}</span>
-          ${p ? `<span class="num">${esc(getPrice(p))}</span>` : ""}
-        </div>
+        <div class="tray-slot-head"><span>${esc(sl.label)}</span>${p ? `<span class="num">${esc(getPrice(p))}</span>` : ""}</div>
         ${p ? `
           <div class="tray-pick">
-            <div>
-              <div style="font-weight:700;font-size:13px">${esc(p.name)}</div>
-              <div style="font-size:11.5px;color:var(--mut)">${esc(formatDistBadge(p).text)} · <span style="font-weight:700;color:${getFit(p).status === "works" ? "#13553c" : getFit(p).status === "breaks" ? "#9c2322" : "#8c510a"}">${esc(getFit(p).label)}</span></div>
-            </div>
-            <button type="button" class="act-btn" data-clear-slot="${sl.id}">Remove</button>
-          </div>
-        ` : `
-          <select class="filter-select" data-pick-slot="${sl.id}" style="width:100%">
-            <option value="">Choose a venue...</option>
+            <button type="button" class="tray-name" data-open-dossier="${esc(p.id)}">
+              <strong>${esc(p.name)}</strong>
+              <span class="num">${esc(formatDistBadge(p).text)} · <span class="txt-${getFit(p).status}">${esc(getFit(p).label)}</span></span>
+            </button>
+            <button type="button" class="btn" data-clear-slot="${sl.id}">Remove</button>
+          </div>` : `
+          <select class="field" data-pick-slot="${sl.id}" aria-label="Choose a venue for ${esc(sl.label)}">
+            <option value="">Choose a venue</option>
             ${cands.map((c) => {
               const tr = state.triage[c.id];
               const prefix = tr === "in" ? "[IN] " : tr === "maybe" ? "[MAYBE] " : "";
               return `<option value="${esc(c.id)}">${prefix}${esc(c.name)} (${esc(c.tab.toUpperCase())} · ${esc(getPrice(c))})</option>`;
             }).join("")}
-          </select>
-        `}
+          </select>`}
       </div>`;
     }).join("");
 
-    const total = baseCost + slotCost;
-    const body = document.getElementById("trayBody");
-    body.innerHTML = `
+    const warnings = trayIssues(state.hc);
+    document.getElementById("trayBody").innerHTML = `
       <div class="tray-totals">
-        <div>
-          <div class="tray-stat-k">Est. Total / Person (${state.hc} guys)</div>
-          <div class="tray-stat-v num">$${total.toLocaleString()}</div>
-        </div>
-        <div>
-          <div class="tray-stat-k">Longest Transfer</div>
-          <div class="tray-stat-v num">${maxRide ? `~${maxRide} min` : "Walkable"}</div>
-        </div>
-        <div style="grid-column:1/-1;font-size:12px;opacity:0.9">
-          Base: <strong>${esc(base?.name || "")}</strong> ($${baseCost}/pp) + Planned Slots ($${slotCost}/pp) · Excludes flights & extra Ubers
-        </div>
+        <div><div class="tray-stat-k">Est. Total / Person</div><div class="tray-stat-v num">$${(baseCost + slotCost).toLocaleString()}</div></div>
+        <div><div class="tray-stat-k">Longest Transfer</div><div class="tray-stat-v num">${maxRide ? `~${maxRide} min` : "Walkable"}</div></div>
+        <div class="tray-basis">${esc(base?.name || "")} ($${baseCost}/pp) + planned slots ($${slotCost}/pp) at ${state.hc} guys. Excludes flights and extra Ubers.</div>
       </div>
-
-      ${warnings.length ? `
-        <div class="note-row catch">
-          <strong>Check at ${state.hc} guys:</strong><br/>
-          ${warnings.map((w) => `• ${esc(w)}`).join("<br/>")}
-        </div>
-      ` : `<div class="note-row pro">All selected housing & slots fit cleanly at <strong>${state.hc} guys</strong>.</div>`}
-
+      <div class="hc-check">
+        ${[12, 15, 18].map((n) => {
+          const k = trayIssues(n).length;
+          return `<span class="fit-${k ? (n === state.hc ? "breaks" : "conditional") : "works"} num ${n === state.hc ? "cur" : ""}">${n} guys: ${k ? `${k} to check` : "all fit"}</span>`;
+        }).join("")}
+      </div>
+      ${warnings.length
+        ? `<div class="note-row catch"><strong>Check at ${state.hc} guys</strong>${warnings.map((w) => `<div>${esc(w)}</div>`).join("")}</div>`
+        : `<div class="note-row pro">All selected housing and slots fit cleanly at <strong>${state.hc} guys</strong>.</div>`}
       ${slotRows}
+      <div class="row-btns">
+        <button type="button" class="btn primary grow" data-share>Copy Shareable Board Link</button>
+        <button type="button" class="btn" data-clear-tray>Clear</button>
+      </div>`;
+  }
 
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <button type="button" class="act-btn primary" id="trayShareBtn">Copy Shareable Board Link</button>
-        <button type="button" class="act-btn" id="trayClearAll">Clear Tray</button>
-      </div>
-    `;
+  // ---- DOSSIER ----
+  function renderDossierFoot() {
+    const p = BY_ID[state.activeDossierId];
+    if (!p) return;
+    const slot = Object.entries(state.tray).find(([, pid]) => pid === p.id)?.[0] || "";
+    const isBase = p.id === state.baseId;
+    document.getElementById("dossierFoot").innerHTML = `
+      ${triageHtml(p)}
+      ${p.tab === "stay"
+        ? `<button type="button" class="btn grow ${isBase ? "soft" : "primary"}" data-set-base="${esc(p.id)}">${isBase ? "Active Home Base" : "Set as Home Base"}</button>`
+        : `<select class="field grow ${slot ? "assigned" : ""}" data-assign="${esc(p.id)}" aria-label="Weekend Tray slot">
+            <option value="">Add to Tray</option>
+            ${TRAY_SLOTS.map((sl) => `<option value="${sl.id}" ${slot === sl.id ? "selected" : ""}>${esc(sl.label)}</option>`).join("")}
+          </select>`}`;
+  }
 
-    body.querySelectorAll("[data-clear-slot]").forEach((b) => {
-      b.addEventListener("click", () => {
-        delete state.tray[b.dataset.clearSlot];
-        saveState();
-        renderTrayDrawer();
-        renderTopbar();
-      });
-    });
-    body.querySelectorAll("[data-pick-slot]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        if (sel.value) {
-          state.tray[sel.dataset.pickSlot] = sel.value;
-          state.triage[sel.value] = "in";
-          saveState();
-          renderTrayDrawer();
-          renderAll(false);
-        }
-      });
-    });
-    document.getElementById("trayShareBtn").addEventListener("click", copyShareLink);
-    document.getElementById("trayClearAll").addEventListener("click", () => {
-      state.tray = {};
-      saveState();
-      renderTrayDrawer();
-      renderTopbar();
-      showToast("Weekend Tray cleared");
-    });
+  function assignSlot(pid, slotId) {
+    for (const [k, v] of Object.entries(state.tray)) if (v === pid) delete state.tray[k];
+    if (slotId) {
+      state.tray[slotId] = pid;
+      state.triage[pid] = "in";
+      showToast(`Assigned to ${TRAY_SLOTS.find((s) => s.id === slotId)?.label}`);
+    }
+    saveState();
+    renderAll();
+    renderDossierFoot();
+  }
+
+  function sourceTag(n) {
+    return `<a class="src-tag" href="${esc(n.source_url)}" target="_blank" rel="noopener noreferrer">${esc(n.source_label)} ${svgIcon("ext", 11)}</a>`;
+  }
+
+  function renderDossier() {
+    const p = BY_ID[state.activeDossierId];
+    if (!p) return;
+    document.getElementById("dossierTitle").textContent = p.name;
+    document.getElementById("dossierSub").textContent = `${p.neighborhood.replace(/\s*\([^)]*\d[^)]*\)/, "")} · Verified ${p.verified_date}`;
+    const photos = p.photos || [];
+    const idx = Math.min(state.reelIdx[p.id] || 0, Math.max(0, photos.length - 1));
+    const r = getRoute(p);
+    const base = BY_ID[state.baseId];
+    const fact = (k, v) => `<div class="fact-box"><div class="fact-k">${esc(k)}</div><div class="fact-v">${esc(v)}</div></div>`;
+    const body = document.getElementById("dossierBody");
+    body.innerHTML = `
+      ${photos.length ? `
+        <div class="gallery">
+          ${reelHtml(p, `<span class="corner-pill num" data-count>${idx + 1}/${photos.length}</span>`, true)}
+          ${photos.length > 1 ? `<div class="gal-thumbs">${photos.map((src, i) =>
+            `<button type="button" class="gal-thumb ${i === idx ? "active" : ""}" data-gal-idx="${i}" aria-label="Show photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy" /></button>`).join("")}</div>` : ""}
+        </div>` : ""}
+
+      <section>
+        <div class="sec-lbl">Catches first</div>
+        <div class="notes-list">${(p.catches || []).map((c) => `<div class="note-row catch">${esc(c.text)} ${sourceTag(c)}</div>`).join("")}</div>
+      </section>
+
+      <section>
+        <div class="sec-lbl">12 / 15 / 18 guys · ${esc(p.price_pp.basis)}</div>
+        <div class="hc-matrix">
+          ${[12, 15, 18].map((n) => {
+            const f = getFit(p, n);
+            return `<div class="hc-cell ${state.hc === n ? "active-hc" : ""}">
+              <div class="hc-cell-top"><span>${n} guys</span><span class="num">${esc(getPrice(p, n))}</span></div>
+              <span class="hc-cell-status fit-${f.status}">${esc(f.label)}</span>
+              <div class="hc-cell-desc">${esc(f.detail)}</div>
+            </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      ${r ? `<section>
+        <div class="sec-lbl">Transit from ${esc(base?.name || "Home Base")}</div>
+        <p class="transit num">${r.walk_min} min walk (${r.walk_mi} mi) · ~${r.ride_min} min Uber XL${r.late_note ? ` · ${esc(r.late_note)}` : ""}</p>
+      </section>` : ""}
+
+      <section>
+        <div class="sec-lbl">Why it made the cut · ${esc(p.social_pulse?.consensus || "Verified")}</div>
+        <p class="lede">${esc(p.social_pulse?.summary || "")}</p>
+        <div class="notes-list">${(p.pros || []).map((pr) => `<div class="note-row pro">${esc(pr.text)} ${sourceTag(pr)}</div>`).join("")}</div>
+        ${p.also_works?.length ? `<div class="chips also">${p.also_works.map((a) => `<span class="also-chip">Also works: ${esc(a)}</span>`).join("")}</div>` : ""}
+      </section>
+
+      <section>
+        <div class="sec-lbl">Verified facts</div>
+        <div class="facts-grid">
+          ${fact("Hours", p.hours)}${fact("Address", p.address)}${fact("Next Concrete Step", p.next_step)}
+          ${Object.entries(p.facts || {}).map(([k, v]) => fact(formatFactLabel(k), v)).join("")}
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-lbl">Score breakdown · ${computeScore(p)} / 100</div>
+        <div class="score-rows">
+          ${(RUBRICS[p.tab] || []).map((item) => {
+            const val = p.scores?.[item.key] ?? 0;
+            return `<div class="score-row"><span>${esc(item.label)}</span><div class="score-track"><div class="score-fill" style="width:${val}%"></div></div><strong class="num">${val}</strong></div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-lbl">Research sources</div>
+        <div class="chips">${(p.sources || []).map((s) => `<a class="source-pill" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ${svgIcon("ext", 12)}</a>`).join("")}</div>
+      </section>`;
+    renderDossierFoot();
+  }
+
+  function openDossier(id) {
+    if (!BY_ID[id]) return;
+    state.activeDossierId = id;
+    renderDossier();
+    openSheet("dossier");
+    document.getElementById("dossierBody").scrollTop = 0;
+    mountReels(document.getElementById("dossierBody"));
   }
 
   // ---- SHEETS & LIGHTBOX ----
+  let returnFocus = null;
   function openSheet(which) {
+    if (!state.activeSheet) returnFocus = document.activeElement;
     closeSheets(false);
     state.activeSheet = which;
     document.getElementById("backdrop").classList.add("open");
-    const mapIds = { dossier: "dossierSheet", weights: "weightsSheet", tray: "traySheet" };
-    document.getElementById(mapIds[which]).classList.add("open");
-    document.getElementById("btnWeights").classList.toggle("active", which === "weights");
-    document.getElementById("btnTray").classList.toggle("active", which === "tray");
+    document.documentElement.classList.add("locked");
+    const el = document.getElementById(`${which}Sheet`);
+    el.classList.add("open");
+    el.querySelector(".sheet-close").focus({ preventScroll: true });
   }
 
-  function closeSheets(clearState = true) {
+  function closeSheets(final = true) {
     document.getElementById("backdrop").classList.remove("open");
-    ["dossierSheet", "weightsSheet", "traySheet"].forEach((id) => {
-      document.getElementById(id).classList.remove("open");
-    });
-    document.getElementById("btnWeights").classList.remove("active");
-    document.getElementById("btnTray").classList.remove("active");
-    if (clearState) state.activeSheet = null;
+    document.querySelectorAll(".sheet").forEach((s) => { s.classList.remove("open"); s.style.transform = ""; });
+    if (!final) return;
+    document.documentElement.classList.remove("locked");
+    state.activeSheet = null;
+    returnFocus?.focus?.({ preventScroll: true });
+  }
+
+  function showLightboxPhoto() {
+    const img = document.getElementById("lbImg");
+    img.classList.remove("zoomed");
+    img.src = state.lbPhotos[state.lbIdx];
+    document.getElementById("lbCount").textContent = `${state.lbIdx + 1} / ${state.lbPhotos.length}`;
   }
 
   function openLightbox(photos, idx, title) {
     state.lbPhotos = photos;
     state.lbIdx = idx;
-    const lb = document.getElementById("lightbox");
-    document.getElementById("lbImg").src = photos[idx];
     document.getElementById("lbImg").alt = title;
-    document.getElementById("lbCount").textContent = `${idx + 1} / ${photos.length}`;
-    lb.classList.add("open");
+    showLightboxPhoto();
+    document.getElementById("lightbox").classList.add("open");
   }
 
   function stepLightbox(dir) {
     if (!state.lbPhotos.length) return;
     state.lbIdx = (state.lbIdx + dir + state.lbPhotos.length) % state.lbPhotos.length;
-    document.getElementById("lbImg").src = state.lbPhotos[state.lbIdx];
-    document.getElementById("lbCount").textContent = `${state.lbIdx + 1} / ${state.lbPhotos.length}`;
+    showLightboxPhoto();
   }
 
   function closeLightbox() {
     document.getElementById("lightbox").classList.remove("open");
-  }
-
-  function openMobileMap(open) {
-    const mp = document.getElementById("mapPane");
-    mp.classList.toggle("open", open);
-    document.getElementById("mapFabLbl").textContent = open ? "List" : "Map";
-    if (open && map) {
-      setTimeout(() => {
-        map.invalidateSize();
-        const b = BY_ID[state.baseId];
-        if (b) map.setView([b.lat, b.lon], 14, { animate: false });
-      }, 60);
-    }
   }
 
   async function copyShareLink() {
@@ -919,180 +968,188 @@
       await navigator.clipboard.writeText(url);
       showToast("Shareable board link copied to clipboard");
     } catch (_) {
-      showToast("URL updated in address bar — copy to share");
+      showToast("URL updated in address bar. Copy it to share.");
     }
-  }
-
-  function renderAll(updateMapView = true) {
-    renderTopbar();
-    const visible = getFilteredPlaces();
-    renderCards(visible);
-    renderMap(visible);
-    if (updateMapView && state.activeSheet === "dossier" && state.activeDossierId) {
-      openDossier(state.activeDossierId);
-    }
-    if (state.activeSheet === "tray") renderTrayDrawer();
   }
 
   // ---- EVENT WIRING ----
-  function wireEvents() {
-    document.getElementById("baseSelect").addEventListener("change", (e) => {
-      state.baseId = e.target.value;
-      saveState();
-      renderAll();
-      recenterOnBase();
-      showToast(`Home Base set to ${BY_ID[state.baseId]?.name}`);
-    });
+  function setTab(tab) {
+    const changed = state.tab !== tab;
+    state.tab = tab;
+    if (changed) state.cluster = "all";
+    if (tab === "stay") state.fltWalk = false;
+    saveState();
+    if (state.mapOpen) openMobileMap(false);
+    renderAll();
+    if (changed) window.scrollTo({ top: 0, behavior: "instant" });
+  }
 
-    document.querySelectorAll(".hc-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.hc = Number(btn.dataset.hc);
-        saveState();
-        renderAll();
-        showToast(`Recalculated for ${state.hc} guys`);
+  function toggleTriage(pid, val) {
+    if (state.triage[pid] === val) delete state.triage[pid];
+    else state.triage[pid] = val;
+    saveState();
+    const tr = state.triage[pid];
+    // Update in place so the list never jumps; re-filter only when the filter depends on triage.
+    if (state.fltShort) {
+      const y = window.scrollY;
+      renderAll();
+      window.scrollTo({ top: y, behavior: "instant" });
+    } else {
+      document.querySelectorAll(`[data-triage][data-pid="${pid}"]`).forEach((b) => {
+        const on = b.dataset.triage === tr;
+        b.className = `tbtn ${on ? "on-" + tr : ""}`;
+        b.setAttribute("aria-pressed", on);
       });
-    });
+      document.querySelector(`.card[data-id="${pid}"]`)?.classList.toggle("triage-out", tr === "out");
+      renderMap(getFilteredPlaces());
+    }
+  }
 
-    document.getElementById("tabBar").addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-tab]");
-      if (!btn) return;
-      state.tab = btn.dataset.tab;
-      state.cluster = "all";
-      if (state.tab === "stay") state.fltWalk = false;
+  function handleClick(e) {
+    const t = (sel) => e.target.closest(sel);
+    let el;
+    if ((el = t("[data-reel]"))) {
+      e.stopPropagation();
+      const reel = el.closest(".reel");
+      const n = BY_ID[reel.dataset.reelId].photos.length;
+      goToPhoto(reel, ((state.reelIdx[reel.dataset.reelId] || 0) + Number(el.dataset.reel) + n) % n);
+    } else if ((el = t("[data-triage]"))) toggleTriage(el.dataset.pid, el.dataset.triage);
+    else if ((el = t("[data-set-base]"))) {
+      const y = window.scrollY;
+      setBase(el.dataset.setBase);
+      window.scrollTo({ top: y, behavior: "instant" });
+      if (state.activeSheet === "dossier") renderDossierFoot();
+    } else if ((el = t("[data-locate]"))) flyToPlace(el.dataset.locate);
+    else if ((el = t("[data-gal-idx]"))) goToPhoto(el.closest(".gallery").querySelector(".reel"), Number(el.dataset.galIdx));
+    else if ((el = t("#dossierBody .reel"))) {
+      const p = BY_ID[el.dataset.reelId];
+      openLightbox(p.photos, state.reelIdx[p.id] || 0, p.name);
+    } else if ((el = t("[data-open-dossier]"))) openDossier(el.dataset.openDossier);
+    else if ((el = t("[data-tab]"))) setTab(el.dataset.tab);
+    else if (t("[data-map-toggle]")) openMobileMap(!state.mapOpen);
+    else if (t("#btnTray, [data-open-tray]")) { renderTray(); openSheet("tray"); }
+    else if (t("#btnContext")) { renderContext(); openSheet("context"); }
+    else if (t("#btnFilter")) { renderFilter(); openSheet("filter"); }
+    else if (t("#btnMore")) { renderMore(); openSheet("more"); }
+    else if ((el = t("[data-hc]"))) {
+      state.hc = Number(el.dataset.hc);
       saveState();
       renderAll();
-      if (state.activeSheet === "weights") renderWeightsDrawer();
+      renderContext();
+      showToast(`Recalculated for ${state.hc} guys`);
+    } else if ((el = t("[data-pick-base]"))) {
+      setBase(el.dataset.pickBase);
+      closeSheets();
+    } else if (t("#quickToggle")) {
+      const key = state.tab === "stay" ? "fltFits" : "fltWalk";
+      state[key] = !state[key];
+      renderAll();
+    } else if ((el = t("[data-flt]"))) {
+      state[el.dataset.flt] = !state[el.dataset.flt];
+      renderAll();
+      renderFilterChips();
+    } else if ((el = t("[data-cluster]"))) {
+      state.cluster = el.dataset.cluster;
+      renderAll();
+      renderFilterChips();
+    } else if ((el = t("[data-sort]"))) {
+      state.sort = el.dataset.sort;
+      renderAll();
+      renderFilterChips();
+    } else if (t("[data-reset-filters]")) resetFilters();
+    else if ((el = t("[data-clear-slot]"))) {
+      delete state.tray[el.dataset.clearSlot];
+      saveState();
+      renderTray();
+      renderAll();
+    } else if (t("[data-clear-tray]")) {
+      state.tray = {};
+      saveState();
+      renderTray();
+      renderAll();
+      showToast("Weekend Tray cleared");
+    } else if (t("[data-share]")) copyShareLink();
+    else if (t("[data-close-sheet]") || e.target.id === "backdrop") closeSheets();
+  }
+
+  function swipe(el, onEnd, onMove) {
+    let x = 0, y = 0, on = false;
+    el.addEventListener("touchstart", (e) => {
+      on = e.touches.length === 1;
+      if (on) ({ clientX: x, clientY: y } = e.touches[0]);
+    }, { passive: true });
+    el.addEventListener("touchmove", (e) => {
+      if (on && onMove) onMove(e.touches[0].clientY - y);
+    }, { passive: true });
+    el.addEventListener("touchend", (e) => {
+      if (on) onEnd(e.changedTouches[0].clientX - x, e.changedTouches[0].clientY - y);
+      on = false;
+    }, { passive: true });
+  }
+
+  function wireEvents() {
+    document.body.addEventListener("click", handleClick);
+
+    document.body.addEventListener("change", (e) => {
+      const pick = e.target.closest("[data-pick-slot]");
+      if (pick && pick.value) {
+        state.tray[pick.dataset.pickSlot] = pick.value;
+        state.triage[pick.value] = "in";
+        saveState();
+        renderTray();
+        renderAll();
+      }
+      const assign = e.target.closest("[data-assign]");
+      if (assign) assignSlot(assign.dataset.assign, assign.value);
     });
 
-    document.getElementById("fltFits").addEventListener("click", () => {
-      state.fltFits = !state.fltFits;
-      renderAll();
-    });
-    document.getElementById("fltWalk").addEventListener("click", () => {
-      state.fltWalk = !state.fltWalk;
-      renderAll();
-    });
-    document.getElementById("fltShort").addEventListener("click", () => {
-      state.fltShort = !state.fltShort;
-      renderAll();
-    });
-    document.getElementById("clusterSelect").addEventListener("change", (e) => {
-      state.cluster = e.target.value;
-      renderAll();
-    });
-    document.getElementById("sortSelect").addEventListener("change", (e) => {
-      state.sort = e.target.value;
-      renderAll();
-    });
-    document.getElementById("searchInput").addEventListener("input", (e) => {
-      state.q = e.target.value;
-      renderAll();
-    });
     document.getElementById("chkAllPins").addEventListener("change", (e) => {
       state.showAllPins = e.target.checked;
-      renderAll(false);
+      renderMap(getFilteredPlaces());
     });
     document.getElementById("btnRecenter").addEventListener("click", recenterOnBase);
 
-    document.getElementById("btnWeights").addEventListener("click", () => {
-      if (state.activeSheet === "weights") closeSheets();
-      else {
-        renderWeightsDrawer();
-        openSheet("weights");
-      }
-    });
-    document.getElementById("btnTray").addEventListener("click", () => {
-      if (state.activeSheet === "tray") closeSheets();
-      else {
-        renderTrayDrawer();
-        openSheet("tray");
-      }
-    });
-    document.getElementById("btnShare").addEventListener("click", copyShareLink);
-
-    document.getElementById("mapFab").addEventListener("click", () => {
-      const isOpen = document.getElementById("mapPane").classList.contains("open");
-      openMobileMap(!isOpen);
-    });
-    document.getElementById("mapClose").addEventListener("click", () => openMobileMap(false));
-
-    document.getElementById("backdrop").addEventListener("click", () => closeSheets());
-    document.querySelectorAll("[data-close-sheet]").forEach((b) => b.addEventListener("click", () => closeSheets()));
-
-    // Delegated clicks on cards, map popups & dossier buttons
-    document.body.addEventListener("click", (e) => {
-      const reelBtn = e.target.closest("[data-reel]");
-      if (reelBtn) {
-        e.stopPropagation();
-        const pid = reelBtn.dataset.pid;
-        const p = BY_ID[pid];
-        if (!p || !p.photos?.length) return;
-        const cur = state.reelIdx[pid] || 0;
-        state.reelIdx[pid] = (cur + Number(reelBtn.dataset.reel) + p.photos.length) % p.photos.length;
-        renderAll(false);
-        return;
-      }
-
-      const triageBtn = e.target.closest("[data-triage]");
-      if (triageBtn) {
-        e.stopPropagation();
-        const pid = triageBtn.dataset.pid;
-        const val = triageBtn.dataset.triage;
-        if (state.triage[pid] === val) delete state.triage[pid];
-        else state.triage[pid] = val;
-        saveState();
-        renderAll();
-        return;
-      }
-
-      const baseBtn = e.target.closest("[data-set-base]");
-      if (baseBtn) {
-        e.stopPropagation();
-        state.baseId = baseBtn.dataset.setBase;
-        saveState();
-        renderAll();
-        recenterOnBase();
-        showToast(`Home Base set to ${BY_ID[state.baseId]?.name}`);
-        return;
-      }
-
-      const locBtn = e.target.closest("[data-locate]");
-      if (locBtn) {
-        e.stopPropagation();
-        flyToPlace(locBtn.dataset.locate);
-        return;
-      }
-
-      const dosBtn = e.target.closest("[data-open-dossier]");
-      if (dosBtn) {
-        openDossier(dosBtn.dataset.openDossier);
-        return;
-      }
+    // Drag the grab handle or header down to dismiss a bottom sheet.
+    document.querySelectorAll(".sheet").forEach((sheet) => {
+      sheet.querySelectorAll(".sheet-grab, .sheet-head").forEach((h) => swipe(h,
+        (_, dy) => { sheet.style.transform = ""; if (!isDesktop() && dy > 90) closeSheets(); },
+        (dy) => { if (!isDesktop() && dy > 0) sheet.style.transform = `translateY(${dy}px)`; }));
     });
 
-    // Lightbox controls
     document.getElementById("lbPrev").addEventListener("click", () => stepLightbox(-1));
     document.getElementById("lbNext").addEventListener("click", () => stepLightbox(1));
     document.getElementById("lbClose").addEventListener("click", closeLightbox);
-    document.getElementById("lightbox").addEventListener("click", (e) => {
-      if (e.target.id === "lightbox") closeLightbox();
+    document.getElementById("lbImg").addEventListener("click", (e) => {
+      const stage = document.getElementById("lbStage");
+      e.target.classList.toggle("zoomed");
+      stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+      stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+    });
+    document.getElementById("lbStage").addEventListener("click", (e) => {
+      if (e.target.id === "lbStage") closeLightbox();
+    });
+    swipe(document.getElementById("lbStage"), (dx) => {
+      if (Math.abs(dx) > 50 && !document.getElementById("lbImg").classList.contains("zoomed")) stepLightbox(dx < 0 ? 1 : -1);
     });
 
     document.addEventListener("keydown", (e) => {
+      const lb = document.getElementById("lightbox").classList.contains("open");
       if (e.key === "Escape") {
-        if (document.getElementById("lightbox").classList.contains("open")) closeLightbox();
+        if (lb) closeLightbox();
         else if (state.activeSheet) closeSheets();
-        else if (document.getElementById("mapPane").classList.contains("open")) openMobileMap(false);
-      } else if (document.getElementById("lightbox").classList.contains("open")) {
-        if (e.key === "ArrowLeft") stepLightbox(-1);
-        if (e.key === "ArrowRight") stepLightbox(1);
+        else if (state.mapOpen) openMobileMap(false);
+      } else if (lb && e.key === "ArrowLeft") stepLightbox(-1);
+      else if (lb && e.key === "ArrowRight") stepLightbox(1);
+      else if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("card-info")) {
+        e.preventDefault();
+        openDossier(e.target.dataset.openDossier);
       }
     });
 
     window.addEventListener("resize", () => {
-      const tb = document.getElementById("topbar");
-      if (tb) document.documentElement.style.setProperty("--topbar-h", `${tb.offsetHeight}px`);
-      if (map) map.invalidateSize();
+      if (isDesktop() && state.mapOpen) openMobileMap(false);
+      document.querySelectorAll(".reel").forEach((r) => goToPhoto(r, state.reelIdx[r.dataset.reelId] || 0, false));
+      if (map && map.getContainer().offsetWidth) map.invalidateSize();
     });
   }
 
