@@ -360,7 +360,12 @@
   function recenterOnBase() {
     const b = BY_ID[state.baseId];
     if (!b || !map) return;
-    map.flyTo([b.lat, b.lon], 14, { duration: 0.45 });
+    const sz = map.getSize();
+    if (sz.x > 0 && sz.y > 0) {
+      map.flyTo([b.lat, b.lon], 14, { duration: 0.45 });
+    } else {
+      map.setView([b.lat, b.lon], 14, { animate: false });
+    }
   }
 
   // ---- RENDER TOPBAR & CARDS ----
@@ -899,7 +904,11 @@
     mp.classList.toggle("open", open);
     document.getElementById("mapFabLbl").textContent = open ? "List" : "Map";
     if (open && map) {
-      setTimeout(() => map.invalidateSize(), 60);
+      setTimeout(() => {
+        map.invalidateSize();
+        const b = BY_ID[state.baseId];
+        if (b) map.setView([b.lat, b.lon], 14, { animate: false });
+      }, 60);
     }
   }
 

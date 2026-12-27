@@ -729,6 +729,7 @@ img { display: block; max-width: 100%; }
   }
   .mappane.open { display: flex; }
   .mappane.open .map-shell { border-radius: 0; border: 0; }
+  .mappane.open .map-overlay-top { right: 62px; top: calc(env(safe-area-inset-top, 0px) + 14px); }
   .map-legend { display: none; }
   .map-close {
     display: grid;
