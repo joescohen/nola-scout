@@ -12,6 +12,8 @@
   const RUBRICS = DATA.rubrics;
   const HEADCOUNTS = DATA.meta.headcounts || [10, 12, 15, 18];
   const TRIP_BASICS = DATA.trip_basics || [];
+  const AUDITED_OUT = DATA.audited_out || [];
+  const PRIOR_MAP = DATA.prior_page_map || [];
 
   const TABS = [
     { id: "stay", label: "Stay", icon: "home" },
@@ -742,6 +744,10 @@
     quick.classList.toggle("active", on);
     quick.setAttribute("aria-pressed", on);
     document.getElementById("btnCompare").hidden = !stay;
+    const outCnt = AUDITED_OUT.filter((x) => x.tab === state.tab).length;
+    const btnOut = document.getElementById("btnRuledOut");
+    btnOut.hidden = !outCnt;
+    if (outCnt) btnOut.textContent = `Ruled out (${outCnt})`;
     renderPrefDropdown();
     renderDock();
   }
@@ -1000,15 +1006,50 @@
     if (state.activeSheet === "filter") renderFilter();
   }
 
-  // ---- TRIP INTEL & SHARE SHEET ----
-  function renderMore() {
-    document.getElementById("moreSub").textContent = "Aug / Sep 2027 planning intel & shareable link";
+  // ---- TRIP INTEL, AUDITED OUT & SHARE SHEET ----
+  function renderMore(focusTab = null) {
+    document.getElementById("moreSub").textContent = "Audited & ruled-out log, prior-page map & Aug/Sep intel";
+    const sortedOut = [...AUDITED_OUT].sort((a, b) => {
+      if (focusTab) {
+        const am = a.tab === focusTab ? 0 : 1;
+        const bm = b.tab === focusTab ? 0 : 1;
+        if (am !== bm) return am - bm;
+      }
+      return 0;
+    });
+    const jumpChips = (ids) => (ids || []).filter((id) => BY_ID[id]).map((id) =>
+      `<button type="button" class="chip quick" data-open-dossier="${esc(id)}">${esc(shortName(BY_ID[id]))}</button>`
+    ).join("");
     document.getElementById("moreBody").innerHTML = `
       <div class="share-card">
         <h3>Copy Shareable Board Link</h3>
         <p>Encodes your Home Base, group size, In / Maybe / Out picks, Weekend Tray, and preferences in the URL hash.</p>
         <button type="button" class="btn primary" data-share>Copy Shareable Board Link</button>
       </div>
+      ${PRIOR_MAP.length ? `<div class="stack tight" id="lineageSec">
+        <div class="sec-lbl">Earlier Vibe Selector (Base A / B / C) → NOLA Scout</div>
+        ${PRIOR_MAP.map((m) => `
+          <div class="intel-card">
+            <div class="intel-top"><h3>Base ${esc(m.letter)}: ${esc(m.prior_name)}</h3><span class="intel-tag">Mapped</span></div>
+            <p>${esc(m.summary)}</p>
+            ${m.active_ids?.length ? `<div class="chips">${jumpChips(m.active_ids)}</div>` : ""}
+          </div>
+        `).join("")}
+      </div>` : ""}
+      ${sortedOut.length ? `<div class="stack tight" id="auditedOutSec">
+        <div class="sec-lbl">Audited &amp; Ruled Out (${sortedOut.length} tracked · never silently dropped)</div>
+        ${sortedOut.map((item) => `
+          <div class="intel-card out-card ${focusTab && item.tab === focusTab ? "focus-tab" : ""}">
+            <div class="intel-top"><h3>${esc(item.name)}</h3><span class="intel-tag out-tag">${esc(item.status)}</span></div>
+            ${item.prior_ref ? `<div class="out-ref">${esc(item.prior_ref)}</div>` : ""}
+            <p>${esc(item.reason)}</p>
+            <div class="out-foot">
+              ${item.source_url ? `<a class="src-tag" style="margin-left:0" href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">${esc(item.source_label || "Source")} ${svgIcon("ext", 11)}</a>` : ""}
+              ${item.replacement_ids?.length ? `<div class="chips"><span class="out-instead">Use instead:</span>${jumpChips(item.replacement_ids)}</div>` : ""}
+            </div>
+          </div>
+        `).join("")}
+      </div>` : ""}
       <div class="stack tight">
         <div class="sec-lbl">Aug / Sep 2027 NOLA Trip Basics</div>
         ${TRIP_BASICS.map((item) => `
@@ -1451,7 +1492,11 @@
     else if (t("#btnTray, [data-open-tray]")) { renderTray(); openSheet("tray"); }
     else if (t("#btnContext")) { renderContext(); openSheet("context"); }
     else if (t("#btnFilter")) { renderFilter(); openSheet("filter"); }
-    else if (t("#btnMore")) { renderMore(); openSheet("more"); }
+    else if (t("#btnRuledOut")) {
+      renderMore(state.tab);
+      openSheet("more");
+      setTimeout(() => document.getElementById("auditedOutSec")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+    } else if (t("#btnMore")) { renderMore(); openSheet("more"); }
     else if ((el = t("[data-hc]"))) {
       state.hc = Number(el.dataset.hc);
       saveState();

@@ -1,7 +1,7 @@
 window.NOLA_SCOUT_DATA = {
   "meta": {
     "title": "NOLA Scout",
-    "subtitle": "New Orleans Bachelor Party Research Hub \u00b7 Aug / Sep 2027 (Thu\u2013Sun)",
+    "subtitle": "New Orleans Bachelor Party Research Hub · Aug / Sep 2027 (Thu–Sun)",
     "verified_date": "2026-12-27",
     "default_base": "hotel-perle",
     "default_headcount": 12,
@@ -26,7 +26,7 @@ window.NOLA_SCOUT_DATA = {
       },
       {
         "key": "headcount_flex",
-        "label": "Headcount Flex (10\u219218)",
+        "label": "Headcount Flex (10→18)",
         "default": 5
       },
       {
@@ -43,7 +43,7 @@ window.NOLA_SCOUT_DATA = {
     "day": [
       {
         "key": "group_flow",
-        "label": "10\u201318 Group Flow",
+        "label": "10–18 Group Flow",
         "default": 8
       },
       {
@@ -75,7 +75,7 @@ window.NOLA_SCOUT_DATA = {
       },
       {
         "key": "group_fit",
-        "label": "10\u201318 Group & PDR Fit",
+        "label": "10–18 Group & PDR Fit",
         "default": 8
       },
       {
@@ -97,7 +97,7 @@ window.NOLA_SCOUT_DATA = {
     "night": [
       {
         "key": "group_entry_ease",
-        "label": "10\u201318 Door & Space Ease",
+        "label": "10–18 Door & Space Ease",
         "default": 9
       },
       {
@@ -126,42 +126,42 @@ window.NOLA_SCOUT_DATA = {
     {
       "title": "COOLinary New Orleans (August Bonus)",
       "tag": "Money Saver",
-      "body": "Runs all of August (some spots extend into early Sep). Latest 2026 baseline: 2-course lunches $28 or less, 3-course dinners/brunches $58 or less at top restaurants (Arnaud's, Brennan's, Palace Cafe, etc.). 2027 menus publish ~July 2027 \u2014 confirm large-group eligibility when booking.",
+      "body": "Runs all of August (some spots extend into early Sep). Latest 2026 baseline: 2-course lunches $28 or less, 3-course dinners/brunches $58 or less at top restaurants (Arnaud's, Brennan's, Palace Cafe, etc.). 2027 menus publish ~July 2027 — confirm large-group eligibility when booking.",
       "url": "https://www.neworleans.com/coolinary/",
       "url_label": "NewOrleans.com COOLinary"
     },
     {
       "title": "Aug / Sep Weather, Heat & Hurricane Refunds",
       "tag": "Critical",
-      "body": "NOAA 1991\u20132020 normals: August averages 91\u00b0F high / 77\u00b0F low (12 rain days); September averages 88\u00b0F / 74\u00b0F (8 rain days). Peak Atlantic hurricane season \u2014 insist on refundable hotel/block rates or trip cancellation insurance, schedule swamp/outdoor outings in the morning, and keep AC backups (WWII Museum, Rock 'n' Bowl, Sazerac House).",
+      "body": "NOAA 1991–2020 normals: August averages 91°F high / 77°F low (12 rain days); September averages 88°F / 74°F (8 rain days). Peak Atlantic hurricane season — insist on refundable hotel/block rates or trip cancellation insurance, schedule swamp/outdoor outings in the morning, and keep AC backups (WWII Museum, Rock 'n' Bowl, Sazerac House).",
       "url": "https://www.weather.gov/lix/",
       "url_label": "NWS New Orleans"
     },
     {
       "title": "Labor Day / Southern Decadence & Late-Aug Closures",
       "tag": "Dates Alert",
-      "body": "Sep 2\u20135, 2027 is Labor Day + Southern Decadence \u2014 French Quarter crowds and hotel rates spike sharply. Separately, several independent NOLA restaurants take 1\u20132 week staff breaks in mid-to-late August; always reconfirm open hours 30 days out.",
+      "body": "Sep 2–5, 2027 is Labor Day + Southern Decadence — French Quarter crowds and hotel rates spike sharply. Separately, several independent NOLA restaurants take 1–2 week staff breaks in mid-to-late August; always reconfirm open hours 30 days out.",
       "url": "https://www.neworleans.com/events/",
       "url_label": "NOLA Events Calendar"
     },
     {
-      "title": "MSY Airport Transfers for 10\u201318 Guys",
+      "title": "MSY Airport Transfers for 10–18 Guys",
       "tag": "Logistics",
-      "body": "Fixed airport taxi to CBD/French Quarter is $36 for 1\u20132 riders or $15/person for 3+ (verify 2027 tariff; proposed $40 update floated). For arrivals together, 3\u20134 Uber XLs run ~$45\u2013$65 each (~$14\u2013$18/pp), or book a private 14\u201318 pax Sprinter van / mini-coach ($200\u2013$350 one-way) if luggage is heavy.",
+      "body": "Fixed airport taxi to CBD/French Quarter is $36 for 1–2 riders or $15/person for 3+ (verify 2027 tariff; proposed $40 update floated). For arrivals together, 3–4 Uber XLs run ~$45–$65 each (~$14–$18/pp), or book a private 14–18 pax Sprinter van / mini-coach ($200–$350 one-way) if luggage is heavy.",
       "url": "https://flymsy.com/ground-transportation/",
       "url_label": "MSY Ground Transport"
     },
     {
       "title": "Food Seasonality & Football Saturdays",
       "tag": "Local Reality",
-      "body": "Live Louisiana crawfish season ends in June \u2014 in Aug/Sep order wild Gulf white shrimp, Louisiana blue crabs, and chargrilled oysters instead. Late Aug/Sep also means LSU/college football Saturdays & NFL Saints kickoff: hit Bayou Beer Garden or Tchoup Yard for games, and expect higher Quarter traffic on Saints home weekends.",
+      "body": "Live Louisiana crawfish season ends in June — in Aug/Sep order wild Gulf white shrimp, Louisiana blue crabs, and chargrilled oysters instead. Late Aug/Sep also means LSU/college football Saturdays & NFL Saints kickoff: hit Bayou Beer Garden or Tchoup Yard for games, and expect higher Quarter traffic on Saints home weekends.",
       "url": "https://www.neworleans.com/eat-and-drink/cuisine/seafood/",
       "url_label": "Gulf Seafood Seasonality"
     },
     {
       "title": "Booking Timeline (Don't Miss These Windows)",
       "tag": "Action Plan",
-      "body": "6\u20139 months out: Lock housing block / multi-suite written bed maps (especially Hotel Perle or Revelry). 60\u201390 days out: Lock flagship group dinners (Cochon, GW Fins, Galatoire's, Arnaud's, Paladar 511 buyouts). 30\u201345 days out: Swamp boat / Freaky Tiki / Sprinter vans / Preservation Hall reserved tickets. Walk-in: Parkway, Tchoupitoulas breweries, Frenchmen St, Bayou Beer Garden.",
+      "body": "6–9 months out: Lock housing block / multi-suite written bed maps (especially Hotel Perle or Revelry). 60–90 days out: Lock flagship group dinners (Cochon, GW Fins, Galatoire's, Arnaud's, Paladar 511 buyouts). 30–45 days out: Swamp boat / Freaky Tiki / Sprinter vans / Preservation Hall reserved tickets. Walk-in: Parkway, Tchoupitoulas breweries, Frenchmen St, Bayou Beer Garden.",
       "url": "https://www.neworleans.com/",
       "url_label": "NewOrleans.com Guide"
     }
@@ -177,49 +177,49 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.hotelperle.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 Virtual concierge & bag drop",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · Virtual concierge & bag drop",
       "next_step": "Request group quote for 2 adjacent large suites (verify exact separate-bed count for 12 vs 18).",
       "price_pp": {
         "12": 345,
         "15": 355,
         "18": 365,
-        "basis": "3 nights Thu\u2013Sun all-in w/ ~16.2% NOLA tax & fees",
+        "basis": "3 nights Thu–Sun all-in w/ ~16.2% NOLA tax & fees",
         "10": 345
       },
       "fit": {
         "10": {
           "status": "works",
-          "label": "2 Suites (10\u201314 beds)",
+          "label": "2 Suites (10–14 beds)",
           "detail": "Pair 2 suites (published suites max at 7 beds each, e.g. Six's a Mix / Seven's Heaven) for 10 separate beds + full lounge."
         },
         "12": {
           "status": "works",
-          "label": "2 Suites (12\u201314 beds)",
-          "detail": "2 large suites (e.g. two 6\u20137 bed suites) give 12 separate beds + full kitchen & living room."
+          "label": "2 Suites (12–14 beds)",
+          "detail": "2 large suites (e.g. two 6–7 bed suites) give 12 separate beds + full kitchen & living room."
         },
         "15": {
           "status": "conditional",
           "label": "Needs 3 Suites at 15",
-          "detail": "Published suites top out at 7 beds each (2 suites max at 14) \u2014 15 guys require 3 suites."
+          "detail": "Published suites top out at 7 beds each (2 suites max at 14) — 15 guys require 3 suites."
         },
         "18": {
           "status": "conditional",
           "label": "Needs 3 Suites Early",
-          "detail": "Requires 3 large suites (6\u20137 beds each) locked 6\u20139 months ahead; get written bed map before deposit."
+          "detail": "Requires 3 large suites (6–7 beds each) locked 6–9 months ahead; get written bed map before deposit."
         }
       },
       "facts": {
         "lodging_type": "Commercial All-Suite Group Hotel",
         "str_legality": "Commercial Hotel (verify written bed map per suite)",
-        "layout_12": "2 adjacent large suites (published max 7 beds/suite: Six's a Mix / Seven's Heaven) \u00b7 12\u201314 beds",
-        "layout_18": "3 adjacent large suites \u00b7 18\u201321 separate beds (confirm non-sofa bed map)",
+        "layout_12": "2 adjacent large suites (published max 7 beds/suite: Six's a Mix / Seven's Heaven) · 12–14 beds",
+        "layout_18": "3 adjacent large suites · 18–21 separate beds (confirm non-sofa bed map)",
         "common_space": "Full private living room, full kitchen, fridge & dining table inside every large suite + shared rooftop",
-        "sunday_bag_hold": "Yes \u2014 commercial hotel luggage drop on Sunday",
+        "sunday_bag_hold": "Yes — commercial hotel luggage drop on Sunday",
         "cancellation_terms": "Verify multi-suite group deposit & hurricane/refundable cancel window on contract"
       },
       "catches": [
         {
-          "text": "Single giant suites use built-in bunk rooms to hit high bed counts \u2014 confirm bed map so nobody gets stuck on a short bunk or sofa.",
+          "text": "Single giant suites use built-in bunk rooms to hit high bed counts — confirm bed map so nobody gets stuck on a short bunk or sofa.",
           "source_label": "Hotel Perle",
           "source_url": "https://www.hotelperle.com/",
           "source_type": "official"
@@ -231,7 +231,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "14-18 min walk to deeper French Quarter (Bourbon/Frenchmen) in Aug/Sep heat \u2014 plan quick Ubers late night.",
+          "text": "14-18 min walk to deeper French Quarter (Bourbon/Frenchmen) in Aug/Sep heat — plan quick Ubers late night.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
@@ -251,7 +251,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Prime St. Charles Ave streetcar corridor \u2014 walkable to Cochon, Peche, Barrel Proof, and WWII Museum.",
+          "text": "Prime St. Charles Ave streetcar corridor — walkable to Cochon, Peche, Barrel Proof, and WWII Museum.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -298,13 +298,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "private_all",
-        "badge": "Private Suite Lounge (12\u201318)",
+        "badge": "Private Suite Lounge (12–18)",
         "mini": "Private lounge",
-        "short_card": "Full living room, kitchen & dining table inside your suite \u2014 all 12\u201315 hang privately (2 suites at 18).",
-        "how_it_works": "Every large suite includes an actual private living room, full kitchen, full-size fridge for coolers/drinks, and communal dining table. At 12\u201315 guys, one flagship suite acts as private HQ for everyone; at 18, book 2\u20133 adjacent suites on the same floor so the biggest suite is your central hangout plus access to the shared rooftop deck."
+        "short_card": "Full living room, kitchen & dining table inside your suite — all 12–15 hang privately (2 suites at 18).",
+        "how_it_works": "Every large suite includes an actual private living room, full kitchen, full-size fridge for coolers/drinks, and communal dining table. At 12–15 guys, one flagship suite acts as private HQ for everyone; at 18, book 2–3 adjacent suites on the same floor so the biggest suite is your central hangout plus access to the shared rooftop deck."
       },
       "card_pro": "Private full living room, kitchen & dining table in-suite on St. Charles Ave; walk to Cochon & Peche.",
-      "card_catch": "Published suites cap at 7 beds each (12 needs 2 suites, 15\u201318 needs 3) \u2014 verify exact non-bunk bed map."
+      "card_catch": "Published suites cap at 7 beds each (12 needs 2 suites, 15–18 needs 3) — verify exact non-bunk bed map."
     },
     {
       "id": "the-revelry",
@@ -316,25 +316,25 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.revelrynola.com/property",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 Keypad self check-in",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · Keypad self check-in",
       "next_step": "Verify exact bed-by-room inventory on Music City Suite + second suite if headcount passes 14.",
       "price_pp": {
         "12": 320,
         "15": 310,
         "18": 300,
-        "basis": "3 nights Thu\u2013Sun all-in w/ tax & cleaning split by group",
+        "basis": "3 nights Thu–Sun all-in w/ tax & cleaning split by group",
         "10": 320
       },
       "fit": {
         "10": {
           "status": "works",
           "label": "Fits 10 (Verify Beds)",
-          "detail": "Flagship 9-room/5-bath suite holds 10 in one giant house-style lounge \u2014 confirm written mattress map."
+          "detail": "Flagship 9-room/5-bath suite holds 10 in one giant house-style lounge — confirm written mattress map."
         },
         "12": {
           "status": "conditional",
           "label": "Verify 12 Beds & Permit",
-          "detail": "3 suites on property (incl. 9-room/5-bath villa) + 12-seat table \u2014 get written non-sofa bed count & commercial permit #."
+          "detail": "3 suites on property (incl. 9-room/5-bath villa) + 12-seat table — get written non-sofa bed count & commercial permit #."
         },
         "15": {
           "status": "conditional",
@@ -343,7 +343,7 @@ window.NOLA_SCOUT_DATA = {
         },
         "18": {
           "status": "conditional",
-          "label": "2\u20133 Suites + Verify Permit",
+          "label": "2–3 Suites + Verify Permit",
           "detail": "Book multiple suites in building; confirm commercial permit, written mattress map, and Uber budget."
         }
       },
@@ -351,26 +351,26 @@ window.NOLA_SCOUT_DATA = {
         "lodging_type": "Commercial Multi-Suite Group Property (3 Suites)",
         "str_legality": "Verify commercial permit # & license documentation before deposit",
         "layout_12": "9-room / 5-bath villa (verify exact separate mattress count on quote)",
-        "layout_18": "2\u20133 building suites combined (verify written bed map)",
+        "layout_18": "2–3 building suites combined (verify written bed map)",
         "common_space": "Biggest single-roof hangout: huge open living room, chef kitchen, 12-seat dining table & shared courtyard/grill",
-        "sunday_bag_hold": "No 24/7 bell desk \u2014 confirm luggage storage or use Bounce nearby",
+        "sunday_bag_hold": "No 24/7 bell desk — confirm luggage storage or use Bounce nearby",
         "cancellation_terms": "Confirm refund/hurricane policy on direct multi-suite contract"
       },
       "catches": [
         {
-          "text": "Located on 1426 Baronne St (Central City edge) \u2014 do NOT walk back from French Quarter late at night; Uber XL every evening.",
+          "text": "Located on 1426 Baronne St (Central City edge) — do NOT walk back from French Quarter late at night; Uber XL every evening.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
         },
         {
-          "text": "Fewer nearby late-night bars on foot than Warehouse/CBD core \u2014 adds ~$15-20/pp in extra Ubers over 3 nights.",
+          "text": "Fewer nearby late-night bars on foot than Warehouse/CBD core — adds ~$15-20/pp in extra Ubers over 3 nights.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
         },
         {
-          "text": "Confirm Sunday luggage storage before booking \u2014 no 24/7 hotel bell desk.",
+          "text": "Confirm Sunday luggage storage before booking — no 24/7 hotel bell desk.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1gb8u8t/810_person_bachelor_party_where_to_stay/",
           "source_type": "reddit"
@@ -441,7 +441,7 @@ window.NOLA_SCOUT_DATA = {
         "badge": "Private House Lounge + 12-Seat Table",
         "mini": "Private house HQ",
         "short_card": "Biggest single-roof hangout: giant open living room, chef kitchen, 12-seat table & courtyard/grill.",
-        "how_it_works": "Closest thing in NOLA to a legal private mansion HQ. The flagship 9-room suite has one huge open-concept living room, full chef kitchen, and 12-seat dining table where all 12\u201318 guys can pre-game, eat, and chill together privately, plus a shared courtyard and grill downstairs. No hotel lobby or noise-sensitive hallway neighbors."
+        "how_it_works": "Closest thing in NOLA to a legal private mansion HQ. The flagship 9-room suite has one huge open-concept living room, full chef kitchen, and 12-seat dining table where all 12–18 guys can pre-game, eat, and chill together privately, plus a shared courtyard and grill downstairs. No hotel lobby or noise-sensitive hallway neighbors."
       },
       "card_pro": "True private house-style HQ: giant living room, chef kitchen, 12-seat table & courtyard/grill.",
       "card_catch": "Central City edge (Uber every night), no bell desk, and verify commercial permit # + exact bed map."
@@ -456,45 +456,45 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.neworleansluxurycollection.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 Commercial aparthotel access",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · Commercial aparthotel access",
       "next_step": "Quote 3-4 multi-room lofts in the same building for 12 vs 18 separate beds (exclude sofa sleepers).",
       "price_pp": {
         "12": 335,
         "15": 345,
         "18": 355,
-        "basis": "3 nights Thu\u2013Sun all-in across adjacent building lofts",
+        "basis": "3 nights Thu–Sun all-in across adjacent building lofts",
         "10": 335
       },
       "fit": {
         "10": {
           "status": "conditional",
           "label": "Verify Unit Bed Map",
-          "detail": "Combine 2\u20133 Warehouse brick lofts (published listings vary 2\u20136 beds/unit) \u2014 verify zero sofa beds."
+          "detail": "Combine 2–3 Warehouse brick lofts (published listings vary 2–6 beds/unit) — verify zero sofa beds."
         },
         "12": {
           "status": "conditional",
-          "label": "3\u20134 Lofts \u00b7 Verify Map",
-          "detail": "No full public inventory \u2014 confirm exact non-sofa mattresses & commercial permit # on direct quote."
+          "label": "3–4 Lofts · Verify Map",
+          "detail": "No full public inventory — confirm exact non-sofa mattresses & commercial permit # on direct quote."
         },
         "15": {
           "status": "conditional",
-          "label": "Split Across 4\u20135 Lofts",
+          "label": "Split Across 4–5 Lofts",
           "detail": "No single 15-person indoor living room; verify same-floor grouping & quiet hours."
         },
         "18": {
           "status": "conditional",
-          "label": "Split Across 5\u20136 Lofts",
+          "label": "Split Across 5–6 Lofts",
           "detail": "Requires locking a whole floor early; less centralized than Perle/Revelry."
         }
       },
       "facts": {
         "lodging_type": "Locally Owned Commercial Boutique Lofts",
         "str_legality": "Commercial Warehouse District Building (confirm commercial permit)",
-        "layout_12": "3-4 adjacent 2-to-3-room lofts \u00b7 12 separate beds \u00b7 6-8 baths",
-        "layout_18": "5-6 building lofts \u00b7 18 separate beds \u00b7 10+ baths",
+        "layout_12": "3-4 adjacent 2-to-3-room lofts · 12 separate beds · 6-8 baths",
+        "layout_18": "5-6 building lofts · 18 separate beds · 10+ baths",
         "common_space": "Open-concept loft kitchens/living rooms + building game room & rooftop terrace",
         "sunday_bag_hold": "Verify host bag room / use ResortPass or Bounce nearby",
-        "cancellation_terms": "Direct booking multi-unit deposit \u2014 confirm group noise rules"
+        "cancellation_terms": "Direct booking multi-unit deposit — confirm group noise rules"
       },
       "catches": [
         {
@@ -504,7 +504,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Listing headcounts often count sofa beds \u2014 insist on bed-by-bed confirmation for 1 real bed per guy.",
+          "text": "Listing headcounts often count sofa beds — insist on bed-by-bed confirmation for 1 real bed per guy.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1gb8u8t/810_person_bachelor_party_where_to_stay/",
           "source_type": "reddit"
@@ -575,29 +575,29 @@ window.NOLA_SCOUT_DATA = {
         "tier": "split_units",
         "badge": "Split Loft Lounges + Game Room",
         "mini": "Split loft lounges",
-        "short_card": "Each loft has a full kitchen & living room (~6\u20138 guys) + shared building game room & rooftop.",
-        "how_it_works": "Because units are 2-to-3-room lofts, there is no single 18-person private living room. Instead, every unit has a full stainless kitchen and sectional lounge (~6\u20138 guys comfortably), and the crew uses the largest penthouse loft + the building's shared game room and rooftop terrace to gather. Watch building quiet hours at night."
+        "short_card": "Each loft has a full kitchen & living room (~6–8 guys) + shared building game room & rooftop.",
+        "how_it_works": "Because units are 2-to-3-room lofts, there is no single 18-person private living room. Instead, every unit has a full stainless kitchen and sectional lounge (~6–8 guys comfortably), and the crew uses the largest penthouse loft + the building's shared game room and rooftop terrace to gather. Watch building quiet hours at night."
       },
       "card_pro": "Exposed-brick Warehouse lofts w/ full kitchens, building game room & 1-min walk to Willie Mae's.",
-      "card_catch": "Split across 2\u20133-room lofts (no single 18-guy room) \u2014 verify written mattress map & commercial permit #."
+      "card_catch": "Split across 2–3-room lofts (no single 18-guy room) — verify written mattress map & commercial permit #."
     },
     {
       "id": "nopsi-hotel",
       "tab": "stay",
       "also_works": [],
       "name": "NOPSI Hotel",
-      "subtitle": "Historic 1927 4-star CBD hotel with rooftop bar/pool \u2014 the effortless bachelor party benchmark",
+      "subtitle": "Historic 1927 4-star CBD hotel with rooftop bar/pool — the effortless bachelor party benchmark",
       "neighborhood": "Central Business District (317 Baronne St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.nopsihotel.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 24/7 front desk & bell stand",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · 24/7 front desk & bell stand",
       "next_step": "Request courtesy 10-room Double Queen block + 1 Hospitality/King Suite HQ for Aug/Sep 2027.",
       "price_pp": {
         "12": 330,
         "15": 335,
         "18": 330,
-        "basis": "3 nights Thu\u2013Sun all-in (2-queen rooms split 2 ways + optional HQ suite)",
+        "basis": "3 nights Thu–Sun all-in (2-queen rooms split 2 ways + optional HQ suite)",
         "10": 330
       },
       "fit": {
@@ -609,7 +609,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Effortless at 15",
-          "detail": "8 Double Queen rooms (or 7 + 1 King suite HQ) \u2014 add/drop rooms easily as RSVPs firm up."
+          "detail": "8 Double Queen rooms (or 7 + 1 King suite HQ) — add/drop rooms easily as RSVPs firm up."
         },
         "18": {
           "status": "works",
@@ -625,10 +625,10 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "lodging_type": "4-Star Historic Full-Service Hotel (Salamander)",
         "str_legality": "100% Legal Full-Service Hotel",
-        "layout_12": "6 Double Queen rooms \u00b7 12 separate queen beds \u00b7 6 full baths",
-        "layout_18": "9 Double Queen rooms \u00b7 18 separate queen beds \u00b7 9 full baths",
+        "layout_12": "6 Double Queen rooms · 12 separate queen beds · 6 full baths",
+        "layout_18": "9 Double Queen rooms · 18 separate queen beds · 9 full baths",
         "common_space": "Lobby bar (Public Service), Henry's Gin Yard courtyard, Above the Grid rooftop bar (upgrade 1 suite for private HQ)",
-        "sunday_bag_hold": "Yes \u2014 full 24/7 bell desk holds all bags cleanly on Sunday",
+        "sunday_bag_hold": "Yes — full 24/7 bell desk holds all bags cleanly on Sunday",
         "cancellation_terms": "Individual room cancel flexibility + easy courtesy block shrinkage"
       },
       "catches": [
@@ -653,7 +653,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Zero drama at 12 OR 18 guys \u2014 guaranteed 1 queen bed per guy, 1 bath per 2 guys, and individual billing.",
+          "text": "Zero drama at 12 OR 18 guys — guaranteed 1 queen bed per guy, 1 bath per 2 guys, and individual billing.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
@@ -713,12 +713,12 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "Hotel Bars \u00b7 Optional Suite HQ (800\u20131,100 sq ft)",
+        "badge": "Hotel Bars · Optional Suite HQ (800–1,100 sq ft)",
         "mini": "Optional Suite HQ",
         "short_card": "Standard 2-queen rooms are sleep-only. Hang at rooftop/courtyard bars or add a Corner (800+ sq ft) or Power Suite (1,100 sq ft + terrace).",
         "how_it_works": "Standard Double Queen rooms are strictly for sleeping (no built-in shared lounge or kitchen). For common space you have two clean options: hang at NOPSI's public bars (Above the Grid rooftop, Henry's Gin Yard courtyard, lobby bar) OR upgrade 1 room to a Corner Deluxe King Suite (800+ sq ft w/ separate living area) or the flagship 1,100 sq ft Power Suite (living room, 6-seat dining table, wrap-around private rooftop terrace, connects to a second room)."
       },
-      "card_pro": "Zero drama 10\u201318: guaranteed 2-queen rooms, rooftop/courtyard bars, optional 1,100 sq ft Power Suite HQ.",
+      "card_pro": "Zero drama 10–18: guaranteed 2-queen rooms, rooftop/courtyard bars, optional 1,100 sq ft Power Suite HQ.",
       "card_catch": "Standard rooms are sleep-only (no kitchen/living room); adding a King Suite HQ loses 1 bed unless you add a room."
     },
     {
@@ -731,13 +731,13 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.thebarnett.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 24/7 front desk & bell desk",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · 24/7 front desk & bell desk",
       "next_step": "Check Hyatt/Barnett group block for Double Queen rooms + 1 Loft/Suite for pre-game HQ.",
       "price_pp": {
         "12": 325,
         "15": 330,
         "18": 325,
-        "basis": "3 nights Thu\u2013Sun all-in (2-queen rooms split 2 ways)",
+        "basis": "3 nights Thu–Sun all-in (2-queen rooms split 2 ways)",
         "10": 325
       },
       "fit": {
@@ -765,15 +765,15 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "lodging_type": "Boutique Lifestyle Hotel (JdV by Hyatt)",
         "str_legality": "100% Legal Full-Service Hotel",
-        "layout_12": "6 Double Queen rooms \u00b7 12 separate queen beds \u00b7 6 baths",
-        "layout_18": "9 Double Queen rooms \u00b7 18 separate queen beds \u00b7 9 baths",
+        "layout_12": "6 Double Queen rooms · 12 separate queen beds · 6 baths",
+        "layout_18": "9 Double Queen rooms · 18 separate queen beds · 9 baths",
         "common_space": "Huge buzzy lobby bar, Three Keys live music venue, Alto rooftop, Seaworthy oyster bar next door",
-        "sunday_bag_hold": "Yes \u2014 24/7 bell desk luggage storage",
+        "sunday_bag_hold": "Yes — 24/7 bell desk luggage storage",
         "cancellation_terms": "Standard Hyatt cancellation & easy group room-block attrition"
       },
       "catches": [
         {
-          "text": "Standard rooms are on the compact side \u2014 not designed for cramming 12 guys inside one regular room.",
+          "text": "Standard rooms are on the compact side — not designed for cramming 12 guys inside one regular room.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1aexzkq/fq_hotel_for_a_bachelor_party/",
           "source_type": "reddit"
@@ -793,7 +793,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Steps from Seaworthy oysters, Peche, Cochon, and Barrel Proof \u2014 arguably the best food-lover's corner in NOLA.",
+          "text": "Steps from Seaworthy oysters, Peche, Cochon, and Barrel Proof — arguably the best food-lover's corner in NOLA.",
           "source_label": "The Barnett",
           "source_url": "https://www.thebarnett.com/",
           "source_type": "official"
@@ -848,38 +848,38 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "Lobby Bars \u00b7 Optional Loft Suite HQ (650\u2013750 sq ft)",
+        "badge": "Lobby Bars · Optional Loft Suite HQ (650–750 sq ft)",
         "mini": "Optional Loft HQ",
         "short_card": "Standard rooms are compact. Hang at lobby bar / Three Keys / Alto rooftop, or add the 750 sq ft Bi-Level Suite (living room, wet bar & terrace).",
-        "how_it_works": "Standard rooms are compact and sleep-only. The Barnett offsets that with the strongest public hangout energy of any hotel here (big buzzing lobby lounge, Three Keys music room, Alto rooftop, Seaworthy next door) \u2014 and if you want a private HQ for coolers and pre-games, add the 750 sq ft Bi-Level Suite with Terrace (downstairs living room + kitchen/wet bar + private outdoor terrace, sleeping loft upstairs) or a 650 sq ft Suite."
+        "how_it_works": "Standard rooms are compact and sleep-only. The Barnett offsets that with the strongest public hangout energy of any hotel here (big buzzing lobby lounge, Three Keys music room, Alto rooftop, Seaworthy next door) — and if you want a private HQ for coolers and pre-games, add the 750 sq ft Bi-Level Suite with Terrace (downstairs living room + kitchen/wet bar + private outdoor terrace, sleeping loft upstairs) or a 650 sq ft Suite."
       },
       "card_pro": "Walkable Warehouse hub w/ buzzy lobby bar, Three Keys music, Seaworthy & optional 750 sq ft Bi-Level Suite.",
-      "card_catch": "Standard rooms are compact and sleep-only (no kitchen) \u2014 pre-games need hotel bars or the paid Bi-Level Suite."
+      "card_catch": "Standard rooms are compact and sleep-only (no kitchen) — pre-games need hotel bars or the paid Bi-Level Suite."
     },
     {
       "id": "hotel-monteleone",
       "tab": "stay",
       "also_works": [],
       "name": "Hotel Monteleone",
-      "subtitle": "Iconic 1886 French Quarter grand hotel on Royal St \u2014 home of the Carousel Bar",
+      "subtitle": "Iconic 1886 French Quarter grand hotel on Royal St — home of the Carousel Bar",
       "neighborhood": "French Quarter (214 Royal St)",
       "cluster": "French Quarter",
       "official_url": "https://hotelmonteleone.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 12:00 PM (noon!) \u00b7 Full concierge & bell stand",
-      "next_step": "Check group rate for 6-9 Double Queen rooms \u2014 Aug/Sep shoulder season often drops rates 30-40% below spring.",
+      "hours": "Check-in 4:00 PM · Check-out 12:00 PM (noon!) · Full concierge & bell stand",
+      "next_step": "Check group rate for 6-9 Double Queen rooms — Aug/Sep shoulder season often drops rates 30-40% below spring.",
       "price_pp": {
         "12": 395,
         "15": 400,
         "18": 395,
-        "basis": "3 nights Thu\u2013Sun all-in (2-queen rooms; Aug/Sep shoulder rate)",
+        "basis": "3 nights Thu–Sun all-in (2-queen rooms; Aug/Sep shoulder rate)",
         "10": 395
       },
       "fit": {
         "12": {
           "status": "works",
           "label": "Fits 12 cleanly",
-          "detail": "6 Double Queen rooms in the heart of the Quarter \u2014 zero Ubers needed for half the trip."
+          "detail": "6 Double Queen rooms in the heart of the Quarter — zero Ubers needed for half the trip."
         },
         "15": {
           "status": "works",
@@ -894,33 +894,33 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Fits 10 cleanly",
-          "detail": "6 Double Queen rooms in the heart of the Quarter \u2014 zero Ubers needed for half the trip."
+          "detail": "6 Double Queen rooms in the heart of the Quarter — zero Ubers needed for half the trip."
         }
       },
       "facts": {
         "lodging_type": "Historic 4-Star Luxury French Quarter Hotel",
         "str_legality": "100% Legal Iconic Hotel (Est. 1886)",
-        "layout_12": "6 Double Queen rooms \u00b7 12 separate queen beds \u00b7 6 baths",
-        "layout_18": "9 Double Queen rooms \u00b7 18 separate queen beds \u00b7 9 baths",
+        "layout_12": "6 Double Queen rooms · 12 separate queen beds · 6 baths",
+        "layout_18": "9 Double Queen rooms · 18 separate queen beds · 9 baths",
         "common_space": "Carousel Bar & Lounge, Criollo, rooftop pool deck, grand lobby",
-        "sunday_bag_hold": "Yes \u2014 full bell stand + 12:00 PM standard checkout",
+        "sunday_bag_hold": "Yes — full bell stand + 12:00 PM standard checkout",
         "cancellation_terms": "Standard hotel flexible cancellation; 10+ rooms eligible for group sales contract"
       },
       "catches": [
         {
-          "text": "Highest lodging price/pp of all 8 bases \u2014 pushes weekend total up by ~$60-80/pp vs CBD/Warehouse.",
+          "text": "Highest lodging price/pp of all 8 bases — pushes weekend total up by ~$60-80/pp vs CBD/Warehouse.",
           "source_label": "Hotel Monteleone",
           "source_url": "https://hotelmonteleone.com/",
           "source_type": "official"
         },
         {
-          "text": "Ubers/Vans picking up on Royal St face slow French Quarter traffic \u2014 walk 2 blocks to Canal St for swamp/airport pickups.",
+          "text": "Ubers/Vans picking up on Royal St face slow French Quarter traffic — walk 2 blocks to Canal St for swamp/airport pickups.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1aexzkq/fq_hotel_for_a_bachelor_party/",
           "source_type": "reddit"
         },
         {
-          "text": "Traditional luxury crowd (couples/weddings) \u2014 keep wild pre-games out of the hallways.",
+          "text": "Traditional luxury crowd (couples/weddings) — keep wild pre-games out of the hallways.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1aexzkq/fq_hotel_for_a_bachelor_party/",
           "source_type": "reddit"
@@ -983,12 +983,12 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "Hotel Bars \u00b7 Optional Parlor Suite HQ (610\u20131,450 sq ft)",
+        "badge": "Hotel Bars · Optional Parlor Suite HQ (610–1,450 sq ft)",
         "mini": "Optional Parlor HQ",
-        "short_card": "Standard 2-queen rooms are sleep-only. Meet at grand lobby/Carousel Bar or add a Literary Suite (610 sq ft) or 1,000\u20131,450 sq ft suite w/ wet bar.",
-        "how_it_works": "Standard 2-queen rooms have no kitchen or group living space. You can gather in the grand lobby/Carousel Bar (note: Carousel Bar itself only has 25 seats) or upgrade 1 room into a private parlor HQ: Literary Suites (~610 sq ft w/ separate parlor) or one of three 1,000+ sq ft grand suites \u2014 topped by the 1,450 sq ft F.J. Monteleone Suite with grand parlor and wet bar (keep hallway noise respectful for traditional hotel guests)."
+        "short_card": "Standard 2-queen rooms are sleep-only. Meet at grand lobby/Carousel Bar or add a Literary Suite (610 sq ft) or 1,000–1,450 sq ft suite w/ wet bar.",
+        "how_it_works": "Standard 2-queen rooms have no kitchen or group living space. You can gather in the grand lobby/Carousel Bar (note: Carousel Bar itself only has 25 seats) or upgrade 1 room into a private parlor HQ: Literary Suites (~610 sq ft w/ separate parlor) or one of three 1,000+ sq ft grand suites — topped by the 1,450 sq ft F.J. Monteleone Suite with grand parlor and wet bar (keep hallway noise respectful for traditional hotel guests)."
       },
-      "card_pro": "1886 Royal St icon: walk to almost every Quarter bar/dinner + optional 610\u20131,450 sq ft Parlor Suite HQ.",
+      "card_pro": "1886 Royal St icon: walk to almost every Quarter bar/dinner + optional 610–1,450 sq ft Parlor Suite HQ.",
       "card_catch": "Priciest hotel block, slow Quarter Uber pickups, and traditional crowd (keep hallway noise down)."
     },
     {
@@ -996,25 +996,25 @@ window.NOLA_SCOUT_DATA = {
       "tab": "stay",
       "also_works": [],
       "name": "Hotel Provincial",
-      "subtitle": "Family-owned historic French Quarter boutique hotel with lush brick courtyards \u2014 6 min walk to Frenchmen St",
+      "subtitle": "Family-owned historic French Quarter boutique hotel with lush brick courtyards — 6 min walk to Frenchmen St",
       "neighborhood": "Lower French Quarter (1024 Chartres St)",
       "cluster": "French Quarter",
       "official_url": "https://www.hotelprovincial.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 12:00 PM \u00b7 24/7 front desk & Ice House Bar",
+      "hours": "Check-in 4:00 PM · Check-out 12:00 PM · 24/7 front desk & Ice House Bar",
       "next_step": "Request group quote for connecting rooms & Parlor Suites around one courtyard building.",
       "price_pp": {
         "12": 295,
         "15": 300,
         "18": 305,
-        "basis": "3 nights Thu\u2013Sun all-in (2-double/2-queen rooms + courtyard suites)",
+        "basis": "3 nights Thu–Sun all-in (2-double/2-queen rooms + courtyard suites)",
         "10": 295
       },
       "fit": {
         "12": {
           "status": "works",
           "label": "Fits 12 cleanly",
-          "detail": "6 two-bed rooms/parlor suites clustered around one brick courtyard \u2014 huge character at great value."
+          "detail": "6 two-bed rooms/parlor suites clustered around one brick courtyard — huge character at great value."
         },
         "15": {
           "status": "works",
@@ -1029,21 +1029,21 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Fits 10 cleanly",
-          "detail": "6 two-bed rooms/parlor suites clustered around one brick courtyard \u2014 huge character at great value."
+          "detail": "6 two-bed rooms/parlor suites clustered around one brick courtyard — huge character at great value."
         }
       },
       "facts": {
         "lodging_type": "Historic Family-Owned Courtyard Boutique Hotel",
         "str_legality": "100% Legal Licensed French Quarter Hotel",
-        "layout_12": "6 two-bed rooms / courtyard suites \u00b7 12 separate beds \u00b7 6 baths",
-        "layout_18": "9 two-bed rooms / suites \u00b7 18 separate beds \u00b7 9 baths",
+        "layout_12": "6 two-bed rooms / courtyard suites · 12 separate beds · 6 baths",
+        "layout_18": "9 two-bed rooms / suites · 18 separate beds · 9 baths",
         "common_space": "Multiple shaded brick courtyards with wrought-iron balconies + Ice House Bar on-site",
-        "sunday_bag_hold": "Yes \u2014 full front desk & luggage hold + noon checkout",
+        "sunday_bag_hold": "Yes — full front desk & luggage hold + noon checkout",
         "cancellation_terms": "Standard hotel flexible cancellation; direct group desk"
       },
       "catches": [
         {
-          "text": "Historic buildings mean quirky older room layouts (some doubles instead of queens \u2014 confirm bed sizes when blocking).",
+          "text": "Historic buildings mean quirky older room layouts (some doubles instead of queens — confirm bed sizes when blocking).",
           "source_label": "Hotel Provincial",
           "source_url": "https://www.hotelprovincial.com/",
           "source_type": "official"
@@ -1055,7 +1055,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "Quiet lower-Quarter courtyard vibe \u2014 great for morning coffee/drinks, not a loud boombox pool party.",
+          "text": "Quiet lower-Quarter courtyard vibe — great for morning coffee/drinks, not a loud boombox pool party.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1aexzkq/fq_hotel_for_a_bachelor_party/",
           "source_type": "reddit"
@@ -1083,7 +1083,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Underrated French Quarter gem \u2014 unbeatable for a Frenchmen Street / live-music heavy weekend at a reasonable price."
+        "summary": "Underrated French Quarter gem — unbeatable for a Frenchmen Street / live-music heavy weekend at a reasonable price."
       },
       "sources": [
         {
@@ -1118,10 +1118,10 @@ window.NOLA_SCOUT_DATA = {
       ],
       "common_space_info": {
         "tier": "hotel_hq",
-        "badge": "Shared Courtyards \u00b7 Optional Parlor Suite",
-        "mini": "Courtyards \u00b7 Parlor",
+        "badge": "Shared Courtyards · Optional Parlor Suite",
+        "mini": "Courtyards · Parlor",
         "short_card": "Shaded historic brick courtyards + on-site Ice House Bar outside your rooms; Luxury Suites add a cozy separate parlor + balcony.",
-        "how_it_works": "Standard rooms are historic boutique rooms without a full kitchen, but Hotel Provincial's shaded brick courtyards and wrought-iron balconies sit right outside your doors beside the on-site Ice House Bar \u2014 great for morning coffee or pre-dinner drinks together. For an indoor hangout room, add 1\u20132 Luxury Suites (separate parlor sitting area + private balcony, cozier historic footprint ~250\u2013350+ sq ft)."
+        "how_it_works": "Standard rooms are historic boutique rooms without a full kitchen, but Hotel Provincial's shaded brick courtyards and wrought-iron balconies sit right outside your doors beside the on-site Ice House Bar — great for morning coffee or pre-dinner drinks together. For an indoor hangout room, add 1–2 Luxury Suites (separate parlor sitting area + private balcony, cozier historic footprint ~250–350+ sq ft)."
       },
       "card_pro": "Lowest French Quarter hotel rate, lush brick courtyards + Ice House Bar, 6-min walk to Frenchmen St.",
       "card_catch": "Older quirky room layouts (confirm queen vs double beds) and a 25-min walk / quick Uber to Warehouse dinners."
@@ -1136,14 +1136,14 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://virginhotels.com/new-orleans/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 3:00 PM \u00b7 Check-out 12:00 PM \u00b7 24/7 front desk & bell desk",
-      "next_step": "Quote 6\u20139 Chamber Double Queen rooms + optional Grand Chamber Suite / Richard's Flat HQ.",
+      "hours": "Check-in 3:00 PM · Check-out 12:00 PM · 24/7 front desk & bell desk",
+      "next_step": "Quote 6–9 Chamber Double Queen rooms + optional Grand Chamber Suite / Richard's Flat HQ.",
       "price_pp": {
         "10": 325,
         "12": 325,
         "15": 330,
         "18": 325,
-        "basis": "3 nights Thu\u2013Sun est. all-in (2-queen Chambers split 2 ways)"
+        "basis": "3 nights Thu–Sun est. all-in (2-queen Chambers split 2 ways)"
       },
       "fit": {
         "10": {
@@ -1170,18 +1170,18 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "lodging_type": "Commercial Lifestyle Hotel (238 Chambers)",
         "str_legality": "100% Legal Commercial Hotel",
-        "layout_12": "6 Chamber Double Queen rooms \u00b7 12 separate queen beds \u00b7 6 baths",
-        "layout_18": "9 Chamber Double Queen rooms \u00b7 18 separate queen beds \u00b7 9 baths",
+        "layout_12": "6 Chamber Double Queen rooms · 12 separate queen beds · 6 baths",
+        "layout_18": "9 Chamber Double Queen rooms · 18 separate queen beds · 9 baths",
         "common_space": "Public Commons Club bar/lounge + Pool Club rooftop; upgrade 1 Grand Chamber Suite or Richard's Flat penthouse for private HQ",
-        "sunday_bag_hold": "Yes \u2014 full bell desk + 12:00 PM checkout",
+        "sunday_bag_hold": "Yes — full bell desk + 12:00 PM checkout",
         "cancellation_terms": "Standard flexible hotel cancellation; 10+ rooms eligible for group contract"
       },
       "common_space_info": {
         "tier": "hotel_hq",
         "mini": "Optional Suite HQ"
       },
-      "card_pro": "2-queen Chambers scale 10\u201318 effortlessly; Commons Club + rooftop built-in; optional Suite HQ.",
-      "card_catch": "Standard rooms have no private living room/kitchen \u2014 must use hotel bars or pay for a suite HQ.",
+      "card_pro": "2-queen Chambers scale 10–18 effortlessly; Commons Club + rooftop built-in; optional Suite HQ.",
+      "card_catch": "Standard rooms have no private living room/kitchen — must use hotel bars or pay for a suite HQ.",
       "pros": [
         {
           "text": "Chamber Double Queen rooms have clever sliding privacy doors and scale cleanly from 10 to 18 separate beds.",
@@ -1204,7 +1204,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "No private shared living room or kitchen in standard Chambers \u2014 upgrade 1 Grand Chamber Suite or Richard's Flat if you want private pre-games.",
+          "text": "No private shared living room or kitchen in standard Chambers — upgrade 1 Grand Chamber Suite or Richard's Flat if you want private pre-games.",
           "source_label": "Virgin Hotels Official",
           "source_url": "https://virginhotels.com/new-orleans/stay/",
           "source_type": "official"
@@ -1256,19 +1256,19 @@ window.NOLA_SCOUT_DATA = {
       "tab": "stay",
       "also_works": [],
       "name": "Residence Inn Downtown / St. Charles",
-      "subtitle": "All-suite commercial Marriott right on St. Charles Ave \u2014 full kitchens & 2-queen studio/1-room suites",
+      "subtitle": "All-suite commercial Marriott right on St. Charles Ave — full kitchens & 2-queen studio/1-room suites",
       "neighborhood": "CBD / St. Charles Ave (360 St. Charles Ave)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.marriott.com/en-us/hotels/msyri-residence-inn-new-orleans-french-quarter-area-central-business-district/overview/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 Free hot breakfast & 24/7 desk",
-      "next_step": "Request Marriott group block for 6\u20139 Two-Queen Suites on the same floor (verify exact 2-queen count, exclude sofa beds).",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · Free hot breakfast & 24/7 desk",
+      "next_step": "Request Marriott group block for 6–9 Two-Queen Suites on the same floor (verify exact 2-queen count, exclude sofa beds).",
       "price_pp": {
         "10": 265,
         "12": 265,
         "15": 270,
         "18": 265,
-        "basis": "3 nights Thu\u2013Sun est. all-in (2-queen suites split 2 ways)"
+        "basis": "3 nights Thu–Sun est. all-in (2-queen suites split 2 ways)"
       },
       "fit": {
         "10": {
@@ -1295,18 +1295,18 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "lodging_type": "All-Suite Branded Commercial Hotel (Marriott)",
         "str_legality": "100% Legal Commercial Hotel",
-        "layout_12": "6 Two-Queen suites \u00b7 12 separate queen beds \u00b7 6 full kitchens & baths",
-        "layout_18": "9 Two-Queen suites \u00b7 18 separate queen beds \u00b7 9 full kitchens & baths",
-        "common_space": "Each suite has a full kitchen/fridge & sitting area (~5\u20136 guys) + shared lobby lounge/bar; no single 18-person private room",
-        "sunday_bag_hold": "Yes \u2014 24/7 Marriott front desk luggage storage",
+        "layout_12": "6 Two-Queen suites · 12 separate queen beds · 6 full kitchens & baths",
+        "layout_18": "9 Two-Queen suites · 18 separate queen beds · 9 full kitchens & baths",
+        "common_space": "Each suite has a full kitchen/fridge & sitting area (~5–6 guys) + shared lobby lounge/bar; no single 18-person private room",
+        "sunday_bag_hold": "Yes — 24/7 Marriott front desk luggage storage",
         "cancellation_terms": "Standard Marriott flexible cancellation & Bonvoy points"
       },
       "common_space_info": {
         "tier": "split_units",
-        "mini": "Suite kitchens \u00b7 Lobby"
+        "mini": "Suite kitchens · Lobby"
       },
       "card_pro": "Lowest legal hotel price/pp with full kitchens/fridges in every suite + free breakfast + 6m to FQ.",
-      "card_catch": "Practical Marriott feel, not a single 18-guy private living room \u2014 crew hangs in lobby or smaller suites.",
+      "card_catch": "Practical Marriott feel, not a single 18-guy private living room — crew hangs in lobby or smaller suites.",
       "pros": [
         {
           "text": "Every suite has a full-size refrigerator and kitchen (huge for beer/water/muffulettas) plus free hot breakfast.",
@@ -1315,13 +1315,13 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Prime 360 St. Charles Ave location (5\u20137 min walk to French Quarter & Warehouse) at ~$60\u2013$130/pp less than luxury hotels.",
+          "text": "Prime 360 St. Charles Ave location (5–7 min walk to French Quarter & Warehouse) at ~$60–$130/pp less than luxury hotels.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1gb8u8t/810_person_bachelor_party_where_to_stay/",
           "source_type": "reddit"
         },
         {
-          "text": "100% commercial Marriott reliability \u2014 zero STR risk and effortless 10-to-18 scaling.",
+          "text": "100% commercial Marriott reliability — zero STR risk and effortless 10-to-18 scaling.",
           "source_label": "Marriott Official",
           "source_url": "https://www.marriott.com/en-us/hotels/msyri-residence-inn-new-orleans-french-quarter-area-central-business-district/overview/",
           "source_type": "official"
@@ -1329,7 +1329,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "Individual hotel suites hold ~5\u20136 guys comfortably, not all 18 in one private living room.",
+          "text": "Individual hotel suites hold ~5–6 guys comfortably, not all 18 in one private living room.",
           "source_label": "Marriott Official",
           "source_url": "https://www.marriott.com/en-us/hotels/msyri-residence-inn-new-orleans-french-quarter-area-central-business-district/overview/",
           "source_type": "official"
@@ -1343,7 +1343,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Smartest budget-friendly commercial hotel anchor \u2014 full kitchens + separate queen beds 5 min from Canal St."
+        "summary": "Smartest budget-friendly commercial hotel anchor — full kitchens + separate queen beds 5 min from Canal St."
       },
       "sources": [
         {
@@ -1377,19 +1377,19 @@ window.NOLA_SCOUT_DATA = {
       "tab": "stay",
       "also_works": [],
       "name": "The Eliza Jane",
-      "subtitle": "Historic brick-walled Hyatt boutique hotel (Unbound Collection) on Magazine St \u2014 Press Room bar & Editor's Suites",
+      "subtitle": "Historic brick-walled Hyatt boutique hotel (Unbound Collection) on Magazine St — Press Room bar & Editor's Suites",
       "neighborhood": "CBD / Quarter Edge (315 Magazine St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.theelizajane.com/",
       "verified_date": "2026-12-27",
-      "hours": "Check-in 4:00 PM \u00b7 Check-out 11:00 AM \u00b7 24/7 front desk & Press Room lounge",
-      "next_step": "Quote 6\u20139 Double Queen rooms + 1 Editor's Suite (2 queens + separate living room, 639 sq ft) as group HQ.",
+      "hours": "Check-in 4:00 PM · Check-out 11:00 AM · 24/7 front desk & Press Room lounge",
+      "next_step": "Quote 6–9 Double Queen rooms + 1 Editor's Suite (2 queens + separate living room, 639 sq ft) as group HQ.",
       "price_pp": {
         "10": 340,
         "12": 340,
         "15": 345,
         "18": 340,
-        "basis": "3 nights Thu\u2013Sun est. all-in (2-queen rooms + optional Editor's Suite)"
+        "basis": "3 nights Thu–Sun est. all-in (2-queen rooms + optional Editor's Suite)"
       },
       "fit": {
         "10": {
@@ -1416,21 +1416,21 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "lodging_type": "Historic Boutique Hotel (Unbound Collection by Hyatt)",
         "str_legality": "100% Legal Commercial Hotel",
-        "layout_12": "5 Double Queen + 1 Editor's Suite (2 queens + separate living room) \u00b7 12 beds",
-        "layout_18": "8 Double Queen + 1 Editor's Suite \u00b7 18 separate queen beds",
+        "layout_12": "5 Double Queen + 1 Editor's Suite (2 queens + separate living room) · 12 beds",
+        "layout_18": "8 Double Queen + 1 Editor's Suite · 18 separate queen beds",
         "common_space": "Huge atmospheric Press Room lobby lounge + open-air interior courtyard; Editor's Suite (639 sq ft) adds a private living room WITHOUT sacrificing 2 queen beds",
-        "sunday_bag_hold": "Yes \u2014 full 24/7 Hyatt bell desk",
+        "sunday_bag_hold": "Yes — full 24/7 Hyatt bell desk",
         "cancellation_terms": "Standard Hyatt flexible cancellation & group block"
       },
       "common_space_info": {
         "tier": "hotel_hq",
-        "mini": "Press Room \u00b7 Editor's Suite"
+        "mini": "Press Room · Editor's Suite"
       },
       "card_pro": "Editor's Suite has 2 queens + living room (no lost bed!) plus Press Room bar & courtyard 4m from FQ.",
       "card_catch": "Historic footprint means some interior rooms lack street windows; no full kitchen for big group cooking.",
       "pros": [
         {
-          "text": "Editor's Suite uniquely combines 2 queen beds AND a separate living room (639 sq ft) \u2014 unlike king suites, you don't lose a bed to get an HQ.",
+          "text": "Editor's Suite uniquely combines 2 queen beds AND a separate living room (639 sq ft) — unlike king suites, you don't lose a bed to get an HQ.",
           "source_label": "The Eliza Jane Official",
           "source_url": "https://www.theelizajane.com/rooms-suites/",
           "source_type": "official"
@@ -1450,7 +1450,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "No full kitchens in rooms \u2014 better for hotel-bar pre-games and Editor's Suite coolers than cooking.",
+          "text": "No full kitchens in rooms — better for hotel-bar pre-games and Editor's Suite coolers than cooking.",
           "source_label": "The Eliza Jane Official",
           "source_url": "https://www.theelizajane.com/rooms-suites/",
           "source_type": "official"
@@ -1464,7 +1464,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Top boutique Hyatt pick right between CBD and Quarter \u2014 Editor's Suite solves the hotel HQ-vs-bed tradeoff."
+        "summary": "Top boutique Hyatt pick right between CBD and Quarter — Editor's Suite solves the hotel HQ-vs-bed tradeoff."
       },
       "sources": [
         {
@@ -1507,7 +1507,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Outside City (20-40 min)",
       "official_url": "https://www.airboattoursbyarthur.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily tours ~9:45 AM, 12:00 PM, 2:00 PM \u00b7 Book morning slot in Aug/Sep",
+      "hours": "Daily tours ~9:45 AM, 12:00 PM, 2:00 PM · Book morning slot in Aug/Sep",
       "next_step": "Lock 1 private 14-16 pax boat (or 2 medium boats if 18) + Sprinter van pickup from hotel.",
       "price_pp": {
         "10": 115,
@@ -1539,23 +1539,23 @@ window.NOLA_SCOUT_DATA = {
         }
       },
       "facts": {
-        "duration": "3.5\u20134 hrs door-to-door (~1 hr 45 min on water)",
+        "duration": "3.5–4 hrs door-to-door (~1 hr 45 min on water)",
         "start_window": "9:30 AM pickup (beat afternoon thunderstorms & peak heat)",
-        "private_vs_shared": "Private charter strongly recommended for 12-18 (BYOB cooler allowed on many private boats \u2014 confirm)",
+        "private_vs_shared": "Private charter strongly recommended for 12-18 (BYOB cooler allowed on many private boats — confirm)",
         "outdoor_exposure": "Full Sun / Heat Risk (moving breeze helps, bring sunscreen & hats)",
-        "weather_backup": "Lightning cancels/delays \u2014 keep WWII Museum or Sazerac House as indoor backup",
-        "booking_lead": "4\u20138 weeks ahead for private boats",
-        "deposit_policy": "25\u201350% deposit; weather refund/reschedule policy"
+        "weather_backup": "Lightning cancels/delays — keep WWII Museum or Sazerac House as indoor backup",
+        "booking_lead": "4–8 weeks ahead for private boats",
+        "deposit_policy": "25–50% deposit; weather refund/reschedule policy"
       },
       "catches": [
         {
-          "text": "40-min drive each way (4 hrs total door-to-door) \u2014 do NOT book Uber on the fly; arrange hotel shuttle or Sprinter van.",
+          "text": "40-min drive each way (4 hrs total door-to-door) — do NOT book Uber on the fly; arrange hotel shuttle or Sprinter van.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
         },
         {
-          "text": "Loud as hell (ear protection provided) and brutal afternoon sun/storms in Aug/Sep \u2014 strictly a morning slot.",
+          "text": "Loud as hell (ear protection provided) and brutal afternoon sun/storms in Aug/Sep — strictly a morning slot.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -1569,7 +1569,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "r/AskNOLA overwhelmingly picks fast airboats over slow pontoons for bachelor groups \u2014 genuine adrenaline + gators.",
+          "text": "r/AskNOLA overwhelmingly picks fast airboats over slow pontoons for bachelor groups — genuine adrenaline + gators.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -1589,7 +1589,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Group Gold Standard",
-        "summary": "Universally praised on r/AskNOLA and TikTok as the #1 daytime excursion \u2014 just book morning + private transport."
+        "summary": "Universally praised on r/AskNOLA and TikTok as the #1 daytime excursion — just book morning + private transport."
       },
       "sources": [
         {
@@ -1633,19 +1633,19 @@ window.NOLA_SCOUT_DATA = {
         "sat_day"
       ],
       "card_pro": "High-speed bayou gator thrill; Airboat Adventures fits up to 30 on 1 boat + offers hotel shuttle.",
-      "card_catch": "40-min drive each way (4 hrs total), loud as hell, and brutal afternoon heat \u2014 book morning only."
+      "card_catch": "40-min drive each way (4 hrs total), loud as hell, and brutal afternoon heat — book morning only."
     },
     {
       "id": "nola-party-barge",
       "tab": "day",
       "also_works": [],
       "name": "NOLA Party Barges (Freaky Tiki BYOB Swamp Cruise)",
-      "subtitle": "Shaded BYOB floating tiki party boat with Bluetooth sound, coolers, and bayou wildlife \u2014 20 min from downtown",
-      "neighborhood": "Chalmette Bayou (2101 Paris Rd \u00b7 ~26m from CBD)",
+      "subtitle": "Shaded BYOB floating tiki party boat with Bluetooth sound, coolers, and bayou wildlife — 20 min from downtown",
+      "neighborhood": "Chalmette Bayou (2101 Paris Rd · ~26m from CBD)",
       "cluster": "Outside City (20-40 min)",
       "official_url": "https://nolapartybarges.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily charters 10:00 AM \u2013 Sunset (2-hr private cruises)",
+      "hours": "Daily charters 10:00 AM – Sunset (2-hr private cruises)",
       "next_step": "Confirm boat USCG max capacity (16 vs 20+) and arrange 15-18 pax Sprinter van round-trip.",
       "price_pp": {
         "10": 160,
@@ -1668,7 +1668,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "1 Private Barge (Up to 25)",
-          "detail": "Official capacity up to 25 guests \u2014 drops cost to ~$115/pp all-in."
+          "detail": "Official capacity up to 25 guests — drops cost to ~$115/pp all-in."
         },
         "18": {
           "status": "works",
@@ -1682,24 +1682,24 @@ window.NOLA_SCOUT_DATA = {
         "private_vs_shared": "100% Private BYOB charter (up to 25 guests; $1,200 base charter)",
         "outdoor_exposure": "Shaded Outdoor (covered roof + bayou breeze; storms reschedule)",
         "weather_backup": "Canopy handles light rain; lightning reschedules",
-        "booking_lead": "4\u20136 weeks ahead for Fri/Sat slots",
+        "booking_lead": "4–6 weeks ahead for Fri/Sat slots",
         "deposit_policy": "Verify exact dock address (2101 Paris Rd) & BYOB cans-only rule on confirmation"
       },
       "catches": [
         {
-          "text": "Slower booze-cruise pace \u2014 less pure wildlife/thrill than a high-speed airboat if the crew wants speed.",
+          "text": "Slower booze-cruise pace — less pure wildlife/thrill than a high-speed airboat if the crew wants speed.",
           "source_label": "NOLA Party Barges",
           "source_url": "https://nolapartybarges.com/",
           "source_type": "official"
         },
         {
-          "text": "20-25 min outside town in St. Bernard Parish \u2014 pre-book return transport so you aren't stranded waiting on Ubers.",
+          "text": "20-25 min outside town in St. Bernard Parish — pre-book return transport so you aren't stranded waiting on Ubers.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
         },
         {
-          "text": "Heavy midday drinking in 90\u00b0F humidity can wipe guys out before Saturday night dinner if you go too hard.",
+          "text": "Heavy midday drinking in 90°F humidity can wipe guys out before Saturday night dinner if you go too hard.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -1726,7 +1726,7 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Worth It",
+        "consensus": "Viral — Worth It",
         "summary": "Top bachelor-party choice if the crew wants a shaded BYOB hang on the water together instead of loud ear-muff airboats."
       },
       "sources": [
@@ -1761,8 +1761,8 @@ window.NOLA_SCOUT_DATA = {
         "fri_day",
         "sat_day"
       ],
-      "card_pro": "All 10\u201318 guys stay on ONE shaded BYOB tiki boat (cap 25) with Bluetooth sound & captain.",
-      "card_catch": "$1,200 base charter + van lands ~$100\u2013$160/pp (105 min on water); pre-book return transport."
+      "card_pro": "All 10–18 guys stay on ONE shaded BYOB tiki boat (cap 25) with Bluetooth sound & captain.",
+      "card_catch": "$1,200 base charter + van lands ~$100–$160/pp (105 min on water); pre-book return transport."
     },
     {
       "id": "tchoupitoulas-brewery-crawl",
@@ -1777,8 +1777,8 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Irish Channel / Garden District",
       "official_url": "https://www.mielbrewery.com/",
       "verified_date": "2026-12-27",
-      "hours": "Fri 2-10 PM \u00b7 Sat 11 AM-10 PM \u00b7 Sun 12-8 PM (Miel & Urban South)",
-      "next_step": "No reservation needed \u2014 optional heads-up email to Urban South or Miel if 16+ guys arrive at once.",
+      "hours": "Fri 2-10 PM · Sat 11 AM-10 PM · Sun 12-8 PM (Miel & Urban South)",
+      "next_step": "No reservation needed — optional heads-up email to Urban South or Miel if 16+ guys arrive at once.",
       "price_pp": {
         "12": 45,
         "15": 45,
@@ -1795,7 +1795,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Walk-in Friendly",
-          "detail": "Zero reservations or minimums \u2014 guys can grab beers & food at their own pace."
+          "detail": "Zero reservations or minimums — guys can grab beers & food at their own pace."
         },
         "18": {
           "status": "works",
@@ -1809,23 +1809,23 @@ window.NOLA_SCOUT_DATA = {
         }
       },
       "facts": {
-        "duration": "2.5\u20133.5 hrs self-paced",
-        "start_window": "12:00 PM \u2013 5:00 PM (great afternoon bridge into Tchoup Yard or dinner)",
+        "duration": "2.5–3.5 hrs self-paced",
+        "start_window": "12:00 PM – 5:00 PM (great afternoon bridge into Tchoup Yard or dinner)",
         "private_vs_shared": "Casual walk-in taprooms (zero contracts or minimums)",
         "outdoor_exposure": "Indoor AC + Shaded Patio (strong Aug/Sep heat escape)",
         "weather_backup": "Fully rain-proof inside massive air-conditioned warehouses",
         "booking_lead": "None required (walk-in)",
-        "deposit_policy": "$0 deposit \u2014 individual bar tabs"
+        "deposit_policy": "$0 deposit — individual bar tabs"
       },
       "catches": [
         {
-          "text": "10-min Uber from CBD/Quarter (25-30 min walk is too sweaty in Aug/Sep) \u2014 take 2-3 Uber XLs there and back.",
+          "text": "10-min Uber from CBD/Quarter (25-30 min walk is too sweaty in Aug/Sep) — take 2-3 Uber XLs there and back.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
         },
         {
-          "text": "Miel opens 2 PM Fri / 11 AM Sat \u2014 check exact Friday opening times if starting early.",
+          "text": "Miel opens 2 PM Fri / 11 AM Sat — check exact Friday opening times if starting early.",
           "source_label": "Miel Brewery",
           "source_url": "https://www.mielbrewery.com/",
           "source_type": "official"
@@ -1839,7 +1839,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Zero group friction at 12, 15, OR 18 guys \u2014 giant indoor AC spaces, separate tabs, no minimums.",
+          "text": "Zero group friction at 12, 15, OR 18 guys — giant indoor AC spaces, separate tabs, no minimums.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
@@ -1859,7 +1859,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "r/AskNOLA's #1 low-stress daytime drinking block for big groups \u2014 zero tourist-trap markup and great AC."
+        "summary": "r/AskNOLA's #1 low-stress daytime drinking block for big groups — zero tourist-trap markup and great AC."
       },
       "sources": [
         {
@@ -1899,7 +1899,7 @@ window.NOLA_SCOUT_DATA = {
         "fri_night",
         "sat_night"
       ],
-      "card_pro": "Zero-friction AC warehouse crawl (Miel + Urban South + NOLA Brewing pizza) \u2014 effortless at 18.",
+      "card_pro": "Zero-friction AC warehouse crawl (Miel + Urban South + NOLA Brewing pizza) — effortless at 18.",
       "card_catch": "10-min Uber from CBD/Quarter; Miel opens 2 PM Fri / 11 AM Sat (check Friday start time)."
     },
     {
@@ -1907,13 +1907,13 @@ window.NOLA_SCOUT_DATA = {
       "tab": "day",
       "also_works": [],
       "name": "The National WWII Museum",
-      "subtitle": "World-class multi-pavilion museum in Warehouse District \u2014 the #1 Aug/Sep AC daytime refuge",
+      "subtitle": "World-class multi-pavilion museum in Warehouse District — the #1 Aug/Sep AC daytime refuge",
       "neighborhood": "Warehouse District (945 Magazine St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.nationalww2museum.org/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 9:00 AM \u2013 5:00 PM",
-      "next_step": "Buy timed entry tickets online (~$35/pp) if making this a Fri/Sat morning anchor \u2014 optional for split-up crew.",
+      "hours": "Daily 9:00 AM – 5:00 PM",
+      "next_step": "Buy timed entry tickets online (~$35/pp) if making this a Fri/Sat morning anchor — optional for split-up crew.",
       "price_pp": {
         "12": 36,
         "15": 36,
@@ -1944,17 +1944,17 @@ window.NOLA_SCOUT_DATA = {
         }
       },
       "facts": {
-        "duration": "2\u20133.5 hrs (easily trim to 2 hrs)",
-        "start_window": "10:00 AM \u2013 2:00 PM",
+        "duration": "2–3.5 hrs (easily trim to 2 hrs)",
+        "start_window": "10:00 AM – 2:00 PM",
         "private_vs_shared": "Self-guided museum (optional private docent tour)",
-        "outdoor_exposure": "100% Indoor AC (lifesaver during 92\u00b0F afternoon heat or tropical downpour)",
+        "outdoor_exposure": "100% Indoor AC (lifesaver during 92°F afternoon heat or tropical downpour)",
         "weather_backup": "IS the ultimate weather backup",
-        "booking_lead": "1\u20132 weeks ahead (same-day usually available in Aug/Sep)",
+        "booking_lead": "1–2 weeks ahead (same-day usually available in Aug/Sep)",
         "deposit_policy": "Simple ticket purchase"
       },
       "catches": [
         {
-          "text": "Heavy/somber subject matter \u2014 awesome for history buffs, can clash if half the crew wants pure party energy.",
+          "text": "Heavy/somber subject matter — awesome for history buffs, can clash if half the crew wants pure party energy.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -2021,8 +2021,8 @@ window.NOLA_SCOUT_DATA = {
         "fri_day",
         "sat_day"
       ],
-      "card_pro": "World-class 100% indoor AC refuge 5\u20139 min walk from Warehouse hotels; easy opt-in block.",
-      "card_catch": "Heavy/somber subject matter & takes 2.5\u20133.5 hrs \u2014 best as a split-group or thunderstorm pivot."
+      "card_pro": "World-class 100% indoor AC refuge 5–9 min walk from Warehouse hotels; easy opt-in block.",
+      "card_catch": "Heavy/somber subject matter & takes 2.5–3.5 hrs — best as a split-group or thunderstorm pivot."
     },
     {
       "id": "sazerac-house",
@@ -2036,7 +2036,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.sazerachouse.com/",
       "verified_date": "2026-12-27",
-      "hours": "Tue\u2013Sun 11:00 AM \u2013 6:00 PM (Closed Mondays)",
+      "hours": "Tue–Sun 11:00 AM – 6:00 PM (Closed Mondays)",
       "next_step": "Book free timed-entry slots (or inquire about a private paid VIP whiskey/cocktail tasting for 12-18).",
       "price_pp": {
         "12": 0,
@@ -2059,7 +2059,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "Contact Group Desk",
-          "detail": "Public timed slots cap per-order group size \u2014 email events team for a private 18-guy tasting."
+          "detail": "Public timed slots cap per-order group size — email events team for a private 18-guy tasting."
         },
         "10": {
           "status": "works",
@@ -2068,23 +2068,23 @@ window.NOLA_SCOUT_DATA = {
         }
       },
       "facts": {
-        "duration": "60\u201390 min",
-        "start_window": "12:00 PM \u2013 4:00 PM (perfect pre-dinner warm-up)",
+        "duration": "60–90 min",
+        "start_window": "12:00 PM – 4:00 PM (perfect pre-dinner warm-up)",
         "private_vs_shared": "Free timed self-guided OR paid private bartender tasting",
         "outdoor_exposure": "100% Indoor AC",
-        "weather_backup": "Fully indoor \u2014 prime rain/heat pivot",
-        "booking_lead": "2\u20134 weeks ahead for weekend slots",
+        "weather_backup": "Fully indoor — prime rain/heat pivot",
+        "booking_lead": "2–4 weeks ahead for weekend slots",
         "deposit_policy": "$0 for standard tour; deposit for private tasting"
       },
       "catches": [
         {
-          "text": "Standard free tour pours small 0.5-1 oz tasting samples \u2014 it's a warm-up, not a heavy open bar.",
+          "text": "Standard free tour pours small 0.5-1 oz tasting samples — it's a warm-up, not a heavy open bar.",
           "source_label": "Sazerac House",
           "source_url": "https://www.sazerachouse.com/",
           "source_type": "official"
         },
         {
-          "text": "Closes at 6:00 PM sharp \u2014 strictly a daytime or early happy-hour stop.",
+          "text": "Closes at 6:00 PM sharp — strictly a daytime or early happy-hour stop.",
           "source_label": "Sazerac House",
           "source_url": "https://www.sazerachouse.com/",
           "source_type": "official"
@@ -2098,7 +2098,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Steps from NOPSI, Roami, Hotel Monteleone, and French Quarter \u2014 zero Uber needed.",
+          "text": "Steps from NOPSI, Canal/CBD hotels, Hotel Monteleone, and French Quarter — zero Uber needed.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1um3n9r/rate_my_itinerary_for_a_7_person_bachelor_party/",
           "source_type": "reddit"
@@ -2159,7 +2159,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.seventhreedistilling.com/",
       "verified_date": "2026-12-27",
-      "hours": "Thu\u2013Sun 12:00 PM \u2013 6:00 PM (confirm private tour hours)",
+      "hours": "Thu–Sun 12:00 PM – 6:00 PM (confirm private tour hours)",
       "next_step": "Email tasting room for private 12-18 person distillery tour + cocktail flight quote.",
       "price_pp": {
         "12": 45,
@@ -2192,22 +2192,22 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "duration": "90 min",
-        "start_window": "1:00 PM \u2013 4:30 PM",
+        "start_window": "1:00 PM – 4:30 PM",
         "private_vs_shared": "Private group tour & tasting available",
         "outdoor_exposure": "100% Indoor AC (tasting room) / warm production floor",
         "weather_backup": "Fully indoor",
-        "booking_lead": "3\u20134 weeks ahead for private group",
+        "booking_lead": "3–4 weeks ahead for private group",
         "deposit_policy": "Pre-pay per head on private tours"
       },
       "catches": [
         {
-          "text": "Located on N Claiborne Ave under the I-10 overpass \u2014 take a 5-min Uber, don't walk through that corridor.",
+          "text": "Located on N Claiborne Ave under the I-10 overpass — take a 5-min Uber, don't walk through that corridor.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
         },
         {
-          "text": "Smaller production space than Kentucky bourbon trails \u2014 pick this for a fun private 90-min hang, not epic scenery.",
+          "text": "Smaller production space than Kentucky bourbon trails — pick this for a fun private 90-min hang, not epic scenery.",
           "source_label": "Seven Three Distilling",
           "source_url": "https://www.seventhreedistilling.com/",
           "source_type": "official"
@@ -2215,7 +2215,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Real working NOLA distillery making St. Roch Vodka, Irish Channel Whiskey, and Gentilly Gin \u2014 great local story.",
+          "text": "Real working NOLA distillery making St. Roch Vodka, Irish Channel Whiskey, and Gentilly Gin — great local story.",
           "source_label": "Seven Three Distilling",
           "source_url": "https://www.seventhreedistilling.com/",
           "source_type": "official"
@@ -2275,7 +2275,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Outside City (20-40 min)",
       "official_url": "https://nolamotor.com/karting/",
       "verified_date": "2026-12-27",
-      "hours": "Wed\u2013Sun 10:00 AM \u2013 6:00 PM (confirm private event track availability)",
+      "hours": "Wed–Sun 10:00 AM – 6:00 PM (confirm private event track availability)",
       "next_step": "Inquire for Private Mini Grand Prix package (10+ drivers) + book morning slot before midday heat.",
       "price_pp": {
         "12": 115,
@@ -2288,7 +2288,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Single Grid Heat",
-          "detail": "12 drivers race head-to-head on the track simultaneously \u2014 peak competitive fun."
+          "detail": "12 drivers race head-to-head on the track simultaneously — peak competitive fun."
         },
         "15": {
           "status": "works",
@@ -2303,33 +2303,33 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Single Grid Heat",
-          "detail": "12 drivers race head-to-head on the track simultaneously \u2014 peak competitive fun."
+          "detail": "12 drivers race head-to-head on the track simultaneously — peak competitive fun."
         }
       },
       "facts": {
-        "duration": "2.5\u20133 hrs door-to-door (90 min at track)",
+        "duration": "2.5–3 hrs door-to-door (90 min at track)",
         "start_window": "10:00 AM (strictly before peak afternoon heat & NO drinking prior)",
         "private_vs_shared": "Private group Mini Grand Prix event",
         "outdoor_exposure": "Full Sun / Heat Risk (helmets & asphalt get hot in Aug/Sep)",
-        "weather_backup": "Heavy rain/lightning cancels karting \u2014 confirm raincheck policy",
-        "booking_lead": "4\u20136 weeks ahead for private track block",
+        "weather_backup": "Heavy rain/lightning cancels karting — confirm raincheck policy",
+        "booking_lead": "4–6 weeks ahead for private track block",
         "deposit_policy": "50% deposit on private group packages"
       },
       "catches": [
         {
-          "text": "Zero-alcohol policy before racing (strictly enforced) \u2014 must be a sober morning block.",
+          "text": "Zero-alcohol policy before racing (strictly enforced) — must be a sober morning block.",
           "source_label": "NOLA Motorsports",
           "source_url": "https://nolamotor.com/karting/",
           "source_type": "official"
         },
         {
-          "text": "Outdoor blacktop + racing helmets in Aug/Sep Louisiana heat is intense \u2014 morning slot only.",
+          "text": "Outdoor blacktop + racing helmets in Aug/Sep Louisiana heat is intense — morning slot only.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
         },
         {
-          "text": "Could do karting in many US cities \u2014 less 'uniquely New Orleans' than swamp/bayou or breweries.",
+          "text": "Could do karting in many US cities — less 'uniquely New Orleans' than swamp/bayou or breweries.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -2337,7 +2337,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Legit 45+ mph Sodi adult karts on a real 30-acre motorsport complex \u2014 not kiddie go-karts.",
+          "text": "Legit 45+ mph Sodi adult karts on a real 30-acre motorsport complex — not kiddie go-karts.",
           "source_label": "NOLA Motorsports",
           "source_url": "https://nolamotor.com/karting/",
           "source_type": "official"
@@ -2351,7 +2351,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Top high-adrenaline outdoor competitive option \u2014 just schedule it at 10 AM sober before the asphalt turns into an oven."
+        "summary": "Top high-adrenaline outdoor competitive option — just schedule it at 10 AM sober before the asphalt turns into an oven."
       },
       "sources": [
         {
@@ -2385,7 +2385,7 @@ window.NOLA_SCOUT_DATA = {
         "fri_day",
         "sat_day"
       ],
-      "card_pro": "Legit 45+ mph adult racing karts with private qualifying heats & podium final for 10\u201318.",
+      "card_pro": "Legit 45+ mph adult racing karts with private qualifying heats & podium final for 10–18.",
       "card_catch": "Strict zero-alcohol rule before racing (sober morning only) + hot outdoor asphalt in Aug/Sep."
     },
     {
@@ -2398,14 +2398,14 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Outside City (20-40 min)",
       "official_url": "https://www.neworleansfishing.com/",
       "verified_date": "2026-12-27",
-      "hours": "Early launch 6:00\u20136:30 AM \u00b7 Return ~12:00\u20131:00 PM",
-      "next_step": "Check whether enough guys want a 5:30 AM wake-up \u2014 book 3 boats (12) or 4-5 boats (18) 3+ months out.",
+      "hours": "Early launch 6:00–6:30 AM · Return ~12:00–1:00 PM",
+      "next_step": "Check whether enough guys want a 5:30 AM wake-up — book 3 boats (12) or 4-5 boats (18) 3+ months out.",
       "price_pp": {
         "10": 389,
         "12": 328,
         "15": 345,
         "18": 356,
-        "basis": "4-pax boats ($900/boat) + 20% tip + $20 LA license + Sprinter van ($450\u2013$650)"
+        "basis": "4-pax boats ($900/boat) + 20% tip + $20 LA license + Sprinter van ($450–$650)"
       },
       "fit": {
         "12": {
@@ -2421,7 +2421,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "5 Boats / High Cost",
-          "detail": "Coordinating 5 boats + 5:30 AM wake-up after Friday night in NOLA is rough \u2014 best as an opt-in subset."
+          "detail": "Coordinating 5 boats + 5:30 AM wake-up after Friday night in NOLA is rough — best as an opt-in subset."
         },
         "10": {
           "status": "works",
@@ -2430,23 +2430,23 @@ window.NOLA_SCOUT_DATA = {
         }
       },
       "facts": {
-        "duration": "6.5\u20137 hrs door-to-door (5:30 AM pickup \u2192 12:30 PM back)",
+        "duration": "6.5–7 hrs door-to-door (5:30 AM pickup → 12:30 PM back)",
         "start_window": "5:30 AM hotel pickup (non-negotiable for inshore bite)",
         "private_vs_shared": "Private 4-person bay boats (fleet booking)",
         "outdoor_exposure": "Full Sun / Heat Risk (zero shade on open bay boats; hurricane/wind cancel risk)",
         "weather_backup": "Captains cancel for high winds/storms; full afternoon open if canceled",
-        "booking_lead": "3\u20136 months ahead for 3-5 boat fleet",
+        "booking_lead": "3–6 months ahead for 3-5 boat fleet",
         "deposit_policy": "Deposit per boat + LA 1-day charter fishing license (~$20)"
       },
       "catches": [
         {
-          "text": "Brutal 5:30 AM wake-up call \u2014 notoriously destroys half a bachelor party after a late night on Frenchmen/Bourbon.",
+          "text": "Brutal 5:30 AM wake-up call — notoriously destroys half a bachelor party after a late night on Frenchmen/Bourbon.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
         },
         {
-          "text": "Most expensive daytime activity (~$328\u2013$389/pp w/ 20% tip, Sprinter van & LA license) and splits the crew into 4-person boats.",
+          "text": "Most expensive daytime activity (~$328–$389/pp w/ 20% tip, Sprinter van & LA license) and splits the crew into 4-person boats.",
           "source_label": "Bourgeois Fishing",
           "source_url": "https://www.neworleansfishing.com/",
           "source_type": "official"
@@ -2460,7 +2460,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "World-class marsh redfish fishery \u2014 genuinely unforgettable for guys who love fishing.",
+          "text": "World-class marsh redfish fishery — genuinely unforgettable for guys who love fishing.",
           "source_label": "Bourgeois Fishing",
           "source_url": "https://www.neworleansfishing.com/",
           "source_type": "official"
@@ -2509,7 +2509,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_day"
       ],
       "card_pro": "Bucket-list Louisiana marsh redfish fishery; captains fillet your catch for dinner.",
-      "card_catch": "Brutal 5:30 AM pickup, pricey (~$328\u2013$389/pp w/ tip, van & license), and splits into 4-pax boats."
+      "card_catch": "Brutal 5:30 AM pickup, pricey (~$328–$389/pp w/ tip, van & license), and splits into 4-pax boats."
     },
     {
       "id": "commanders-friday-lunch",
@@ -2517,19 +2517,19 @@ window.NOLA_SCOUT_DATA = {
       "also_works": [
         "Eat"
       ],
-      "name": "Commander's Palace Friday Jazz Lunch (25\u00a2 Martinis)",
+      "name": "Commander's Palace Friday Jazz Lunch (25¢ Martinis)",
       "subtitle": "Iconic Garden District institution famous for 25-cent martinis (limit 3) and rowdy Friday afternoon energy",
       "neighborhood": "Garden District (1403 Washington Ave)",
       "cluster": "Irish Channel / Garden District",
       "official_url": "https://www.commanderspalace.com/",
       "verified_date": "2026-12-27",
-      "hours": "25\u00a2 Martinis: Wed\u2013Fri Lunch ONLY (11:30 AM \u2013 1:30 PM) \u00b7 Strictly NOT Saturday",
-      "next_step": "Contact Private Dining 3-4 months ahead \u2014 regular online rez caps small parties; enforce collared-shirt dress code.",
+      "hours": "25¢ Martinis: Wed–Fri Lunch ONLY (11:30 AM – 1:30 PM) · Strictly NOT Saturday",
+      "next_step": "Contact Private Dining 3-4 months ahead — regular online rez caps small parties; enforce collared-shirt dress code.",
       "price_pp": {
         "12": 85,
         "15": 95,
         "18": 105,
-        "basis": "2-3 course lunch + 3x 25\u00a2 martinis + tax/20% tip (PDR min at 15-18)",
+        "basis": "2-3 course lunch + 3x 25¢ martinis + tax/20% tip (PDR min at 15-18)",
         "10": 85
       },
       "fit": {
@@ -2556,22 +2556,22 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "duration": "2.5 hrs",
-        "start_window": "Friday 11:30 AM \u2013 1:00 PM ONLY (if everyone lands Thu night)",
+        "start_window": "Friday 11:30 AM – 1:00 PM ONLY (if everyone lands Thu night)",
         "private_vs_shared": "Private Dining Room required for 12-18",
         "outdoor_exposure": "100% Indoor AC (historic mansion)",
         "weather_backup": "Fully indoor",
-        "booking_lead": "3\u20136 months ahead (Friday lunch sells out fast)",
+        "booking_lead": "3–6 months ahead (Friday lunch sells out fast)",
         "deposit_policy": "Private dining contract + F&B minimum + strict dress code (no shorts/flip-flops/tees)"
       },
       "catches": [
         {
-          "text": "25\u00a2 martinis are Wed\u2013Fri lunch ONLY \u2014 useless if half the crew flies in Friday afternoon.",
+          "text": "25¢ martinis are Wed–Fri lunch ONLY — useless if half the crew flies in Friday afternoon.",
           "source_label": "Commander's Palace",
           "source_url": "https://www.commanderspalace.com/",
           "source_type": "official"
         },
         {
-          "text": "Strict dress code (collared shirts, long pants, closed-toe shoes; jackets preferred) \u2014 one guy in shorts gets turned away.",
+          "text": "Strict dress code (collared shirts, long pants, closed-toe shoes; jackets preferred) — one guy in shorts gets turned away.",
           "source_label": "Commander's Palace",
           "source_url": "https://www.commanderspalace.com/",
           "source_type": "official"
@@ -2585,7 +2585,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Arguably the single most legendary Friday afternoon kickoff in New Orleans \u2014 white tablecloths meet 3-martini buzz.",
+          "text": "Arguably the single most legendary Friday afternoon kickoff in New Orleans — white tablecloths meet 3-martini buzz.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -2598,7 +2598,7 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Worth It",
+        "consensus": "Viral — Worth It",
         "summary": "All-timer Friday lunch flex ONLY if the whole crew arrives Thursday night and packs collared shirts."
       },
       "sources": [
@@ -2636,8 +2636,8 @@ window.NOLA_SCOUT_DATA = {
       "valid_slots": [
         "fri_day"
       ],
-      "card_pro": "Legendary 25\u00a2 martini Friday jazz lunch (Wed\u2013Fri ONLY) in an iconic Garden District mansion.",
-      "card_catch": "Strictly Wed\u2013Fri lunch (useless for Fri-afternoon arrivals), collared shirts required, book 3\u20136 mo out."
+      "card_pro": "Legendary 25¢ martini Friday jazz lunch (Wed–Fri ONLY) in an iconic Garden District mansion.",
+      "card_catch": "Strictly Wed–Fri lunch (useless for Fri-afternoon arrivals), collared shirts required, book 3–6 mo out."
     },
     {
       "id": "oyster-shucker-crawl",
@@ -2651,7 +2651,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.seaworthynola.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 late (Luke happy hour 3-6 PM; Seaworthy opens 4 PM Mon-Thu / 12 PM Fri-Sun)",
+      "hours": "Daily 11:00 AM – late (Luke happy hour 3-6 PM; Seaworthy opens 4 PM Mon-Thu / 12 PM Fri-Sun)",
       "next_step": "Call Luke or Seaworthy for a large-table midday reservation, or hit Felix's counter in 2 waves.",
       "price_pp": {
         "12": 55,
@@ -2669,12 +2669,12 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "conditional",
           "label": "Split 2 Tables",
-          "detail": "Most raw bars cap single tables around 8-12 \u2014 split into 2 adjacent tables or keep it standing/rolling."
+          "detail": "Most raw bars cap single tables around 8-12 — split into 2 adjacent tables or keep it standing/rolling."
         },
         "18": {
           "status": "conditional",
           "label": "Rolling Waves Only",
-          "detail": "18 showing up unannounced to Felix's/Seaworthy gets a 45-min wait \u2014 reserve Luke or split 2 waves."
+          "detail": "18 showing up unannounced to Felix's/Seaworthy gets a 45-min wait — reserve Luke or split 2 waves."
         },
         "10": {
           "status": "works",
@@ -2684,7 +2684,7 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "duration": "2 hrs walkable",
-        "start_window": "1:00 PM \u2013 5:00 PM (great Happy Hour bridge)",
+        "start_window": "1:00 PM – 5:00 PM (great Happy Hour bridge)",
         "private_vs_shared": "Reserve Luke/Seaworthy or walk-in waves at Felix's",
         "outdoor_exposure": "100% Indoor AC",
         "weather_backup": "Fully indoor, 5-min walks between stops",
@@ -2693,13 +2693,13 @@ window.NOLA_SCOUT_DATA = {
       },
       "catches": [
         {
-          "text": "Skip Acme Oyster House's tourist line across the street \u2014 locals overwhelmingly prefer Felix's (same chargrilled vibe, shorter wait) or Seaworthy.",
+          "text": "Skip Acme Oyster House's tourist line across the street — locals overwhelmingly prefer Felix's (same chargrilled vibe, shorter wait) or Seaworthy.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1urc170/bachelor_party_seafood_dinner_spots_large_group/",
           "source_type": "reddit"
         },
         {
-          "text": "Seaworthy's historic cottage is tight inside \u2014 15-18 needs a booked semi-private area or split tables.",
+          "text": "Seaworthy's historic cottage is tight inside — 15-18 needs a booked semi-private area or split tables.",
           "source_label": "Seaworthy",
           "source_url": "https://www.seaworthynola.com/",
           "source_type": "official"
@@ -2720,8 +2720,8 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Worth It",
-        "summary": "Essential NOLA tasting crawl \u2014 just skip Acme's line and stick to Felix's, Luke, and Seaworthy."
+        "consensus": "Viral — Worth It",
+        "summary": "Essential NOLA tasting crawl — just skip Acme's line and stick to Felix's, Luke, and Seaworthy."
       },
       "sources": [
         {
@@ -2766,7 +2766,7 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Walkable AC raw & chargrilled Gulf oyster hop (Felix's + Luke + Seaworthy) right near hotels.",
-      "card_catch": "Skip Acme's tourist line; Seaworthy is cozy so 15\u201318 needs Luke rez or 2 rolling waves."
+      "card_catch": "Skip Acme's tourist line; Seaworthy is cozy so 15–18 needs Luke rez or 2 rolling waves."
     },
     {
       "id": "rock-n-bowl",
@@ -2775,13 +2775,13 @@ window.NOLA_SCOUT_DATA = {
         "Night"
       ],
       "name": "Rock 'n' Bowl (Mid-City Lanes)",
-      "subtitle": "Iconic air-conditioned New Orleans bowling alley with live zydeco/brass stage & full bar \u2014 absorbs 18 easily",
+      "subtitle": "Iconic air-conditioned New Orleans bowling alley with live zydeco/brass stage & full bar — absorbs 18 easily",
       "neighborhood": "Mid-City (3016 S Carrollton Ave)",
       "cluster": "Mid-City",
       "official_url": "https://www.rocknbowl.com/",
       "verified_date": "2026-12-27",
-      "hours": "Wed\u2013Thu 5 PM\u201311 PM \u00b7 Fri\u2013Sat 12 PM\u20131 AM \u00b7 Check live band calendar",
-      "next_step": "Reserve 3\u20134 adjacent lanes online ahead for Fri/Sat afternoon or evening (confirm band schedule).",
+      "hours": "Wed–Thu 5 PM–11 PM · Fri–Sat 12 PM–1 AM · Check live band calendar",
+      "next_step": "Reserve 3–4 adjacent lanes online ahead for Fri/Sat afternoon or evening (confirm band schedule).",
       "price_pp": {
         "10": 42,
         "12": 40,
@@ -2797,8 +2797,8 @@ window.NOLA_SCOUT_DATA = {
         },
         "12": {
           "status": "works",
-          "label": "2\u20133 Adjacent Lanes",
-          "detail": "Zero stress for 12 \u2014 grab lanes, pitchers, and food right at your seats."
+          "label": "2–3 Adjacent Lanes",
+          "detail": "Zero stress for 12 — grab lanes, pitchers, and food right at your seats."
         },
         "15": {
           "status": "works",
@@ -2808,16 +2808,16 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "works",
           "label": "Built for 18 in AC",
-          "detail": "3\u20134 adjacent lanes + huge dance floor & live band stage absorb 18 cleanly."
+          "detail": "3–4 adjacent lanes + huge dance floor & live band stage absorb 18 cleanly."
         }
       },
       "facts": {
-        "duration": "2\u20133 hrs",
-        "start_window": "Fri/Sat afternoon (1\u20135 PM) or Thu/Fri/Sat live-band night",
-        "private_vs_shared": "Reserve 3\u20134 adjacent lanes (public hall)",
+        "duration": "2–3 hrs",
+        "start_window": "Fri/Sat afternoon (1–5 PM) or Thu/Fri/Sat live-band night",
+        "private_vs_shared": "Reserve 3–4 adjacent lanes (public hall)",
         "outdoor_exposure": "100% Indoor AC (clutch rain/heat refuge)",
         "weather_backup": "IS an all-weather indoor backup",
-        "booking_lead": "2\u20134 weeks ahead for 3\u20134 adjacent lanes",
+        "booking_lead": "2–4 weeks ahead for 3–4 adjacent lanes",
         "deposit_policy": "Lane booking deposit; separate bar tabs"
       },
       "valid_slots": [
@@ -2827,7 +2827,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_day",
         "sat_night"
       ],
-      "card_pro": "100% AC iconic NOLA bowling + live zydeco/brass stage; 3\u20134 lanes absorb 18 guys easily.",
+      "card_pro": "100% AC iconic NOLA bowling + live zydeco/brass stage; 3–4 lanes absorb 18 guys easily.",
       "card_catch": "15-min Uber out to Mid-City; live bands mainly play evenings (afternoon is bowling + bar).",
       "pros": [
         {
@@ -2837,7 +2837,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "100% air-conditioned and effortlessly absorbs 10\u201318 guys across 3\u20134 lanes \u2014 ultimate Aug/Sep thunderstorm pivot.",
+          "text": "100% air-conditioned and effortlessly absorbs 10–18 guys across 3–4 lanes — ultimate Aug/Sep thunderstorm pivot.",
           "source_label": "NewOrleans.com",
           "source_url": "https://www.neworleans.com/listing/mid-city-lanes-rock-n-bowl/33202/",
           "source_type": "official"
@@ -2845,13 +2845,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "15-min Uber from CBD/Quarter \u2014 pair with Mid-City Parkway Bakery or Bayou Beer Garden nearby.",
+          "text": "15-min Uber from CBD/Quarter — pair with Mid-City Parkway Bakery or Bayou Beer Garden nearby.",
           "source_label": "Rock 'n' Bowl Official",
           "source_url": "https://www.rocknbowl.com/",
           "source_type": "official"
         },
         {
-          "text": "Live bands headline nights (Thu zydeco is famous) \u2014 daytime slots are bowling + bar only.",
+          "text": "Live bands headline nights (Thu zydeco is famous) — daytime slots are bowling + bar only.",
           "source_label": "Rock 'n' Bowl Official",
           "source_url": "https://www.rocknbowl.com/",
           "source_type": "official"
@@ -2859,7 +2859,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Most fun indoor-AC group activity in town for 12\u201318 guys when August heat or rain hits."
+        "summary": "Most fun indoor-AC group activity in town for 12–18 guys when August heat or rain hits."
       },
       "sources": [
         {
@@ -2896,12 +2896,12 @@ window.NOLA_SCOUT_DATA = {
         "Eat"
       ],
       "name": "Private In-Suite Gulf Shrimp & Blue Crab Boil / Chef",
-      "subtitle": "Bring a local NOLA boil caterer or private chef right to your suite \u2014 the ultimate payoff for a private common room",
+      "subtitle": "Bring a local NOLA boil caterer or private chef right to your suite — the ultimate payoff for a private common room",
       "neighborhood": "Hosted at Your Suite (Hotel Perle / The Revelry)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.neworleans.com/eat-and-drink/cuisine/seafood/",
       "verified_date": "2026-12-27",
-      "hours": "Flexible Thu night arrival feast or Fri/Sat afternoon hangout (2\u20133 hrs)",
+      "hours": "Flexible Thu night arrival feast or Fri/Sat afternoon hangout (2–3 hrs)",
       "next_step": "Confirm written property approval for drop-off/in-suite catering (no open propane indoors!) + confirm Gulf shrimp/blue crab menu.",
       "price_pp": {
         "10": 85,
@@ -2914,7 +2914,7 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Prime at Perle/Revelry",
-          "detail": "Requires a Stay with a full dining table/kitchen \u2014 zero Uber, zero dress code."
+          "detail": "Requires a Stay with a full dining table/kitchen — zero Uber, zero dress code."
         },
         "12": {
           "status": "works",
@@ -2929,16 +2929,16 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "Buffet Setup Only",
-          "detail": "Works buffet-style across 2 suites or Revelry courtyard \u2014 won't work in a standard hotel."
+          "detail": "Works buffet-style across 2 suites or Revelry courtyard — won't work in a standard hotel."
         }
       },
       "facts": {
-        "duration": "2\u20133 hrs zero-transit hang",
+        "duration": "2–3 hrs zero-transit hang",
         "start_window": "Thursday arrival night or Friday/Saturday afternoon",
         "private_vs_shared": "100% Private (BYOB beers/cocktails saves $40+/pp vs restaurant bar tabs)",
         "outdoor_exposure": "100% Indoor AC (drop-off hot boil) or Courtyard",
         "weather_backup": "Rain-proof indoors when catered hot",
-        "booking_lead": "4\u20136 weeks ahead; verify venue drop-off vs on-site cooking rules",
+        "booking_lead": "4–6 weeks ahead; verify venue drop-off vs on-site cooking rules",
         "deposit_policy": "50% catering deposit; note live crawfish is OFF-SEASON in Aug/Sep (use Gulf white shrimp & blue crabs!)"
       },
       "valid_slots": [
@@ -2952,7 +2952,7 @@ window.NOLA_SCOUT_DATA = {
       "card_catch": "Only works with a private-lounge Stay (Perle/Revelry); live crawfish is off-season in Aug/Sep.",
       "pros": [
         {
-          "text": "Maximizes the value of paying for a private common room \u2014 zero restaurant minimums, BYOB coolers, your own music.",
+          "text": "Maximizes the value of paying for a private common room — zero restaurant minimums, BYOB coolers, your own music.",
           "source_label": "NewOrleans.com",
           "source_url": "https://www.neworleans.com/eat-and-drink/cuisine/seafood/",
           "source_type": "official"
@@ -2966,13 +2966,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "Only feasible if you pick Hotel Perle or The Revelry \u2014 standard hotels block outside catering/propane.",
+          "text": "Only feasible if you pick Hotel Perle or The Revelry — standard hotels block outside catering/propane.",
           "source_label": "Hotel Perle Official",
           "source_url": "https://www.hotelperle.com/",
           "source_type": "official"
         },
         {
-          "text": "Live Louisiana crawfish season ends in June \u2014 insist on fresh Gulf shrimp, Louisiana blue crabs, and andouille.",
+          "text": "Live Louisiana crawfish season ends in June — insist on fresh Gulf shrimp, Louisiana blue crabs, and andouille.",
           "source_label": "NewOrleans.com",
           "source_url": "https://www.neworleans.com/eat-and-drink/cuisine/seafood/",
           "source_type": "official"
@@ -3010,12 +3010,12 @@ window.NOLA_SCOUT_DATA = {
       "tab": "eat",
       "also_works": [],
       "name": "Cochon",
-      "subtitle": "Donald Link's legendary Cajun wood-fired pork & seafood house \u2014 #1 bachelor feast spot in NOLA",
+      "subtitle": "Donald Link's legendary Cajun wood-fired pork & seafood house — #1 bachelor feast spot in NOLA",
       "neighborhood": "Warehouse District (930 Tchoupitoulas St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://cochonrestaurant.com/",
       "verified_date": "2026-12-27",
-      "hours": "Verify current open days (official group dining handles 8\u201318; traditionally Tue\u2013Sat, closed Sun/Mon)",
+      "hours": "Verify current open days (official group dining handles 8–18; traditionally Tue–Sat, closed Sun/Mon)",
       "next_step": "Email events team for large-party family-style 'Feed Me' / whole-pig dinner (or Calcasieu upstairs if 18).",
       "price_pp": {
         "12": 95,
@@ -3038,7 +3038,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "Upstairs Calcasieu PDR",
-          "detail": "18 pushes into Calcasieu private dining upstairs with F&B minimum \u2014 book 3+ months out."
+          "detail": "18 pushes into Calcasieu private dining upstairs with F&B minimum — book 3+ months out."
         },
         "10": {
           "status": "works",
@@ -3048,17 +3048,17 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Cajun / Wood-Fired Pork & Gulf Seafood",
-        "meal_slots": "Lunch & Dinner (Thu\u2013Sat only \u2014 CLOSED Sunday!)",
+        "meal_slots": "Lunch & Dinner (Thu–Sat only — CLOSED Sunday!)",
         "max_regular_table": "~10-12 (larger requires group family-style menu)",
-        "pdr_capacity": "Calcasieu upstairs rooms seat 18\u2013150",
+        "pdr_capacity": "Calcasieu upstairs rooms seat 18–150",
         "min_spend": "Family-style prefix ~$75-95/pp food; upstairs PDR adds F&B min",
         "gratuity_tax": "10% tax + 20% group gratuity",
-        "booking_window": "60\u201390 days ahead for Fri/Sat dinner",
-        "noise_vibe": "Loud, rowdy, energetic \u2014 ideal bachelor party volume"
+        "booking_window": "60–90 days ahead for Fri/Sat dinner",
+        "noise_vibe": "Loud, rowdy, energetic — ideal bachelor party volume"
       },
       "catches": [
         {
-          "text": "CLOSED Sunday & Monday \u2014 strictly a Thursday, Friday, or Saturday dinner/lunch play.",
+          "text": "CLOSED Sunday & Monday — strictly a Thursday, Friday, or Saturday dinner/lunch play.",
           "source_label": "Cochon Official",
           "source_url": "https://cochonrestaurant.com/",
           "source_type": "official"
@@ -3072,7 +3072,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Unanimous #1 bachelor party dinner on r/AskNOLA & The Infatuation \u2014 fried alligator, boudin, cochon pork, whole-pig feasts.",
+          "text": "Unanimous #1 bachelor party dinner on r/AskNOLA & The Infatuation — fried alligator, boudin, cochon pork, whole-pig feasts.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/big-group-dinner-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -3133,20 +3133,20 @@ window.NOLA_SCOUT_DATA = {
         "sat_day",
         "sat_dinner"
       ],
-      "card_pro": "#1 bachelor feast: wood-fired Cajun pork, alligator & boudin in a loud room; handles 8\u201318.",
+      "card_pro": "#1 bachelor feast: wood-fired Cajun pork, alligator & boudin in a loud room; handles 8–18.",
       "card_catch": "Closed Sun/Mon (verify live calendar); 12+ requires family-style set menu or Calcasieu upstairs."
     },
     {
       "id": "peche",
       "tab": "eat",
       "also_works": [],
-      "name": "P\u00eache Seafood Grill",
-      "subtitle": "James Beard Best New Restaurant winner \u2014 live-fire whole Gulf fish, raw bar, and buzzing Warehouse energy",
+      "name": "Pêche Seafood Grill",
+      "subtitle": "James Beard Best New Restaurant winner — live-fire whole Gulf fish, raw bar, and buzzing Warehouse energy",
       "neighborhood": "Warehouse District (800 Magazine St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.pecherestaurant.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 10:00 PM (Open Sundays!)",
+      "hours": "Daily 11:00 AM – 10:00 PM (Open Sundays!)",
       "next_step": "Contact large-party desk for 12-18 shared-plates seafood feast (whole grilled fish + raw bar).",
       "price_pp": {
         "12": 95,
@@ -3180,17 +3180,17 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "cuisine": "Live-Fire Gulf Seafood & Raw Bar",
         "meal_slots": "Lunch & Dinner Daily (Open Sundays!)",
-        "max_regular_table": "~10\u201312 regular; larger via group coordinator",
-        "pdr_capacity": "Closed private dining handled at sister space Calcasieu (18\u2013150)",
-        "min_spend": "Pre-set shared menu ~$70\u2013$85/pp food for 12+",
+        "max_regular_table": "~10–12 regular; larger via group coordinator",
+        "pdr_capacity": "Closed private dining handled at sister space Calcasieu (18–150)",
+        "min_spend": "Pre-set shared menu ~$70–$85/pp food for 12+",
         "gratuity_tax": "10% tax + 20% group gratuity",
-        "booking_window": "45\u201360 days ahead",
+        "booking_window": "45–60 days ahead",
         "noise_vibe": "High-energy, loud warehouse dining room & big central bar"
       },
       "catches": [
         {
           "text": "No small closed private room for 12-18 (you're in the loud main room, which is actually fun for a bach party, less ideal for speeches).",
-          "source_label": "P\u00eache Official",
+          "source_label": "Pêche Official",
           "source_url": "https://www.pecherestaurant.com/private-dining/",
           "source_type": "official"
         },
@@ -3203,7 +3203,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Featured on The Infatuation's Big Group Dinner guide \u2014 huge dining room absorbs 12-18 smoothly.",
+          "text": "Featured on The Infatuation's Big Group Dinner guide — huge dining room absorbs 12-18 smoothly.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/big-group-dinner-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -3216,7 +3216,7 @@ window.NOLA_SCOUT_DATA = {
         },
         {
           "text": "5-min walk from Hotel Perle, The Barnett, and 888 Baronne.",
-          "source_label": "P\u00eache Official",
+          "source_label": "Pêche Official",
           "source_url": "https://www.pecherestaurant.com/",
           "source_type": "official"
         }
@@ -3227,7 +3227,7 @@ window.NOLA_SCOUT_DATA = {
       },
       "sources": [
         {
-          "label": "P\u00eache Official",
+          "label": "Pêche Official",
           "url": "https://www.pecherestaurant.com/",
           "type": "official"
         },
@@ -3266,7 +3266,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_dinner",
         "sun_brunch"
       ],
-      "card_pro": "James Beard live-fire Gulf seafood & raw bar open Sundays; huge room absorbs 12\u201318 smoothly.",
+      "card_pro": "James Beard live-fire Gulf seafood & raw bar open Sundays; huge room absorbs 12–18 smoothly.",
       "card_catch": "No small closed private room on-site (closed PDRs go to Calcasieu); whole fish + raw towers add up."
     },
     {
@@ -3279,20 +3279,20 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "French Quarter",
       "official_url": "https://gwfins.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 5:00 PM \u2013 10:00 PM (Dinner only)",
-      "next_step": "Request Private Dining Room quote (seats up to 28-30) \u2014 ask specifically for Aug/Sep shoulder F&B minimum.",
+      "hours": "Daily 5:00 PM – 10:00 PM (Dinner only)",
+      "next_step": "Request Private Dining Room quote (seats up to 28-30) — ask specifically for Aug/Sep shoulder F&B minimum.",
       "price_pp": {
         "10": 135,
         "12": 135,
         "15": 215,
         "18": 185,
-        "basis": "Main room large table (~$135/pp at 10\u201312) OR PDR ($2,500+ min w/ 30% tax/tip at 15\u201318)"
+        "basis": "Main room large table (~$135/pp at 10–12) OR PDR ($2,500+ min w/ 30% tax/tip at 15–18)"
       },
       "fit": {
         "10": {
           "status": "works",
           "label": "Main Room Table (~$135)",
-          "detail": "Skip the 28-seat PDR at 10 \u2014 book main dining room (~$135/pp); PDR $2,500 min + 30% tax/tip is $325/pp."
+          "detail": "Skip the 28-seat PDR at 10 — book main dining room (~$135/pp); PDR $2,500 min + 30% tax/tip is $325/pp."
         },
         "12": {
           "status": "conditional",
@@ -3302,22 +3302,22 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "PDR Viable (~$215/pp)",
-          "detail": "$2,500 min + 30% tax/tip = ~$215/pp at 15 \u2014 custom printed menus & elite Quarter service."
+          "detail": "$2,500 min + 30% tax/tip = ~$215/pp at 15 — custom printed menus & elite Quarter service."
         },
         "18": {
           "status": "works",
           "label": "Elite 18-Guy PDR",
-          "detail": "$2,500 min + 30% tax/tip = ~$180\u2013$185/pp at 18 \u2014 r/AskNOLA's #1 private seafood room."
+          "detail": "$2,500 min + 30% tax/tip = ~$180–$185/pp at 18 — r/AskNOLA's #1 private seafood room."
         }
       },
       "facts": {
         "cuisine": "Upscale Contemporary Gulf Seafood",
-        "meal_slots": "Dinner daily (5 PM \u2013 10 PM)",
+        "meal_slots": "Dinner daily (5 PM – 10 PM)",
         "max_regular_table": "Up to ~10-12 in main room",
-        "pdr_capacity": "Private Dining Room seats up to 28\u201330",
-        "min_spend": "Varies by night (typically $2,500\u2013$3,500+ Fri/Sat PDR)",
+        "pdr_capacity": "Private Dining Room seats up to 28–30",
+        "min_spend": "Varies by night (typically $2,500–$3,500+ Fri/Sat PDR)",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "60\u201390 days ahead",
+        "booking_window": "60–90 days ahead",
         "noise_vibe": "Polished, buzzy fine dining (smart casual dress)"
       },
       "catches": [
@@ -3328,7 +3328,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "More polished/upscale vibe than Cochon or Toups \u2014 best as the one 'nice dress-up dinner' night.",
+          "text": "More polished/upscale vibe than Cochon or Toups — best as the one 'nice dress-up dinner' night.",
           "source_label": "GW Fins",
           "source_url": "https://gwfins.com/private-dining/",
           "source_type": "official"
@@ -3342,7 +3342,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "Steps from Bourbon St, Erin Rose, and Hotel Monteleone \u2014 zero Uber into Friday/Saturday night.",
+          "text": "Steps from Bourbon St, Erin Rose, and Hotel Monteleone — zero Uber into Friday/Saturday night.",
           "source_label": "GW Fins",
           "source_url": "https://gwfins.com/",
           "source_type": "official"
@@ -3350,7 +3350,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "r/AskNOLA's gold-standard 'treat the groom' seafood dinner \u2014 shines brightest if headcount lands at 15\u201318."
+        "summary": "r/AskNOLA's gold-standard 'treat the groom' seafood dinner — shines brightest if headcount lands at 15–18."
       },
       "sources": [
         {
@@ -3388,7 +3388,7 @@ window.NOLA_SCOUT_DATA = {
         "fri_dinner",
         "sat_dinner"
       ],
-      "card_pro": "Top-rated Quarter seafood & custom printed PDR menus \u2014 shines at 15\u201318 guys (~$185/pp w/ tax/tip).",
+      "card_pro": "Top-rated Quarter seafood & custom printed PDR menus — shines at 15–18 guys (~$185/pp w/ tax/tip).",
       "card_catch": "$2,500+ PDR min w/ 30% tax/tip hits ~$271/pp at 12 (use main dining room instead if <=12)."
     },
     {
@@ -3401,8 +3401,8 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "French Quarter",
       "official_url": "https://www.mrbsbistro.com/",
       "verified_date": "2026-12-27",
-      "hours": "Wed\u2013Sat Lunch & Dinner \u00b7 Sun Jazz Brunch 10:30 AM \u2013 2:00 PM (Closed Mon/Tue)",
-      "next_step": "Ask for main-dining-room large table (12-16) \u2014 Vintage Room private buyout starts at 25 guests.",
+      "hours": "Wed–Sat Lunch & Dinner · Sun Jazz Brunch 10:30 AM – 2:00 PM (Closed Mon/Tue)",
+      "next_step": "Ask for main-dining-room large table (12-16) — Vintage Room private buyout starts at 25 guests.",
       "price_pp": {
         "12": 85,
         "15": 88,
@@ -3434,23 +3434,23 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Classic New Orleans Creole Bistro",
-        "meal_slots": "Wed\u2013Sat Lunch & Dinner, Sunday Jazz Brunch",
-        "max_regular_table": "12\u201316 in main room via events coordinator",
-        "pdr_capacity": "Vintage Room seats 25\u201342 (25-guest minimum!)",
+        "meal_slots": "Wed–Sat Lunch & Dinner, Sunday Jazz Brunch",
+        "max_regular_table": "12–16 in main room via events coordinator",
+        "pdr_capacity": "Vintage Room seats 25–42 (25-guest minimum!)",
         "min_spend": "Pre-set group menu ~$65-80/pp food",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead",
-        "noise_vibe": "Classic lively Creole bistro \u2014 white linen without being stiff"
+        "booking_window": "45–60 days ahead",
+        "noise_vibe": "Classic lively Creole bistro — white linen without being stiff"
       },
       "catches": [
         {
-          "text": "Private Vintage Room starts at a 25-guest minimum \u2014 too big for 12-18 unless paying for empty seats.",
+          "text": "Private Vintage Room starts at a 25-guest minimum — too big for 12-18 unless paying for empty seats.",
           "source_label": "Mr. B's Official",
           "source_url": "https://www.mrbsbistro.com/private-dining/",
           "source_type": "official"
         },
         {
-          "text": "Closed Monday and Tuesday (fine for Thu\u2013Sun, just note lunch/dinner hours).",
+          "text": "Closed Monday and Tuesday (fine for Thu–Sun, just note lunch/dinner hours).",
           "source_label": "Mr. B's Official",
           "source_url": "https://www.mrbsbistro.com/",
           "source_type": "official"
@@ -3458,7 +3458,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "The definitive New Orleans BBQ shrimp and gumbo ya-ya \u2014 right across Royal St from Hotel Monteleone.",
+          "text": "The definitive New Orleans BBQ shrimp and gumbo ya-ya — right across Royal St from Hotel Monteleone.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1urc170/bachelor_party_seafood_dinner_spots_large_group/",
           "source_type": "reddit"
@@ -3472,7 +3472,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Beloved Creole anchor for 12\u201315 guys (lunch, dinner, or Sunday brunch); gets awkward on private room minimums at 18."
+        "summary": "Beloved Creole anchor for 12–15 guys (lunch, dinner, or Sunday brunch); gets awkward on private room minimums at 18."
       },
       "sources": [
         {
@@ -3516,20 +3516,20 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Definitive Quarter BBQ shrimp & gumbo ya-ya (plus Sunday Jazz Brunch) right across from Monteleone.",
-      "card_catch": "Private Vintage Room requires a 25-guest minimum \u2014 18 sits awkwardly between main room & PDR."
+      "card_catch": "Private Vintage Room requires a 25-guest minimum — 18 sits awkwardly between main room & PDR."
     },
     {
       "id": "dickie-brennans",
       "tab": "eat",
       "also_works": [],
       "name": "Dickie Brennan's Steakhouse",
-      "subtitle": "Classic masculine guys-night-out NOLA steakhouse with 6 private dining rooms built for 10\u201360 guests",
+      "subtitle": "Classic masculine guys-night-out NOLA steakhouse with 6 private dining rooms built for 10–60 guests",
       "neighborhood": "French Quarter Edge (716 Iberville St)",
       "cluster": "French Quarter",
       "official_url": "https://www.dickiebrennanssteakhouse.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily Dinner 5:00 PM \u2013 10:00 PM \u00b7 Fri Lunch 11:30 AM \u2013 2:00 PM",
-      "next_step": "Request Board Room (10-14) or adjacent PDR (16-20) \u2014 zero room rental fee, F&B minimum only.",
+      "hours": "Daily Dinner 5:00 PM – 10:00 PM · Fri Lunch 11:30 AM – 2:00 PM",
+      "next_step": "Request Board Room (10-14) or adjacent PDR (16-20) — zero room rental fee, F&B minimum only.",
       "price_pp": {
         "12": 135,
         "15": 135,
@@ -3562,16 +3562,16 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "cuisine": "Classic New Orleans Steakhouse & Bourbon Bar",
         "meal_slots": "Dinner daily + Friday Lunch",
-        "max_regular_table": "10\u201312 main room",
-        "pdr_capacity": "6 private rooms spanning 10\u201360 seated",
+        "max_regular_table": "10–12 main room",
+        "pdr_capacity": "6 private rooms spanning 10–60 seated",
         "min_spend": "F&B minimum only (no room rental fee); typically ~$100-125/pp",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead",
+        "booking_window": "45–60 days ahead",
         "noise_vibe": "Dark wood, classic guys-night steakhouse & big whiskey list"
       },
       "catches": [
         {
-          "text": "Priciest dinner tier (~$130-145/pp with steaks & bourbon) \u2014 only pick if the groom specifically wants a steakhouse night.",
+          "text": "Priciest dinner tier (~$130-145/pp with steaks & bourbon) — only pick if the groom specifically wants a steakhouse night.",
           "source_label": "Dickie Brennan's",
           "source_url": "https://www.dickiebrennanssteakhouse.com/private-dining/",
           "source_type": "official"
@@ -3585,7 +3585,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Best private-room infrastructure for 12\u201318 guys in the French Quarter \u2014 exact room sizes with no separate room fee.",
+          "text": "Best private-room infrastructure for 12–18 guys in the French Quarter — exact room sizes with no separate room fee.",
           "source_label": "Dickie Brennan's",
           "source_url": "https://www.dickiebrennanssteakhouse.com/private-dining/",
           "source_type": "official"
@@ -3635,7 +3635,7 @@ window.NOLA_SCOUT_DATA = {
         "fri_dinner",
         "sat_dinner"
       ],
-      "card_pro": "6 private rooms (10\u201360) with zero room rental fee \u2014 classic guys-night steak & bourbon off Bourbon St.",
+      "card_pro": "6 private rooms (10–60) with zero room rental fee — classic guys-night steak & bourbon off Bourbon St.",
       "card_catch": "Pricier steakhouse tier (~$135/pp) and less uniquely Cajun than Cochon or Toups'."
     },
     {
@@ -3643,12 +3643,12 @@ window.NOLA_SCOUT_DATA = {
       "tab": "eat",
       "also_works": [],
       "name": "La Boca",
-      "subtitle": "Cult-favorite Warehouse District Argentine steakhouse \u2014 huge flavor, looser vibe, tighter cap",
+      "subtitle": "Cult-favorite Warehouse District Argentine steakhouse — huge flavor, looser vibe, tighter cap",
       "neighborhood": "Warehouse District (870 Tchoupitoulas St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.labocasteaks.com/",
       "verified_date": "2026-12-27",
-      "hours": "Tue\u2013Sat 5:00 PM \u2013 10:00 PM (Closed Sun & Mon)",
+      "hours": "Tue–Sat 5:00 PM – 10:00 PM (Closed Sun & Mon)",
       "next_step": "Call directly if headcount is <=12; skip or split if 15-18 unless doing a partial buyout.",
       "price_pp": {
         "12": 105,
@@ -3661,37 +3661,37 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Sweet Spot at 12",
-          "detail": "Small dining room can fit a 10-12 group table with advance call \u2014 electric vibe."
+          "detail": "Small dining room can fit a 10-12 group table with advance call — electric vibe."
         },
         "15": {
           "status": "conditional",
           "label": "Tight at 15 (2 Tables)",
-          "detail": "Intimate room struggles to seat 15 on one table \u2014 expect split tables or semi-buyout."
+          "detail": "Intimate room struggles to seat 15 on one table — expect split tables or semi-buyout."
         },
         "18": {
           "status": "breaks",
           "label": "Breaks at 18",
-          "detail": "Too tight for 18 without expensive partial/full room buyout \u2014 pivot to Dickie Brennan's or Cochon."
+          "detail": "Too tight for 18 without expensive partial/full room buyout — pivot to Dickie Brennan's or Cochon."
         },
         "10": {
           "status": "works",
           "label": "Sweet Spot at 10",
-          "detail": "Small dining room can fit a 10-12 group table with advance call \u2014 electric vibe."
+          "detail": "Small dining room can fit a 10-12 group table with advance call — electric vibe."
         }
       },
       "facts": {
         "cuisine": "Argentine Steakhouse & Wine",
-        "meal_slots": "Dinner Tue\u2013Sat (Closed Sun/Mon)",
-        "max_regular_table": "~10\u201312 max",
+        "meal_slots": "Dinner Tue–Sat (Closed Sun/Mon)",
+        "max_regular_table": "~10–12 max",
         "pdr_capacity": "Intimate space; 16+ requires buyout inquiry",
         "min_spend": "Pre-fixe group steak menu for 10+",
         "gratuity_tax": "10% tax + 20% gratuity",
         "booking_window": "45 days ahead",
-        "noise_vibe": "Dimly lit, loud, carnivore energy \u2014 less corporate than Brennan's"
+        "noise_vibe": "Dimly lit, loud, carnivore energy — less corporate than Brennan's"
       },
       "catches": [
         {
-          "text": "Intimate room breaks at 15-18 guys unless paying buyout pricing \u2014 great at 10-12 only.",
+          "text": "Intimate room breaks at 15-18 guys unless paying buyout pricing — great at 10-12 only.",
           "source_label": "La Boca Official",
           "source_url": "https://www.labocasteaks.com/",
           "source_type": "official"
@@ -3705,7 +3705,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Locals consistently rank La Boca's hanger/entra\u00f1a steaks and chimichurri above touristy steakhouses at ~$30/pp less.",
+          "text": "Locals consistently rank La Boca's hanger/entraña steaks and chimichurri above touristy steakhouses at ~$30/pp less.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -3719,7 +3719,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Cooler, better-value steakhouse than Dickie Brennan's IF your group stays at 10\u201312; breaks at 18."
+        "summary": "Cooler, better-value steakhouse than Dickie Brennan's IF your group stays at 10–12; breaks at 18."
       },
       "sources": [
         {
@@ -3753,20 +3753,20 @@ window.NOLA_SCOUT_DATA = {
         "fri_dinner",
         "sat_dinner"
       ],
-      "card_pro": "Cult Warehouse Argentine steakhouse \u2014 better value & cooler vibe than Brennan's at 10\u201312 guys.",
-      "card_catch": "Intimate room breaks at 15\u201318 (requires buyout) and closed Sun/Mon."
+      "card_pro": "Cult Warehouse Argentine steakhouse — better value & cooler vibe than Brennan's at 10–12 guys.",
+      "card_catch": "Intimate room breaks at 15–18 (requires buyout) and closed Sun/Mon."
     },
     {
       "id": "toups-meatery",
       "tab": "eat",
       "also_works": [],
       "name": "Toups' Meatery",
-      "subtitle": "Chef Isaac Toups' rowdy Mid-City Cajun powerhouse \u2014 meat boards, cracklins, dark-roux gumbo & lamb neck",
+      "subtitle": "Chef Isaac Toups' rowdy Mid-City Cajun powerhouse — meat boards, cracklins, dark-roux gumbo & lamb neck",
       "neighborhood": "Mid-City (845 N Carrollton Ave)",
       "cluster": "Mid-City",
       "official_url": "https://toupsmeatery.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily Lunch & Dinner (includes Monday lunch & Sunday dinner \u2014 confirm live seasonal schedule)",
+      "hours": "Daily Lunch & Dinner (includes Monday lunch & Sunday dinner — confirm live seasonal schedule)",
       "next_step": "Call restaurant directly for 12-18 group table (online OpenTable caps at 6-8).",
       "price_pp": {
         "12": 80,
@@ -3784,7 +3784,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "conditional",
           "label": "2 Adjacent Tables / Prefix",
-          "detail": "Must book directly via manager \u2014 may split into 2 adjacent tables on peak Fri/Sat."
+          "detail": "Must book directly via manager — may split into 2 adjacent tables on peak Fri/Sat."
         },
         "18": {
           "status": "conditional",
@@ -3799,23 +3799,23 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Modern Cajun / Whole-Animal Meatery",
-        "meal_slots": "Lunch & Dinner Tue\u2013Sun",
-        "max_regular_table": "8 online; 12\u201318 via direct phone/email",
-        "pdr_capacity": "No closed small PDR; semi-private sections for 12\u201320",
+        "meal_slots": "Lunch & Dinner Tue–Sun",
+        "max_regular_table": "8 online; 12–18 via direct phone/email",
+        "pdr_capacity": "No closed small PDR; semi-private sections for 12–20",
         "min_spend": "Group menu required for 12+",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead",
-        "noise_vibe": "Rowdy, meat-heavy, zero pretension \u2014 peak guys-trip food"
+        "booking_window": "45–60 days ahead",
+        "noise_vibe": "Rowdy, meat-heavy, zero pretension — peak guys-trip food"
       },
       "catches": [
         {
-          "text": "Out in Mid-City (12-15 min Uber each way from CBD/Quarter) \u2014 needs 2-3 Uber XLs there and back.",
+          "text": "Out in Mid-City (12-15 min Uber each way from CBD/Quarter) — needs 2-3 Uber XLs there and back.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1payvx1/bachelor_party_dinner_recommendations/",
           "source_type": "reddit"
         },
         {
-          "text": "Very rich, heavy food (pork cracklins, bone marrow, dark gumbo) \u2014 pace yourselves before a late night.",
+          "text": "Very rich, heavy food (pork cracklins, bone marrow, dark gumbo) — pace yourselves before a late night.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -3837,7 +3837,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Top foodie bachelor-party pick \u2014 incredible Cajun meat boards, just factor in the Mid-City Uber hop."
+        "summary": "Top foodie bachelor-party pick — incredible Cajun meat boards, just factor in the Mid-City Uber hop."
       },
       "sources": [
         {
@@ -3879,7 +3879,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_dinner",
         "sun_brunch"
       ],
-      "card_pro": "Rowdy Cajun meat boards, cracklins & dark-roux gumbo \u2014 open Sundays too (unlike Cochon).",
+      "card_pro": "Rowdy Cajun meat boards, cracklins & dark-roux gumbo — open Sundays too (unlike Cochon).",
       "card_catch": "12-min Uber out to Mid-City, no published small PDR, and heavy food before a late night."
     },
     {
@@ -3887,19 +3887,19 @@ window.NOLA_SCOUT_DATA = {
       "tab": "eat",
       "also_works": [],
       "name": "Paladar 511",
-      "subtitle": "Acclaimed Marigny wood-fired Italian/Gulf spot \u2014 Private Mezzanine Table literally 2 blocks from Frenchmen St",
+      "subtitle": "Acclaimed Marigny wood-fired Italian/Gulf spot — Private Mezzanine Table literally 2 blocks from Frenchmen St",
       "neighborhood": "Marigny (511 Marigny St)",
       "cluster": "Marigny / Bywater",
       "official_url": "https://www.paladar511.com/",
       "verified_date": "2026-12-27",
-      "hours": "Dinner 7 nights (5:00 PM \u2013 10:00 PM) \u00b7 Sat\u2013Sun Brunch 10:00 AM \u2013 2:00 PM",
-      "next_step": "Lock Private Mezzanine Table (7\u201316 MAX!) \u2014 if headcount hits 17-18, pivot to Cochon/GW Fins.",
+      "hours": "Dinner 7 nights (5:00 PM – 10:00 PM) · Sat–Sun Brunch 10:00 AM – 2:00 PM",
+      "next_step": "Lock Private Mezzanine Table (7–16 MAX!) — if headcount hits 17-18, pivot to Cochon/GW Fins.",
       "price_pp": {
         "10": 228,
         "12": 190,
         "15": 195,
         "18": 0,
-        "basis": "Dinner Mezzanine min ($1,750/$2,250) + 30% tax/tip ($190\u2013$228/pp); Sun Brunch ~$65/pp"
+        "basis": "Dinner Mezzanine min ($1,750/$2,250) + 30% tax/tip ($190–$228/pp); Sun Brunch ~$65/pp"
       },
       "fit": {
         "10": {
@@ -3915,7 +3915,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Mezzanine (~$195/pp)",
-          "detail": "$2,250 min (15\u201316 tier) + 30% tax/tip = $195/pp \u2014 best Frenchmen launchpad dinner."
+          "detail": "$2,250 min (15–16 tier) + 30% tax/tip = $195/pp — best Frenchmen launchpad dinner."
         },
         "18": {
           "status": "breaks",
@@ -3927,21 +3927,21 @@ window.NOLA_SCOUT_DATA = {
         "cuisine": "Wood-Fired California-Italian / Gulf Seafood",
         "meal_slots": "Dinner Nightly (7 Days) + Sat/Sun Brunch",
         "max_regular_table": "6 regular (up to 18 across 3 tables at Sat/Sun brunch)",
-        "pdr_capacity": "Dinner Private Mezzanine Table: 7 min \u2013 16 MAX (buyout needs 90 days)",
-        "min_spend": "$1,750 (7\u201312) \u00b7 $2,000 (13\u201314) \u00b7 $2,250 (15\u201316) pre-tax/tip",
+        "pdr_capacity": "Dinner Private Mezzanine Table: 7 min – 16 MAX (buyout needs 90 days)",
+        "min_spend": "$1,750 (7–12) · $2,000 (13–14) · $2,250 (15–16) pre-tax/tip",
         "gratuity_tax": "10% tax + 20% gratuity",
         "booking_window": "Standard rez 30 days ahead; Mezzanine 60+ days; Buyout 90 days",
-        "noise_vibe": "Electric, cool, stylish \u2014 best launchpad straight onto Frenchmen Street"
+        "noise_vibe": "Electric, cool, stylish — best launchpad straight onto Frenchmen Street"
       },
       "catches": [
         {
-          "text": "HARD CAP AT 16 GUESTS on the Private Mezzanine \u2014 breaks completely if 17 or 18 guys RSVP yes.",
+          "text": "HARD CAP AT 16 GUESTS on the Private Mezzanine — breaks completely if 17 or 18 guys RSVP yes.",
           "source_label": "Paladar 511 Official",
           "source_url": "https://www.paladar511.com/private-dining",
           "source_type": "official"
         },
         {
-          "text": "F&B minimum ($1,750\u2013$2,250 pre-tax/tip) makes it a ~$145-165/pp splurge night.",
+          "text": "F&B minimum ($1,750–$2,250 pre-tax/tip) makes it a ~$145-165/pp splurge night.",
           "source_label": "Paladar 511 Official",
           "source_url": "https://www.paladar511.com/private-dining",
           "source_type": "official"
@@ -3949,7 +3949,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "3-minute walk straight onto Frenchmen Street live music \u2014 best single dinner-to-nightlife flow in NOLA.",
+          "text": "3-minute walk straight onto Frenchmen Street live music — best single dinner-to-nightlife flow in NOLA.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/big-group-dinner-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -3963,7 +3963,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Dream launchpad dinner for Frenchmen Street night IF your final headcount lands at 12\u201316; unusable at 18."
+        "summary": "Dream launchpad dinner for Frenchmen Street night IF your final headcount lands at 12–16; unusable at 18."
       },
       "sources": [
         {
@@ -3999,7 +3999,7 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Private mezzanine balcony 3 min from Frenchmen St; open 7 nights + Sat/Sun brunch fits 18.",
-      "card_catch": "Dinner mezzanine hard-caps at 16 AND lands at ~$190\u2013$195/pp once 30% tax & tip are added.",
+      "card_catch": "Dinner mezzanine hard-caps at 16 AND lands at ~$190–$195/pp once 30% tax & tip are added.",
       "slot_price_pp": {
         "sun_brunch": 65
       },
@@ -4031,12 +4031,12 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Napoleon House",
-      "subtitle": "200-year-old French Quarter landmark \u2014 warm muffulettas, jambalaya, red beans & Pimm's Cups in a mossy courtyard",
+      "subtitle": "200-year-old French Quarter landmark — warm muffulettas, jambalaya, red beans & Pimm's Cups in a mossy courtyard",
       "neighborhood": "French Quarter (500 Chartres St)",
       "cluster": "French Quarter",
       "official_url": "https://www.napoleonhouse.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 10:00 PM (Fri/Sat till 11 PM)",
+      "hours": "Daily 11:00 AM – 10:00 PM (Fri/Sat till 11 PM)",
       "next_step": "Walk-in works at off-peak hours (11:15 AM or 2:30 PM), or inquire about upstairs private courtyard salon for 15-18.",
       "price_pp": {
         "12": 32,
@@ -4059,7 +4059,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "Split 3 Tables / Event Room",
-          "detail": "Walk-in at peak Saturday 1 PM will mean a wait for 18 \u2014 hit early (11 AM) or inquire upstairs."
+          "detail": "Walk-in at peak Saturday 1 PM will mean a wait for 18 — hit early (11 AM) or inquire upstairs."
         },
         "10": {
           "status": "works",
@@ -4070,22 +4070,22 @@ window.NOLA_SCOUT_DATA = {
       "facts": {
         "cuisine": "Classic Creole Casual (Muffuletta, Jambalaya, Gumbo, Red Beans)",
         "meal_slots": "Lunch, Afternoon Drinks, Casual Dinner Daily",
-        "max_regular_table": "6\u20138 per table (no regular rez; walk-in or private events)",
-        "pdr_capacity": "Upstairs private apartments/balcony for 18\u201350+",
+        "max_regular_table": "6–8 per table (no regular rez; walk-in or private events)",
+        "pdr_capacity": "Upstairs private apartments/balcony for 18–50+",
         "min_spend": "$0 walk-in; private upstairs event has F&B min",
         "gratuity_tax": "Standard casual dining",
         "booking_window": "Walk-in (or 4+ weeks for upstairs private room)",
-        "noise_vibe": "Patina-soaked 1797 historic bar & shaded courtyard \u2014 pure NOLA"
+        "noise_vibe": "Patina-soaked 1797 historic bar & shaded courtyard — pure NOLA"
       },
       "catches": [
         {
-          "text": "No regular reservations \u2014 arriving with 15-18 guys at 1:00 PM Saturday means splitting tables or waiting.",
+          "text": "No regular reservations — arriving with 15-18 guys at 1:00 PM Saturday means splitting tables or waiting.",
           "source_label": "Napoleon House",
           "source_url": "https://www.napoleonhouse.com/",
           "source_type": "official"
         },
         {
-          "text": "Courtyard is outdoor/shaded (humid in Aug/Sep) \u2014 ask for indoor AC rooms if it's 94\u00b0F.",
+          "text": "Courtyard is outdoor/shaded (humid in Aug/Sep) — ask for indoor AC rooms if it's 94°F.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1nbcfoj/what_are_your_current_must_go_restaurants_in_nola/",
           "source_type": "reddit"
@@ -4099,7 +4099,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "5-min walk from Hotel Monteleone and 10 min from NOPSI/Roami \u2014 zero Uber required.",
+          "text": "5-min walk from Hotel Monteleone and 10 min from NOPSI/Canal/CBD hotels — zero Uber required.",
           "source_label": "Napoleon House",
           "source_url": "https://www.napoleonhouse.com/",
           "source_type": "official"
@@ -4158,7 +4158,7 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Mid-City",
       "official_url": "https://parkwaypoorboys.com/",
       "verified_date": "2026-12-27",
-      "hours": "Wed\u2013Sun 10:00 AM \u2013 6:00 PM (Closed Mon & Tue)",
+      "hours": "Wed–Sun 10:00 AM – 6:00 PM (Closed Mon & Tue)",
       "next_step": "Send 1-2 guys to order online for pickup OR grab beers at the backyard bar while waiting.",
       "price_pp": {
         "12": 25,
@@ -4176,7 +4176,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Zero-Friction Walk-In",
-          "detail": "Best casual hangover lunch for a big crew \u2014 separate tabs, zero reservations."
+          "detail": "Best casual hangover lunch for a big crew — separate tabs, zero reservations."
         },
         "18": {
           "status": "works",
@@ -4191,7 +4191,7 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Classic New Orleans Po'Boys & Tavern",
-        "meal_slots": "Lunch / Early Afternoon (Wed\u2013Sun 10 AM \u2013 6 PM)",
+        "meal_slots": "Lunch / Early Afternoon (Wed–Sun 10 AM – 6 PM)",
         "max_regular_table": "Counter service + picnic tables & backyard bar",
         "pdr_capacity": "None (open indoor hall + shaded backyard)",
         "min_spend": "$0",
@@ -4207,7 +4207,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Saturday midday line can hit 30-40 minutes \u2014 beat it by ordering online on the Uber ride over or hitting 11 AM.",
+          "text": "Saturday midday line can hit 30-40 minutes — beat it by ordering online on the Uber ride over or hitting 11 AM.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -4215,7 +4215,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Universal #1 po'boy consensus across r/AskNOLA, TikTok, and Infatuation \u2014 roast beef debris & fried shrimp are elite.",
+          "text": "Universal #1 po'boy consensus across r/AskNOLA, TikTok, and Infatuation — roast beef debris & fried shrimp are elite.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -4277,12 +4277,12 @@ window.NOLA_SCOUT_DATA = {
       "tab": "eat",
       "also_works": [],
       "name": "Willie Mae's NOLA (Baronne St)",
-      "subtitle": "James Beard-winning legendary fried chicken, red beans & rice, and butter beans \u2014 reopened downtown on Baronne",
+      "subtitle": "James Beard-winning legendary fried chicken, red beans & rice, and butter beans — reopened downtown on Baronne",
       "neighborhood": "Warehouse District / CBD (898 Baronne St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.williemaesnola.com/",
       "verified_date": "2026-12-27",
-      "hours": "Mon, Wed\u2013Fri 11 AM \u2013 9 PM \u00b7 Sat\u2013Sun 10 AM \u2013 9 PM (Brunch 10\u20133) \u00b7 Closed Tuesday",
+      "hours": "Mon, Wed–Fri 11 AM – 9 PM · Sat–Sun 10 AM – 9 PM (Brunch 10–3) · Closed Tuesday",
       "next_step": "Book reservation ahead (single tables cap at 14; request 2 adjacent tables if 15-18).",
       "price_pp": {
         "12": 38,
@@ -4295,12 +4295,12 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Single Table Fits 10",
-          "detail": "Takes reservations downtown on Baronne St with full bar \u2014 zero Treme wait."
+          "detail": "Takes reservations downtown on Baronne St with full bar — zero Treme wait."
         },
         "12": {
           "status": "works",
           "label": "Single Table Fits 12",
-          "detail": "Official largest single table seats up to 14 (limited availability \u2014 book early)."
+          "detail": "Official largest single table seats up to 14 (limited availability — book early)."
         },
         "15": {
           "status": "conditional",
@@ -4310,22 +4310,22 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "conditional",
           "label": "Split Tables (Not Adjacent)",
-          "detail": "Official policy splits 15\u201318 across separate tables without guaranteed adjacency."
+          "detail": "Official policy splits 15–18 across separate tables without guaranteed adjacency."
         }
       },
       "facts": {
         "cuisine": "Iconic NOLA Fried Chicken, Red Beans & Creole Soul Food",
-        "meal_slots": "Lunch, Dinner & Weekend Brunch (Open Sundays 10 AM \u2013 9 PM!)",
+        "meal_slots": "Lunch, Dinner & Weekend Brunch (Open Sundays 10 AM – 9 PM!)",
         "max_regular_table": "14 max per single table",
-        "pdr_capacity": "Adjacent tables for 15\u201318",
+        "pdr_capacity": "Adjacent tables for 15–18",
         "min_spend": "$0 minimum",
         "gratuity_tax": "10% tax + 20% large-party tip",
-        "booking_window": "3\u20134 weeks ahead for Sunday brunch/lunch",
+        "booking_window": "3–4 weeks ahead for Sunday brunch/lunch",
         "noise_vibe": "Modern downtown dining room + full bar (way bigger than the tiny Treme original)"
       },
       "catches": [
         {
-          "text": "Single tables cap strictly at 14 \u2014 15-18 guys must split across 2 adjacent tables.",
+          "text": "Single tables cap strictly at 14 — 15-18 guys must split across 2 adjacent tables.",
           "source_label": "Willie Mae's Official",
           "source_url": "https://www.williemaesnola.com/",
           "source_type": "official"
@@ -4339,20 +4339,20 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Verified OPEN Sundays 10 AM \u2013 9 PM with weekend brunch \u2014 clutch Sunday send-off before flights.",
+          "text": "Verified OPEN Sundays 10 AM – 9 PM with weekend brunch — clutch Sunday send-off before flights.",
           "source_label": "Willie Mae's Official",
           "source_url": "https://www.williemaesnola.com/",
           "source_type": "official"
         },
         {
-          "text": "1-min walk from 888 Baronne and 5-7 min from Hotel Perle & The Barnett \u2014 best fried chicken in America.",
+          "text": "1-min walk from 888 Baronne and 5-7 min from Hotel Perle & The Barnett — best fried chicken in America.",
           "source_label": "TikTok",
           "source_url": "https://www.tiktok.com/@briancantstopeating/video/7478860794231377195",
           "source_type": "tiktok"
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Worth It",
+        "consensus": "Viral — Worth It",
         "summary": "Massive upgrade for groups now that Baronne St takes reservations, serves booze, and is open all day Sunday."
       },
       "sources": [
@@ -4396,20 +4396,20 @@ window.NOLA_SCOUT_DATA = {
         "sat_dinner",
         "sun_brunch"
       ],
-      "card_pro": "Legendary fried chicken & red beans downtown on Baronne St w/ full bar & Sunday 10\u20133 brunch.",
-      "card_catch": "Single tables cap at 14 \u2014 groups of 15\u201318 split across tables with NO guaranteed adjacency."
+      "card_pro": "Legendary fried chicken & red beans downtown on Baronne St w/ full bar & Sunday 10–3 brunch.",
+      "card_catch": "Single tables cap at 14 — groups of 15–18 split across tables with NO guaranteed adjacency."
     },
     {
       "id": "neyows-creole",
       "tab": "eat",
       "also_works": [],
       "name": "Neyow's Creole Cafe",
-      "subtitle": "Viral Mid-City local favorite \u2014 chargrilled oysters, red beans, fried chicken, and infamous Bow Wow punch",
+      "subtitle": "Viral Mid-City local favorite — chargrilled oysters, red beans, fried chicken, and infamous Bow Wow punch",
       "neighborhood": "Mid-City (3332 Bienville St)",
       "cluster": "Mid-City",
       "official_url": "https://neyows.com/",
       "verified_date": "2026-12-27",
-      "hours": "Mon\u2013Sat 11:00 AM \u2013 9:30 PM \u00b7 Sun 11:00 AM \u2013 6:30 PM",
+      "hours": "Mon–Sat 11:00 AM – 9:30 PM · Sun 11:00 AM – 6:30 PM",
       "next_step": "Decide if you want walk-in risk or pivot to Neyow's XL (upscale sister spot) / Willie Mae's for guaranteed booking.",
       "price_pp": {
         "12": 48,
@@ -4421,8 +4421,8 @@ window.NOLA_SCOUT_DATA = {
       "fit": {
         "12": {
           "status": "conditional",
-          "label": "No Rez \u2014 Long Wait!",
-          "detail": "First-come walk-in policy means 45\u201390 min weekend waits for 12 unless you arrive at 11 AM sharp."
+          "label": "No Rez — Long Wait!",
+          "detail": "First-come walk-in policy means 45–90 min weekend waits for 12 unless you arrive at 11 AM sharp."
         },
         "15": {
           "status": "breaks",
@@ -4436,29 +4436,29 @@ window.NOLA_SCOUT_DATA = {
         },
         "10": {
           "status": "conditional",
-          "label": "No Rez \u2014 Long Wait!",
-          "detail": "First-come walk-in policy means 45\u201390 min weekend waits for 12 unless you arrive at 11 AM sharp."
+          "label": "No Rez — Long Wait!",
+          "detail": "First-come walk-in policy means 45–90 min weekend waits for 12 unless you arrive at 11 AM sharp."
         }
       },
       "facts": {
         "cuisine": "Hearty Local Creole (Chargrilled Oysters, Red Beans, Fried Seafood)",
         "meal_slots": "Lunch & Dinner Daily (Sun closes 6:30 PM)",
-        "max_regular_table": "Walk-in only \u2014 difficult above 8-10 at peak",
+        "max_regular_table": "Walk-in only — difficult above 8-10 at peak",
         "pdr_capacity": "Check Neyow's XL next door for formal group booking",
         "min_spend": "$0",
         "gratuity_tax": "10% tax + 20% large-party tip",
         "booking_window": "Walk-in only (arrive 11:00 AM sharp or 2:30 PM)",
-        "noise_vibe": "Loud, festive, viral TikTok energy \u2014 Bow Wow punch hits hard"
+        "noise_vibe": "Loud, festive, viral TikTok energy — Bow Wow punch hits hard"
       },
       "catches": [
         {
-          "text": "NO RESERVATIONS at the main cafe \u2014 TikTok hype regularly creates 60\u201390 min weekend waits for big groups.",
+          "text": "NO RESERVATIONS at the main cafe — TikTok hype regularly creates 60–90 min weekend waits for big groups.",
           "source_label": "TikTok",
           "source_url": "https://www.tiktok.com/@bukutriece/video/7610086561337724173",
           "source_type": "tiktok"
         },
         {
-          "text": "Out in Mid-City (~12 min Uber each way) \u2014 brutal to Uber 18 guys there only to face an hour wait.",
+          "text": "Out in Mid-City (~12 min Uber each way) — brutal to Uber 18 guys there only to face an hour wait.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1vvfpfq/18_person_bachelor_party_recommendations/",
           "source_type": "reddit"
@@ -4466,7 +4466,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Massive portions, top-tier chargrilled oysters, and Bow Wow rum punch \u2014 huge TikTok & local love.",
+          "text": "Massive portions, top-tier chargrilled oysters, and Bow Wow rum punch — huge TikTok & local love.",
           "source_label": "TikTok",
           "source_url": "https://www.tiktok.com/@bukutriece/video/7610086561337724173",
           "source_type": "tiktok"
@@ -4479,8 +4479,8 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
-        "summary": "Food is legit and wildly popular on TikTok, but the no-reservation wait breaks big weekend groups of 15\u201318."
+        "consensus": "Viral — Watch the Catch",
+        "summary": "Food is legit and wildly popular on TikTok, but the no-reservation wait breaks big weekend groups of 15–18."
       },
       "sources": [
         {
@@ -4521,7 +4521,7 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Massive Creole platters, chargrilled oysters & Bow Wow rum punch (~$48/pp) in Mid-City.",
-      "card_catch": "NO reservations at main cafe \u2014 TikTok hype causes 60\u201390 min weekend waits that break 15\u201318."
+      "card_catch": "NO reservations at main cafe — TikTok hype causes 60–90 min weekend waits that break 15–18."
     },
     {
       "id": "central-grocery",
@@ -4536,8 +4536,8 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "French Quarter",
       "official_url": "https://centralgrocery.com/",
       "verified_date": "2026-12-27",
-      "hours": "Central Grocery: Wed\u2013Sun 9 AM \u2013 5 PM \u00b7 Verti Marte: 24/7 Deli Counter",
-      "next_step": "No booking needed \u2014 send 2 guys to grab 4-5 whole muffulettas for the suite fridge or hit Verti Marte after Frenchmen.",
+      "hours": "Central Grocery: Wed–Sun 9 AM – 5 PM · Verti Marte: 24/7 Deli Counter",
+      "next_step": "No booking needed — send 2 guys to grab 4-5 whole muffulettas for the suite fridge or hit Verti Marte after Frenchmen.",
       "price_pp": {
         "12": 16,
         "15": 16,
@@ -4559,7 +4559,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "works",
           "label": "Scales Infinitely",
-          "detail": "Grab 5 whole muffulettas (20 huge quarters) in 5 minutes \u2014 zero seating required."
+          "detail": "Grab 5 whole muffulettas (20 huge quarters) in 5 minutes — zero seating required."
         },
         "10": {
           "status": "works",
@@ -4571,7 +4571,7 @@ window.NOLA_SCOUT_DATA = {
         "cuisine": "Original NOLA Muffuletta & 24/7 Late-Night Po'Boy Deli",
         "meal_slots": "Daytime grab-and-go (Central) + 2 AM late-night (Verti Marte)",
         "max_regular_table": "Takeout counter only (eat at riverfront or home base)",
-        "pdr_capacity": "N/A \u2014 takeout",
+        "pdr_capacity": "N/A — takeout",
         "min_spend": "$0",
         "gratuity_tax": "Counter pickup",
         "booking_window": "Walk-in",
@@ -4579,13 +4579,13 @@ window.NOLA_SCOUT_DATA = {
       },
       "catches": [
         {
-          "text": "Zero sit-down seating \u2014 strictly takeout/grab-and-go (bring back to your suite or Jackson Square/Riverwalk).",
+          "text": "Zero sit-down seating — strictly takeout/grab-and-go (bring back to your suite or Jackson Square/Riverwalk).",
           "source_label": "Central Grocery",
           "source_url": "https://centralgrocery.com/",
           "source_type": "official"
         },
         {
-          "text": "Verti Marte at 2 AM is slow (20-30 min deli wait) and cash/card window \u2014 order ahead by phone or expect a crowd.",
+          "text": "Verti Marte at 2 AM is slow (20-30 min deli wait) and cash/card window — order ahead by phone or expect a crowd.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -4593,7 +4593,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Single highest value-per-dollar bite in New Orleans \u2014 feeds 18 guys legendary food for ~$16/pp.",
+          "text": "Single highest value-per-dollar bite in New Orleans — feeds 18 guys legendary food for ~$16/pp.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -4642,7 +4642,7 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Stock the suite with whole original muffulettas (~$16/pp) + save Verti Marte for 2 AM po'boys.",
-      "card_catch": "Takeout counter only (zero sit-down seating); Verti Marte has 20\u201330 min late-night waits."
+      "card_catch": "Takeout counter only (zero sit-down seating); Verti Marte has 20–30 min late-night waits."
     },
     {
       "id": "arnauds-brunch",
@@ -4656,8 +4656,8 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "French Quarter",
       "official_url": "https://www.arnaudsrestaurant.com/dining/jazz-brunch/",
       "verified_date": "2026-12-27",
-      "hours": "Dinner Mon\u2013Sat 5:30\u20139 PM \u00b7 Fri Lunch 11:30\u20131:30 \u00b7 Sunday Jazz Brunch 10:00 AM \u2013 1:30 PM",
-      "next_step": "Book Sins/Toulouse Room (12), Dauphine Room (16), or larger Creole salon (18) \u2014 note business-casual dress code.",
+      "hours": "Dinner Mon–Sat 5:30–9 PM · Fri Lunch 11:30–1:30 · Sunday Jazz Brunch 10:00 AM – 1:30 PM",
+      "next_step": "Book Sins/Toulouse Room (12), Dauphine Room (16), or larger Creole salon (18) — note business-casual dress code.",
       "price_pp": {
         "12": 82,
         "15": 85,
@@ -4669,7 +4669,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Exact 12-Seat PDRs",
-          "detail": "Sins, Toulouse, and Iberville rooms seat 12 exact \u2014 or grab a big table in the main jazz hall."
+          "detail": "Sins, Toulouse, and Iberville rooms seat 12 exact — or grab a big table in the main jazz hall."
         },
         "15": {
           "status": "works",
@@ -4679,33 +4679,33 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "works",
           "label": "17 Private Rooms",
-          "detail": "Zero stress at 18 \u2014 Arnaud's matches exact headcounts across 17 historic private rooms."
+          "detail": "Zero stress at 18 — Arnaud's matches exact headcounts across 17 historic private rooms."
         },
         "10": {
           "status": "works",
           "label": "Exact 10-Seat PDRs",
-          "detail": "Sins, Toulouse, and Iberville rooms seat 12 exact \u2014 or grab a big table in the main jazz hall."
+          "detail": "Sins, Toulouse, and Iberville rooms seat 12 exact — or grab a big table in the main jazz hall."
         }
       },
       "facts": {
         "cuisine": "Classic Creole Grand Dame & Sunday Jazz Brunch",
-        "meal_slots": "Sunday Jazz Brunch (10 AM \u2013 2:30 PM) & Dinner",
+        "meal_slots": "Sunday Jazz Brunch (10 AM – 2:30 PM) & Dinner",
         "max_regular_table": "12 main dining room; 13+ uses preset group menu",
         "pdr_capacity": "17 historic private rooms (12, 16, 18, 24+ exact fits)",
         "min_spend": "Prefix brunch ~$55-65/pp food + drinks",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead for Sunday Jazz Brunch",
-        "noise_vibe": "Festive Dixieland trio walking table-to-table \u2014 celebratory Sunday finale"
+        "booking_window": "45–60 days ahead for Sunday Jazz Brunch",
+        "noise_vibe": "Festive Dixieland trio walking table-to-table — celebratory Sunday finale"
       },
       "catches": [
         {
-          "text": "Collared shirt dress code (no athletic shorts, tees, or flip-flops) \u2014 tell guys to save 1 clean polo for Sunday.",
+          "text": "Collared shirt dress code (no athletic shorts, tees, or flip-flops) — tell guys to save 1 clean polo for Sunday.",
           "source_label": "Arnaud's Official",
           "source_url": "https://www.arnaudsrestaurant.com/dining/jazz-brunch/",
           "source_type": "official"
         },
         {
-          "text": "Private room removes you slightly from the main dining room's roaming jazz band \u2014 ask for main hall if 12.",
+          "text": "Private room removes you slightly from the main dining room's roaming jazz band — ask for main hall if 12.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1payvx1/bachelor_party_dinner_recommendations/",
           "source_type": "reddit"
@@ -4713,7 +4713,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Unmatched private-room inventory (17 historic salons) \u2014 scales seamlessly whether 12, 15, or 18 guys show up.",
+          "text": "Unmatched private-room inventory (17 historic salons) — scales seamlessly whether 12, 15, or 18 guys show up.",
           "source_label": "Arnaud's Official",
           "source_url": "https://www.arnaudsrestaurant.com/",
           "source_type": "official"
@@ -4727,7 +4727,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Group Gold Standard",
-        "summary": "Easiest, most iconic Sunday Jazz Brunch in the Quarter for 12\u201318 guys without fighting Commander's impossible rez wall."
+        "summary": "Easiest, most iconic Sunday Jazz Brunch in the Quarter for 12–18 guys without fighting Commander's impossible rez wall."
       },
       "sources": [
         {
@@ -4779,13 +4779,13 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Galatoire's (Friday Lunch / Private Rooms)",
-      "subtitle": "1905 Bourbon St institution \u2014 legendary 4-hour boozy Friday lunch & 8 private dining rooms",
+      "subtitle": "1905 Bourbon St institution — legendary 4-hour boozy Friday lunch & 8 private dining rooms",
       "neighborhood": "French Quarter (209 Bourbon St)",
       "cluster": "French Quarter",
       "official_url": "https://www.galatoires.com/",
       "verified_date": "2026-12-27",
-      "hours": "Tue\u2013Sat 11:30 AM \u2013 9:00 PM \u00b7 Sun 12:00 PM \u2013 9:00 PM (Closed Mon)",
-      "next_step": "Call private dining for 10\u201318 (max 12 a-la-carte table; 8 private rooms seat 10\u2013110) \u2014 enforce jacket dress code!",
+      "hours": "Tue–Sat 11:30 AM – 9:00 PM · Sun 12:00 PM – 9:00 PM (Closed Mon)",
+      "next_step": "Call private dining for 10–18 (max 12 a-la-carte table; 8 private rooms seat 10–110) — enforce jacket dress code!",
       "price_pp": {
         "10": 115,
         "12": 115,
@@ -4802,7 +4802,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Max A-La-Carte (12)",
-          "detail": "12 is the exact max single regular table \u2014 or grab an intimate upstairs private room."
+          "detail": "12 is the exact max single regular table — or grab an intimate upstairs private room."
         },
         "15": {
           "status": "works",
@@ -4817,13 +4817,13 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Old-School French-Creole Grand Dame",
-        "meal_slots": "Tue\u2013Sat Lunch & Dinner, Sunday Noon\u20139 PM (Closed Mon)",
+        "meal_slots": "Tue–Sat Lunch & Dinner, Sunday Noon–9 PM (Closed Mon)",
         "max_regular_table": "12 max a-la-carte (9+ by phone/email)",
-        "pdr_capacity": "8 private dining rooms (10\u2013110 seated)",
+        "pdr_capacity": "8 private dining rooms (10–110 seated)",
         "min_spend": "Verify Fri lunch vs evening PDR F&B minimum directly",
         "gratuity_tax": "10% tax + 20% group gratuity",
-        "booking_window": "60\u201390 days ahead (Fri lunch books way early)",
-        "noise_vibe": "Raucous, celebratory Friday lunch institution \u2014 JACKETS REQUIRED for men at dinner & Fri/Sun!"
+        "booking_window": "60–90 days ahead (Fri lunch books way early)",
+        "noise_vibe": "Raucous, celebratory Friday lunch institution — JACKETS REQUIRED for men at dinner & Fri/Sun!"
       },
       "valid_slots": [
         "thu_night",
@@ -4833,8 +4833,8 @@ window.NOLA_SCOUT_DATA = {
         "sat_dinner",
         "sun_brunch"
       ],
-      "card_pro": "Iconic rowdy Friday lunch & 8 private dining rooms (10\u2013110) right on Bourbon St.",
-      "card_catch": "Strict jacket dress code for men (jackets required at dinner & Fri/Sun) \u2014 verify everyone packs one.",
+      "card_pro": "Iconic rowdy Friday lunch & 8 private dining rooms (10–110) right on Bourbon St.",
+      "card_catch": "Strict jacket dress code for men (jackets required at dinner & Fri/Sun) — verify everyone packs one.",
       "pros": [
         {
           "text": "Friday lunch at Galatoire's is one of the most famous rowdy multi-hour group rituals in America.",
@@ -4843,7 +4843,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "8 dedicated private dining rooms handle 10\u201318 effortlessly right at 209 Bourbon St.",
+          "text": "8 dedicated private dining rooms handle 10–18 effortlessly right at 209 Bourbon St.",
           "source_label": "Galatoire's Private Dining",
           "source_url": "https://www.galatoires.com/private-dining/",
           "source_type": "official"
@@ -4857,7 +4857,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Downstairs Friday lunch tables are famous for waiting/regulars \u2014 book upstairs or PDR for a guaranteed 12\u201318 slot.",
+          "text": "Downstairs Friday lunch tables are famous for waiting/regulars — book upstairs or PDR for a guaranteed 12–18 slot.",
           "source_label": "Galatoire's Private Dining",
           "source_url": "https://www.galatoires.com/private-dining/",
           "source_type": "official"
@@ -4899,14 +4899,14 @@ window.NOLA_SCOUT_DATA = {
       "id": "compere-lapin",
       "tab": "eat",
       "also_works": [],
-      "name": "Comp\u00e8re Lapin",
+      "name": "Compère Lapin",
       "subtitle": "James Beard-winning Chef Nina Compton's Caribbean-Creole powerhouse in the Warehouse District",
       "neighborhood": "Warehouse District (535 Tchoupitoulas St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://comperelapin.com/",
       "verified_date": "2026-12-27",
-      "hours": "Dinner daily 5:30 PM \u2013 9:00 PM \u00b7 Sun Brunch 10:30 AM \u2013 2:00 PM \u00b7 Bar 4:30 PM",
-      "next_step": "Contact events desk for parties of 10+ (confirm exact seated cap & F&B minimum for 15\u201318).",
+      "hours": "Dinner daily 5:30 PM – 9:00 PM · Sun Brunch 10:30 AM – 2:00 PM · Bar 4:30 PM",
+      "next_step": "Contact events desk for parties of 10+ (confirm exact seated cap & F&B minimum for 15–18).",
       "price_pp": {
         "10": 110,
         "12": 110,
@@ -4928,7 +4928,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "conditional",
           "label": "Confirm PDR Cap",
-          "detail": "Private dining exists \u2014 verify exact single-room seated cap and minimum for 15."
+          "detail": "Private dining exists — verify exact single-room seated cap and minimum for 15."
         },
         "18": {
           "status": "conditional",
@@ -4938,12 +4938,12 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "cuisine": "Caribbean-Creole (Chef Nina Compton)",
-        "meal_slots": "Dinner Daily 5:30\u20139 PM \u00b7 Sunday Brunch 10:30 AM\u20132 PM",
+        "meal_slots": "Dinner Daily 5:30–9 PM · Sunday Brunch 10:30 AM–2 PM",
         "max_regular_table": "Up to 9 regular; 10+ via events coordinator",
-        "pdr_capacity": "Private dining available \u2014 confirm exact max & F&B min directly",
+        "pdr_capacity": "Private dining available — confirm exact max & F&B min directly",
         "min_spend": "Confirm group contract F&B min",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead",
+        "booking_window": "45–60 days ahead",
         "noise_vibe": "Stylish, bold-flavored Warehouse hotspot inside Old No. 77 Hotel"
       },
       "valid_slots": [
@@ -4953,42 +4953,42 @@ window.NOLA_SCOUT_DATA = {
         "sun_brunch"
       ],
       "card_pro": "Top-tier Caribbean-Creole food (curried goat, rum cocktails) open 7 nights + Sunday brunch.",
-      "card_catch": "Kitchen closes early (9:00 PM) and 15\u201318 private room capacity/minimums must be confirmed by email.",
+      "card_catch": "Kitchen closes early (9:00 PM) and 15–18 private room capacity/minimums must be confirmed by email.",
       "pros": [
         {
-          "text": "One of the most acclaimed modern NOLA dining rooms (James Beard Best Chef South) \u2014 bold, unforgettable flavors.",
-          "source_label": "Comp\u00e8re Lapin Official",
+          "text": "One of the most acclaimed modern NOLA dining rooms (James Beard Best Chef South) — bold, unforgettable flavors.",
+          "source_label": "Compère Lapin Official",
           "source_url": "https://comperelapin.com/",
           "source_type": "official"
         },
         {
           "text": "Open 7 nights a week PLUS Sunday Brunch, and walkable from every CBD/Warehouse hotel.",
-          "source_label": "Comp\u00e8re Lapin Official",
+          "source_label": "Compère Lapin Official",
           "source_url": "https://comperelapin.com/",
           "source_type": "official"
         }
       ],
       "catches": [
         {
-          "text": "Dinner service ends at 9:00 PM \u2014 not a late-seating spot.",
-          "source_label": "Comp\u00e8re Lapin Official",
+          "text": "Dinner service ends at 9:00 PM — not a late-seating spot.",
+          "source_label": "Compère Lapin Official",
           "source_url": "https://comperelapin.com/",
           "source_type": "official"
         },
         {
-          "text": "Official site requires events inquiry for 10+ without publishing exact PDR minimums \u2014 verify cap for 15\u201318.",
-          "source_label": "Comp\u00e8re Lapin Official",
+          "text": "Official site requires events inquiry for 10+ without publishing exact PDR minimums — verify cap for 15–18.",
+          "source_label": "Compère Lapin Official",
           "source_url": "https://comperelapin.com/",
           "source_type": "official"
         }
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Outstanding modern culinary upgrade over touristy Quarter dining \u2014 great Thursday or Sunday brunch pick."
+        "summary": "Outstanding modern culinary upgrade over touristy Quarter dining — great Thursday or Sunday brunch pick."
       },
       "sources": [
         {
-          "label": "Comp\u00e8re Lapin Official",
+          "label": "Compère Lapin Official",
           "url": "https://comperelapin.com/",
           "type": "official"
         },
@@ -5019,13 +5019,13 @@ window.NOLA_SCOUT_DATA = {
       "tab": "eat",
       "also_works": [],
       "name": "Herbsaint",
-      "subtitle": "Donald Link's flagship St. Charles Ave French-Southern bistro \u2014 exact semi-private & full private rooms for 11\u201334",
+      "subtitle": "Donald Link's flagship St. Charles Ave French-Southern bistro — exact semi-private & full private rooms for 11–34",
       "neighborhood": "Warehouse / CBD (701 St. Charles Ave)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://herbsaint.com/",
       "verified_date": "2026-12-27",
-      "hours": "Verify current 2026/2027 lunch & dinner days (traditionally Mon\u2013Sat dinner, Fri lunch)",
-      "next_step": "Inquire for the Private Room: semi-private for 11\u201316, full private room with preset menu for 17\u201334.",
+      "hours": "Verify current 2026/2027 lunch & dinner days (traditionally Mon–Sat dinner, Fri lunch)",
+      "next_step": "Inquire for the Private Room: semi-private for 11–16, full private room with preset menu for 17–34.",
       "price_pp": {
         "10": 105,
         "12": 105,
@@ -5041,28 +5041,28 @@ window.NOLA_SCOUT_DATA = {
         },
         "12": {
           "status": "works",
-          "label": "Semi-Private (11\u201316)",
-          "detail": "Official semi-private space specifically sized for 11\u201316 guests."
+          "label": "Semi-Private (11–16)",
+          "detail": "Official semi-private space specifically sized for 11–16 guests."
         },
         "15": {
           "status": "works",
-          "label": "Semi-Private (11\u201316)",
-          "detail": "Hits the sweet spot of Herbsaint's 11\u201316 semi-private room."
+          "label": "Semi-Private (11–16)",
+          "detail": "Hits the sweet spot of Herbsaint's 11–16 semi-private room."
         },
         "18": {
           "status": "works",
-          "label": "Full Private (17\u201334)",
-          "detail": "17\u201334 reserves the entire private room cleanly with a preset menu \u2014 zero awkward gap at 18!"
+          "label": "Full Private (17–34)",
+          "detail": "17–34 reserves the entire private room cleanly with a preset menu — zero awkward gap at 18!"
         }
       },
       "facts": {
         "cuisine": "French-Southern / Contemporary Creole Bistro",
         "meal_slots": "Dinner (confirm Sun closure) & Friday Lunch",
-        "max_regular_table": "10 regular; 11\u201316 semi-private",
-        "pdr_capacity": "11\u201316 semi-private \u00b7 17\u201334 full private room",
-        "min_spend": "Preset group menu for private room \u2014 confirm F&B min",
+        "max_regular_table": "10 regular; 11–16 semi-private",
+        "pdr_capacity": "11–16 semi-private · 17–34 full private room",
+        "min_spend": "Preset group menu for private room — confirm F&B min",
         "gratuity_tax": "10% tax + 20% gratuity",
-        "booking_window": "45\u201360 days ahead",
+        "booking_window": "45–60 days ahead",
         "noise_vibe": "Polished, buzzy, iconic St. Charles streetcar-front bistro"
       },
       "valid_slots": [
@@ -5071,11 +5071,11 @@ window.NOLA_SCOUT_DATA = {
         "fri_dinner",
         "sat_dinner"
       ],
-      "card_pro": "Purpose-sized rooms for 11\u201316 (semi-private) & 17\u201334 (full private); literally 1 block from Hotel Perle.",
+      "card_pro": "Purpose-sized rooms for 11–16 (semi-private) & 17–34 (full private); literally 1 block from Hotel Perle.",
       "card_catch": "More refined French-bistro energy than rowdy Cochon; verify current open days for Sunday.",
       "pros": [
         {
-          "text": "Cleanest private-room scaling in the CBD: 11\u201316 semi-private and 17\u201334 full private room \u2014 zero awkward cap at 18.",
+          "text": "Cleanest private-room scaling in the CBD: 11–16 semi-private and 17–34 full private room — zero awkward cap at 18.",
           "source_label": "Herbsaint Official",
           "source_url": "https://herbsaint.com/",
           "source_type": "official"
@@ -5089,7 +5089,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "Slightly calmer, wine-bistro energy than Cochon \u2014 pick this for a sharper culinary night rather than wild shouting.",
+          "text": "Slightly calmer, wine-bistro energy than Cochon — pick this for a sharper culinary night rather than wild shouting.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-restaurants-new-orleans",
           "source_type": "infatuation"
@@ -5138,13 +5138,13 @@ window.NOLA_SCOUT_DATA = {
       "tab": "night",
       "also_works": [],
       "name": "Frenchmen Street Live Music Corridor (Spotted Cat / d.b.a. / Blue Nile)",
-      "subtitle": "3 walkable blocks of real live brass, funk & jazz clubs \u2014 universally preferred over Bourbon by locals",
+      "subtitle": "3 walkable blocks of real live brass, funk & jazz clubs — universally preferred over Bourbon by locals",
       "neighborhood": "Faubourg Marigny (600 block Frenchmen St)",
       "cluster": "Marigny / Bywater",
       "official_url": "https://www.dbaneworleans.com/",
       "verified_date": "2026-12-27",
-      "hours": "Live music daily ~6:00 PM \u2013 2:00 AM (peak brass/funk 9:30 PM \u2013 1:00 AM)",
-      "next_step": "No rez needed \u2014 pair with Paladar 511 dinner or hit Brieux Carr\u00e9 craft brewery right around the corner first.",
+      "hours": "Live music daily ~6:00 PM – 2:00 AM (peak brass/funk 9:30 PM – 1:00 AM)",
+      "next_step": "No rez needed — pair with Paladar 511 dinner or hit Brieux Carré craft brewery right around the corner first.",
       "price_pp": {
         "12": 55,
         "15": 55,
@@ -5161,7 +5161,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Bounce Club to Club",
-          "detail": "Zero dress code, zero VIP table extortion \u2014 drift in & out of 5 clubs + street brass bands."
+          "detail": "Zero dress code, zero VIP table extortion — drift in & out of 5 clubs + street brass bands."
         },
         "18": {
           "status": "works",
@@ -5176,22 +5176,22 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Live Music Club Corridor (Jazz, Brass, Funk)",
-        "peak_window": "9:00 PM \u2013 1:30 AM",
-        "entry_policy": "Walk-in ($0\u2013$20 door cover depending on band; bring some cash for band tips)",
+        "peak_window": "9:00 PM – 1:30 AM",
+        "entry_policy": "Walk-in ($0–$20 door cover depending on band; bring some cash for band tips)",
         "group_entry_12": "Easy at d.b.a. / Blue Nile / Maison; tight inside Spotted Cat",
         "group_entry_18": "Works great as a loose crawl; don't try to force all 18 into tiny Spotted Cat at once",
         "outdoor_vs_ac": "AC clubs + open-container street hopping",
-        "dress_or_age": "21+ \u00b7 Casual (anything goes)"
+        "dress_or_age": "21+ · Casual (anything goes)"
       },
       "catches": [
         {
-          "text": "Spotted Cat is tiny and gets shoulder-to-shoulder by 10 PM \u2014 use d.b.a., Blue Nile, or The Maison as the 15-18 guy anchor.",
+          "text": "Spotted Cat is tiny and gets shoulder-to-shoulder by 10 PM — use d.b.a., Blue Nile, or The Maison as the 15-18 guy anchor.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
         },
         {
-          "text": "Don't walk all the way back to CBD/Warehouse at 1:30 AM \u2014 grab 2-3 Uber XLs from Esplanade Ave.",
+          "text": "Don't walk all the way back to CBD/Warehouse at 1:30 AM — grab 2-3 Uber XLs from Esplanade Ave.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -5199,13 +5199,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Unanimous #1 nightlife recommendation on r/AskNOLA, Eater, and Infatuation \u2014 world-class live bands every single night.",
+          "text": "Unanimous #1 nightlife recommendation on r/AskNOLA, Eater, and Infatuation — world-class live bands every single night.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
         },
         {
-          "text": "Zero bottle-service gouging \u2014 $10-15 covers and normal drink prices with electric energy.",
+          "text": "Zero bottle-service gouging — $10-15 covers and normal drink prices with electric energy.",
           "source_label": "Eater NOLA Bars",
           "source_url": "https://nola.eater.com/maps/best-bars-new-orleans-nola",
           "source_type": "eater"
@@ -5219,7 +5219,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Group Gold Standard",
-        "summary": "Mandatory #1 night of the trip \u2014 the real New Orleans live-music payoff without Bourbon St tourist fatigue."
+        "summary": "Mandatory #1 night of the trip — the real New Orleans live-music payoff without Bourbon St tourist fatigue."
       },
       "sources": [
         {
@@ -5263,8 +5263,8 @@ window.NOLA_SCOUT_DATA = {
         "fri_night",
         "sat_night"
       ],
-      "card_pro": "#1 local nightlife corridor: 3 blocks of real live brass, funk & jazz with $0\u2013$20 covers.",
-      "card_catch": "Spotted Cat is tiny (anchor 15\u201318 at d.b.a., Blue Nile or Maison) and Uber back to CBD late."
+      "card_pro": "#1 local nightlife corridor: 3 blocks of real live brass, funk & jazz with $0–$20 covers.",
+      "card_catch": "Spotted Cat is tiny (anchor 15–18 at d.b.a., Blue Nile or Maison) and Uber back to CBD late."
     },
     {
       "id": "bacchanal-wine",
@@ -5274,13 +5274,13 @@ window.NOLA_SCOUT_DATA = {
         "Eat"
       ],
       "name": "Bacchanal Fine Wine & Spirits",
-      "subtitle": "Magical Bywater backyard courtyard \u2014 pick bottles in the shop, eat tapas, listen to live jazz under string lights",
+      "subtitle": "Magical Bywater backyard courtyard — pick bottles in the shop, eat tapas, listen to live jazz under string lights",
       "neighborhood": "Bywater (600 Poland Ave)",
       "cluster": "Marigny / Bywater",
       "official_url": "https://www.bacchanalwine.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 10:00 PM (Music starts ~6 PM; strictly 21+)",
-      "next_step": "Hit Thursday late afternoon (or inquire Mon\u2013Thu upstairs private room for 12-18); DO NOT try Fri/Sat 7 PM walk-in.",
+      "hours": "Daily 11:00 AM – 10:00 PM (Music starts ~6 PM; strictly 21+)",
+      "next_step": "Hit Thursday late afternoon (or inquire Mon–Thu upstairs private room for 12-18); DO NOT try Fri/Sat 7 PM walk-in.",
       "price_pp": {
         "12": 55,
         "15": 55,
@@ -5292,36 +5292,36 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "conditional",
           "label": "Thu/Early Only!",
-          "detail": "No courtyard rez \u2014 arrives smoothly Thu 4-5 PM or Fri 3:30 PM; Fri/Sat 7 PM walk-in is chaos."
+          "detail": "No courtyard rez — arrives smoothly Thu 4-5 PM or Fri 3:30 PM; Fri/Sat 7 PM walk-in is chaos."
         },
         "15": {
           "status": "conditional",
           "label": "Thu Upstairs / Early Yard",
-          "detail": "Upstairs private room fits up to 28 seated (Mon\u2013Thu only!) \u2014 huge hack if everyone lands Thursday."
+          "detail": "Upstairs private room fits up to 28 seated (Mon–Thu only!) — huge hack if everyone lands Thursday."
         },
         "18": {
           "status": "breaks",
           "label": "Fri/Sat Walk-In Breaks",
-          "detail": "18 guys walking into Fri/Sat evening courtyard won't find seats together \u2014 strictly Thursday PDR or early afternoon."
+          "detail": "18 guys walking into Fri/Sat evening courtyard won't find seats together — strictly Thursday PDR or early afternoon."
         },
         "10": {
           "status": "conditional",
           "label": "Thu/Early Only!",
-          "detail": "No courtyard rez \u2014 arrives smoothly Thu 4-5 PM or Fri 3:30 PM; Fri/Sat 7 PM walk-in is chaos."
+          "detail": "No courtyard rez — arrives smoothly Thu 4-5 PM or Fri 3:30 PM; Fri/Sat 7 PM walk-in is chaos."
         }
       },
       "facts": {
         "bar_type": "Backyard Live-Jazz Wine Shop & Cocktail Courtyard",
-        "peak_window": "4:30 PM \u2013 9:30 PM (closes 10 PM!)",
-        "entry_policy": "First-come walk-in courtyard; upstairs private room available Mon\u2013Thu",
+        "peak_window": "4:30 PM – 9:30 PM (closes 10 PM!)",
+        "entry_policy": "First-come walk-in courtyard; upstairs private room available Mon–Thu",
         "group_entry_12": "Good at 4 PM or Thu evening; rough Fri/Sat prime time",
-        "group_entry_18": "Book Mon\u2013Thu upstairs tasting room (fits 28) or skip on Sat night",
+        "group_entry_18": "Book Mon–Thu upstairs tasting room (fits 28) or skip on Sat night",
         "outdoor_vs_ac": "Mostly Outdoor Courtyard (hot/muggy in Aug/Sep + rain ruins yard; small upstairs AC bar)",
-        "dress_or_age": "Strictly 21+ \u00b7 Relaxed stylish casual"
+        "dress_or_age": "Strictly 21+ · Relaxed stylish casual"
       },
       "catches": [
         {
-          "text": "Fri/Sat courtyard is strictly walk-in and packs out by 5:30 PM \u2014 upstairs private room is Mon\u2013Thu ONLY.",
+          "text": "Fri/Sat courtyard is strictly walk-in and packs out by 5:30 PM — upstairs private room is Mon–Thu ONLY.",
           "source_label": "Bacchanal Official",
           "source_url": "https://www.bacchanalwine.com/private-events",
           "source_type": "official"
@@ -5333,7 +5333,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "Chill acoustic jazz/wine vibe \u2014 great opener/golden hour hang, NOT a rowdy shot-drinking late night (closes 10 PM).",
+          "text": "Chill acoustic jazz/wine vibe — great opener/golden hour hang, NOT a rowdy shot-drinking late night (closes 10 PM).",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -5341,7 +5341,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Unanimously one of the most unique, memorable hangouts in America \u2014 feels like a secret backyard jazz party.",
+          "text": "Unanimously one of the most unique, memorable hangouts in America — feels like a secret backyard jazz party.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-new-orleans-bars",
           "source_type": "infatuation"
@@ -5354,7 +5354,7 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
+        "consensus": "Viral — Watch the Catch",
         "summary": "10/10 golden-hour magic if played smart (Thursday upstairs or 4 PM early arrival); miserable if 18 guys walk up Saturday at 7 PM."
       },
       "sources": [
@@ -5395,7 +5395,7 @@ window.NOLA_SCOUT_DATA = {
         "fri_night",
         "sat_day"
       ],
-      "card_pro": "Magical Bywater live-jazz backyard wine & tapas courtyard; Mon\u2013Thu upstairs PDR seats 28.",
+      "card_pro": "Magical Bywater live-jazz backyard wine & tapas courtyard; Mon–Thu upstairs PDR seats 28.",
       "card_catch": "Fri/Sat walk-in courtyard packs out by 5:30 PM (breaks at 18), closes 10 PM, and muggy/rain-exposed."
     },
     {
@@ -5405,12 +5405,12 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Bourbon Street Circuit & Private Balcony (Bourbon Vieux / Pat O's / Lafitte's)",
-      "subtitle": "Classic 'do Bourbon once right' stretch \u2014 Lafitte's Blacksmith Shop, Pat O'Brien's piano bar, or a private open-bar balcony",
-      "neighborhood": "French Quarter (500\u2013900 Bourbon St)",
+      "subtitle": "Classic 'do Bourbon once right' stretch — Lafitte's Blacksmith Shop, Pat O'Brien's piano bar, or a private open-bar balcony",
+      "neighborhood": "French Quarter (500–900 Bourbon St)",
       "cluster": "French Quarter",
       "official_url": "https://bourbonvieux.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily afternoon \u2013 3:00 AM+ (Balcony buyouts typically 2-3 hr blocks)",
+      "hours": "Daily afternoon – 3:00 AM+ (Balcony buyouts typically 2-3 hr blocks)",
       "next_step": "Decide between free street hop (Lafitte's + Pat O's) OR pricing a 2-hr private balcony open bar (~$65-85/pp).",
       "price_pp": {
         "12": 65,
@@ -5423,7 +5423,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Street Hop Easy",
-          "detail": "Walk Lafitte's (941 Bourbon) \u2192 Pat O's courtyard/piano bar \u2192 Erin Rose in 2-3 hrs."
+          "detail": "Walk Lafitte's (941 Bourbon) → Pat O's courtyard/piano bar → Erin Rose in 2-3 hrs."
         },
         "15": {
           "status": "works",
@@ -5438,17 +5438,17 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Street Hop Easy",
-          "detail": "Walk Lafitte's (941 Bourbon) \u2192 Pat O's courtyard/piano bar \u2192 Erin Rose in 2-3 hrs."
+          "detail": "Walk Lafitte's (941 Bourbon) → Pat O's courtyard/piano bar → Erin Rose in 2-3 hrs."
         }
       },
       "facts": {
         "bar_type": "Iconic Party Street / Piano Bar / Optional Private Balcony",
-        "peak_window": "9:00 PM \u2013 2:00 AM",
+        "peak_window": "9:00 PM – 2:00 AM",
         "entry_policy": "Free walk-in along Bourbon (or contracted private balcony)",
         "group_entry_12": "Easy everywhere (Pat O's dueling piano room can have short line)",
         "group_entry_18": "Pat O's courtyard + Lafitte's + private balcony handle 18 easily",
         "outdoor_vs_ac": "Street open-container + AC bars/balcony parlors",
-        "dress_or_age": "21+ \u00b7 Zero dress code (wear closed-toe shoes on Bourbon!)"
+        "dress_or_age": "21+ · Zero dress code (wear closed-toe shoes on Bourbon!)"
       },
       "catches": [
         {
@@ -5458,7 +5458,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "Private balconies vary wildly in quality \u2014 avoid sketchy street promoters; stick to vetted venues like Bourbon Vieux.",
+          "text": "Private balconies vary wildly in quality — avoid sketchy street promoters; stick to vetted venues like Bourbon Vieux.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/132tilo/bourbon_street_balcony_rentals/",
           "source_type": "reddit"
@@ -5478,15 +5478,15 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "reddit"
         },
         {
-          "text": "Zero door friction at 18 guys \u2014 everyone stays together with go-cups and high party energy.",
+          "text": "Zero door friction at 18 guys — everyone stays together with go-cups and high party energy.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/132tilo/bourbon_street_balcony_rentals/",
           "source_type": "reddit"
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
-        "summary": "Fun for one 2-hour lap (especially Lafitte's + Pat O's or a private balcony at 15\u201318), exhausting if you linger all weekend."
+        "consensus": "Viral — Watch the Catch",
+        "summary": "Fun for one 2-hour lap (especially Lafitte's + Pat O's or a private balcony at 15–18), exhausting if you linger all weekend."
       },
       "sources": [
         {
@@ -5536,13 +5536,13 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Barrel Proof",
-      "subtitle": "Premier Lower Garden whiskey & craft beer bar \u2014 300+ whiskeys, killer vibe, zero pretension",
+      "subtitle": "Premier Lower Garden whiskey & craft beer bar — 300+ whiskeys, killer vibe, zero pretension",
       "neighborhood": "Lower Garden / Warehouse Edge (1201 Magazine St)",
       "cluster": "CBD / Warehouse",
       "official_url": "https://www.barrelproofnola.com/",
       "verified_date": "2026-12-27",
-      "hours": "Mon\u2013Thu 4 PM \u2013 12 AM \u00b7 Fri\u2013Sat 2 PM \u2013 2 AM \u00b7 Sun 2 PM \u2013 12 AM",
-      "next_step": "No rez needed \u2014 ideal pre-dinner drink before Cochon/Peche or late-night cap on your walk back to Warehouse hotels.",
+      "hours": "Mon–Thu 4 PM – 12 AM · Fri–Sat 2 PM – 2 AM · Sun 2 PM – 12 AM",
+      "next_step": "No rez needed — ideal pre-dinner drink before Cochon/Peche or late-night cap on your walk back to Warehouse hotels.",
       "price_pp": {
         "12": 42,
         "15": 42,
@@ -5554,7 +5554,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Walk-In Friendly",
-          "detail": "Long bar & back room absorb 12 guys smoothly \u2014 top pre-dinner or nightcap stop."
+          "detail": "Long bar & back room absorb 12 guys smoothly — top pre-dinner or nightcap stop."
         },
         "15": {
           "status": "works",
@@ -5569,17 +5569,17 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "works",
           "label": "Walk-In Friendly",
-          "detail": "Long bar & back room absorb 12 guys smoothly \u2014 top pre-dinner or nightcap stop."
+          "detail": "Long bar & back room absorb 12 guys smoothly — top pre-dinner or nightcap stop."
         }
       },
       "facts": {
         "bar_type": "Whiskey Bar & Craft Beer Hangout",
-        "peak_window": "5:00 PM \u2013 1:00 AM",
+        "peak_window": "5:00 PM – 1:00 AM",
         "entry_policy": "Free walk-in (no reservations)",
         "group_entry_12": "Seamless walk-in",
         "group_entry_18": "Best as 5 PM pre-dinner stop or splintered late-night cap",
         "outdoor_vs_ac": "100% Indoor AC",
-        "dress_or_age": "21+ \u00b7 Casual"
+        "dress_or_age": "21+ · Casual"
       },
       "catches": [
         {
@@ -5611,7 +5611,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Beloved Warehouse-edge anchor for whiskey lovers \u2014 zero-Uber nightcap if you stay in CBD/Warehouse."
+        "summary": "Beloved Warehouse-edge anchor for whiskey lovers — zero-Uber nightcap if you stay in CBD/Warehouse."
       },
       "sources": [
         {
@@ -5653,8 +5653,8 @@ window.NOLA_SCOUT_DATA = {
         "sat_day",
         "sat_night"
       ],
-      "card_pro": "300+ whiskeys, zero velvet rope, and 5\u20138 min walk from Cochon, Peche, and Hotel Perle.",
-      "card_catch": "Gets standing-room tight Sat 9\u201311 PM for 18 guys; top-shelf bourbon pours add up fast."
+      "card_pro": "300+ whiskeys, zero velvet rope, and 5–8 min walk from Cochon, Peche, and Hotel Perle.",
+      "card_catch": "Gets standing-room tight Sat 9–11 PM for 18 guys; top-shelf bourbon pours add up fast."
     },
     {
       "id": "erin-rose",
@@ -5663,13 +5663,13 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Erin Rose",
-      "subtitle": "Beloved locals' French Quarter dive half a block off Bourbon \u2014 Frozen Irish Coffee & Killer PoBoys in back",
+      "subtitle": "Beloved locals' French Quarter dive half a block off Bourbon — Frozen Irish Coffee & Killer PoBoys in back",
       "neighborhood": "French Quarter (811 Conti St)",
       "cluster": "French Quarter",
       "official_url": "https://www.erinrosenola.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 10:00 AM \u2013 2:00 AM+",
-      "next_step": "No booking \u2014 drop in for a midday Frozen Irish Coffee or as a pit stop off Bourbon/Royal.",
+      "hours": "Daily 10:00 AM – 2:00 AM+",
+      "next_step": "No booking — drop in for a midday Frozen Irish Coffee or as a pit stop off Bourbon/Royal.",
       "price_pp": {
         "12": 22,
         "15": 22,
@@ -5685,8 +5685,8 @@ window.NOLA_SCOUT_DATA = {
         },
         "15": {
           "status": "conditional",
-          "label": "Tiny Inside \u2014 Go-Cup!",
-          "detail": "Narrow shotgun bar \u2014 best as a quick go-cup refill stop rather than sitting 15 guys down."
+          "label": "Tiny Inside — Go-Cup!",
+          "detail": "Narrow shotgun bar — best as a quick go-cup refill stop rather than sitting 15 guys down."
         },
         "18": {
           "status": "conditional",
@@ -5701,16 +5701,16 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Classic French Quarter Dive Bar",
-        "peak_window": "11:00 AM \u2013 2:00 AM",
-        "entry_policy": "Free walk-in \u00b7 Cash & card",
+        "peak_window": "11:00 AM – 2:00 AM",
+        "entry_policy": "Free walk-in · Cash & card",
         "group_entry_12": "Easy quick round / standing",
-        "group_entry_18": "Too small to sit 18 \u2014 treat as a legendary go-cup stop",
+        "group_entry_18": "Too small to sit 18 — treat as a legendary go-cup stop",
         "outdoor_vs_ac": "Indoor AC dive (small) + go-cups legal on street",
-        "dress_or_age": "21+ \u00b7 Zero dress code"
+        "dress_or_age": "21+ · Zero dress code"
       },
       "catches": [
         {
-          "text": "Tiny, narrow shotgun bar \u2014 18 guys cannot all sit down together; use it as a 20-min go-cup refuel.",
+          "text": "Tiny, narrow shotgun bar — 18 guys cannot all sit down together; use it as a 20-min go-cup refuel.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-new-orleans-bars",
           "source_type": "infatuation"
@@ -5724,7 +5724,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "The Frozen Irish Coffee is an r/AskNOLA legend \u2014 ultimate midday pick-me-up or pre-Bourbon starter.",
+          "text": "The Frozen Irish Coffee is an r/AskNOLA legend — ultimate midday pick-me-up or pre-Bourbon starter.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1wh58km/bachelor_party_in_nola/",
           "source_type": "reddit"
@@ -5738,7 +5738,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "Essential 20-minute French Quarter pit stop for Frozen Irish Coffees \u2014 just don't expect seating for 18."
+        "summary": "Essential 20-minute French Quarter pit stop for Frozen Irish Coffees — just don't expect seating for 18."
       },
       "sources": [
         {
@@ -5779,7 +5779,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_night"
       ],
       "card_pro": "Beloved locals' Quarter dive for Frozen Irish Coffees & Killer PoBoys 2 min off Bourbon.",
-      "card_catch": "Narrow shotgun bar can't sit 15\u201318 together \u2014 treat as a legendary 20-min go-cup pit stop."
+      "card_catch": "Narrow shotgun bar can't sit 15–18 together — treat as a legendary 20-min go-cup pit stop."
     },
     {
       "id": "carousel-bar",
@@ -5788,13 +5788,13 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "The Carousel Bar & Lounge (Hotel Monteleone)",
-      "subtitle": "Historic 25-seat rotating circus-carousel bar inside Hotel Monteleone \u2014 iconic Vieux Carr\u00e9 cocktail",
+      "subtitle": "Historic 25-seat rotating circus-carousel bar inside Hotel Monteleone — iconic Vieux Carré cocktail",
       "neighborhood": "French Quarter (214 Royal St)",
       "cluster": "French Quarter",
       "official_url": "https://hotelmonteleone.com/entertainment/carousel-bar/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 12:00 AM (Fri/Sat till 1 AM)",
-      "next_step": "Treat strictly as a 1-drink standing/lounge photo stop or small-squad detour \u2014 zero reservations.",
+      "hours": "Daily 11:00 AM – 12:00 AM (Fri/Sat till 1 AM)",
+      "next_step": "Treat strictly as a 1-drink standing/lounge photo stop or small-squad detour — zero reservations.",
       "price_pp": {
         "12": 36,
         "15": 36,
@@ -5806,7 +5806,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "conditional",
           "label": "Standing/Lounge Only",
-          "detail": "Only 25 rotating seats total in the entire bar \u2014 zero chance 12 sit on the carousel together."
+          "detail": "Only 25 rotating seats total in the entire bar — zero chance 12 sit on the carousel together."
         },
         "15": {
           "status": "breaks",
@@ -5816,22 +5816,22 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "breaks",
           "label": "Splinter-Group Only",
-          "detail": "Great for 3-4 guys grabbing an afternoon Vieux Carr\u00e9; breaks completely for a full 18-guy crew."
+          "detail": "Great for 3-4 guys grabbing an afternoon Vieux Carré; breaks completely for a full 18-guy crew."
         },
         "10": {
           "status": "conditional",
           "label": "Standing/Lounge Only",
-          "detail": "Only 25 rotating seats total in the entire bar \u2014 zero chance 12 sit on the carousel together."
+          "detail": "Only 25 rotating seats total in the entire bar — zero chance 12 sit on the carousel together."
         }
       },
       "facts": {
         "bar_type": "Historic Hotel Cocktail Bar",
-        "peak_window": "3:00 PM \u2013 11:00 PM (live jazz evenings)",
-        "entry_policy": "Strictly walk-in \u2014 NO reservations",
+        "peak_window": "3:00 PM – 11:00 PM (live jazz evenings)",
+        "entry_policy": "Strictly walk-in — NO reservations",
         "group_entry_12": "Back lounge tables possible off-peak; rotating bar impossible",
         "group_entry_18": "Too crowded for 18 together",
         "outdoor_vs_ac": "100% Indoor AC",
-        "dress_or_age": "21+ \u00b7 Smart casual"
+        "dress_or_age": "21+ · Smart casual"
       },
       "catches": [
         {
@@ -5841,7 +5841,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Pricey cocktails ($16-19) and zero group reservations \u2014 strictly a small-group or 11:30 AM novelty stop.",
+          "text": "Pricey cocktails ($16-19) and zero group reservations — strictly a small-group or 11:30 AM novelty stop.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/13ybxgc/what_restaurant_has_the_most_interesting_cocktails/",
           "source_type": "reddit"
@@ -5849,7 +5849,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Birthplace of the Vieux Carr\u00e9 cocktail and one of the coolest 1-drink historic rooms in New Orleans.",
+          "text": "Birthplace of the Vieux Carré cocktail and one of the coolest 1-drink historic rooms in New Orleans.",
           "source_label": "Hotel Monteleone",
           "source_url": "https://hotelmonteleone.com/entertainment/carousel-bar/",
           "source_type": "official"
@@ -5862,8 +5862,8 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
-        "summary": "Iconic Instagram stop that breaks at 12\u201318 guys \u2014 save it for a 4-guy splinter drink at 11:30 AM."
+        "consensus": "Viral — Watch the Catch",
+        "summary": "Iconic Instagram stop that breaks at 12–18 guys — save it for a 4-guy splinter drink at 11:30 AM."
       },
       "sources": [
         {
@@ -5899,8 +5899,8 @@ window.NOLA_SCOUT_DATA = {
         "sat_day",
         "sat_night"
       ],
-      "card_pro": "Historic rotating bar inside Monteleone (birthplace of the Vieux Carr\u00e9) for a 1-drink detour.",
-      "card_catch": "Only 25 rotating seats + permanent line \u2014 impossible for 12\u201318 together (small splinter stop only)."
+      "card_pro": "Historic rotating bar inside Monteleone (birthplace of the Vieux Carré) for a 1-drink detour.",
+      "card_catch": "Only 25 rotating seats + permanent line — impossible for 12–18 together (small splinter stop only)."
     },
     {
       "id": "hot-tin-rooftop",
@@ -5909,13 +5909,13 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Hot Tin (Pontchartrain Hotel Rooftop)",
-      "subtitle": "270-degree skyline & Mississippi River rooftop lounge on St. Charles Ave \u2014 viral views, brutal line",
+      "subtitle": "270-degree skyline & Mississippi River rooftop lounge on St. Charles Ave — viral views, brutal line",
       "neighborhood": "Lower Garden / St. Charles (2031 St Charles Ave)",
       "cluster": "Irish Channel / Garden District",
       "official_url": "https://hottinbar.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 2:00 PM \u2013 12:00 AM (Fri/Sat till 1:00 AM \u00b7 Strictly 21+)",
-      "next_step": "Only attempt at 2:30-4:30 PM on Thursday/Friday \u2014 do NOT try taking 12-18 guys up at sunset.",
+      "hours": "Daily 2:00 PM – 12:00 AM (Fri/Sat till 1:00 AM · Strictly 21+)",
+      "next_step": "Only attempt at 2:30-4:30 PM on Thursday/Friday — do NOT try taking 12-18 guys up at sunset.",
       "price_pp": {
         "12": 40,
         "15": 40,
@@ -5937,7 +5937,7 @@ window.NOLA_SCOUT_DATA = {
         "18": {
           "status": "breaks",
           "label": "Won't Fit 18 Peak",
-          "detail": "Tiny rooftop lounge \u2014 18 guys showing up together at night will get split or wait forever."
+          "detail": "Tiny rooftop lounge — 18 guys showing up together at night will get split or wait forever."
         },
         "10": {
           "status": "conditional",
@@ -5947,16 +5947,16 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Penthouse Skyline Cocktail Rooftop",
-        "peak_window": "5:30 PM \u2013 11:00 PM (longest elevator line at sunset)",
-        "entry_policy": "First-come elevator queue \u00b7 NO group reservations \u00b7 21+ strictly",
+        "peak_window": "5:30 PM – 11:00 PM (longest elevator line at sunset)",
+        "entry_policy": "First-come elevator queue · NO group reservations · 21+ strictly",
         "group_entry_12": "Works at 2:30 PM Thu/Fri; brutal at sunset",
         "group_entry_18": "Avoid at peak; go to Tchoup Yard or hotel rooftop instead",
         "outdoor_vs_ac": "Small AC penthouse parlor + narrow outdoor balcony",
-        "dress_or_age": "21+ \u00b7 Smart casual"
+        "dress_or_age": "21+ · Smart casual"
       },
       "catches": [
         {
-          "text": "Tiny penthouse capacity with a single-elevator velvet-rope line \u2014 notorious for blocking big bachelor groups at sunset.",
+          "text": "Tiny penthouse capacity with a single-elevator velvet-rope line — notorious for blocking big bachelor groups at sunset.",
           "source_label": "Hot Tin Official",
           "source_url": "https://hottinbar.com/",
           "source_type": "official"
@@ -5983,8 +5983,8 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
-        "summary": "Top Instagram rooftop view in NOLA, but a major group-logistics trap at 15\u201318 guests after 5 PM."
+        "consensus": "Viral — Watch the Catch",
+        "summary": "Top Instagram rooftop view in NOLA, but a major group-logistics trap at 15–18 guests after 5 PM."
       },
       "sources": [
         {
@@ -6027,7 +6027,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_night"
       ],
       "card_pro": "Best 270-degree skyline & Mississippi River view in New Orleans (best at 3 PM Thu/Fri).",
-      "card_catch": "Tiny penthouse + single-elevator velvet-rope bottleneck routinely blocks 12\u201318 guys at sunset."
+      "card_catch": "Tiny penthouse + single-elevator velvet-rope bottleneck routinely blocks 12–18 guys at sunset."
     },
     {
       "id": "tchoup-yard",
@@ -6041,8 +6041,8 @@ window.NOLA_SCOUT_DATA = {
       "cluster": "Irish Channel / Garden District",
       "official_url": "https://www.tchoupyard.com/",
       "verified_date": "2026-12-27",
-      "hours": "Tue\u2013Fri 4 PM \u2013 12 AM \u00b7 Sat 11 AM \u2013 1 AM \u00b7 Sun 11 AM \u2013 10 PM (21+)",
-      "next_step": "Zero rez needed \u2014 chain directly onto the Tchoupitoulas Brewery Crawl (3 blocks away!).",
+      "hours": "Tue–Fri 4 PM – 12 AM · Sat 11 AM – 1 AM · Sun 11 AM – 10 PM (21+)",
+      "next_step": "Zero rez needed — chain directly onto the Tchoupitoulas Brewery Crawl (3 blocks away!).",
       "price_pp": {
         "12": 38,
         "15": 38,
@@ -6059,7 +6059,7 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "works",
           "label": "Built for Big Groups",
-          "detail": "Zero reservations, zero wait, separate bar tabs \u2014 effortless 15-guy hangout."
+          "detail": "Zero reservations, zero wait, separate bar tabs — effortless 15-guy hangout."
         },
         "18": {
           "status": "works",
@@ -6074,22 +6074,22 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Sprawling Outdoor Beer Garden & Patio Bar",
-        "peak_window": "3:00 PM \u2013 11:00 PM (huge Sat afternoon + evening crowd)",
-        "entry_policy": "Free walk-in \u00b7 21+ strictly \u00b7 Optional cabana/table bookings",
+        "peak_window": "3:00 PM – 11:00 PM (huge Sat afternoon + evening crowd)",
+        "entry_policy": "Free walk-in · 21+ strictly · Optional cabana/table bookings",
         "group_entry_12": "Effortless walk-in",
         "group_entry_18": "Effortless walk-in",
         "outdoor_vs_ac": "Mostly Outdoor Shaded Patio + indoor warehouse bar (hot midday, great after 5 PM)",
-        "dress_or_age": "Strictly 21+ \u00b7 Super casual"
+        "dress_or_age": "Strictly 21+ · Super casual"
       },
       "catches": [
         {
-          "text": "Primarily outdoor \u2014 bring a rain backup in Aug/Sep and expect warm air until sunset.",
+          "text": "Primarily outdoor — bring a rain backup in Aug/Sep and expect warm air until sunset.",
           "source_label": "Tchoup Yard Official",
           "source_url": "https://www.tchoupyard.com/",
           "source_type": "official"
         },
         {
-          "text": "10-min Uber from French Quarter / CBD \u2014 best paired with Tchoupitoulas breweries rather than standalone.",
+          "text": "10-min Uber from French Quarter / CBD — best paired with Tchoupitoulas breweries rather than standalone.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -6097,13 +6097,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Zero-stress big-group oasis \u2014 handles 18 guys walking in together with long tables, frozen drinks, and good music.",
+          "text": "Zero-stress big-group oasis — handles 18 guys walking in together with long tables, frozen drinks, and good music.",
           "source_label": "Tchoup Yard Official",
           "source_url": "https://www.tchoupyard.com/",
           "source_type": "official"
         },
         {
-          "text": "3 blocks from Miel & Urban South \u2014 natural final stop of a Saturday afternoon brewery crawl.",
+          "text": "3 blocks from Miel & Urban South — natural final stop of a Saturday afternoon brewery crawl.",
           "source_label": "r/AskNOLA",
           "source_url": "https://www.reddit.com/r/AskNOLA/comments/1ir24r3/large_group_bachelor_party_suggestions/",
           "source_type": "reddit"
@@ -6111,7 +6111,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "social_pulse": {
         "consensus": "Local Favorite",
-        "summary": "The anti-velvet-rope antidote to Hot Tin \u2014 unbeatable big-group beer garden for 12\u201318 guys."
+        "summary": "The anti-velvet-rope antidote to Hot Tin — unbeatable big-group beer garden for 12–18 guys."
       },
       "sources": [
         {
@@ -6148,7 +6148,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_day",
         "sat_night"
       ],
-      "card_pro": "Sprawling open-air beer garden 3 blocks from Miel/Urban South \u2014 easiest 18-guy walk-in bar.",
+      "card_pro": "Sprawling open-air beer garden 3 blocks from Miel/Urban South — easiest 18-guy walk-in bar.",
       "card_catch": "Mostly outdoor (rain/heat exposure before sunset) and a 10-min Uber from Quarter/CBD."
     },
     {
@@ -6158,12 +6158,12 @@ window.NOLA_SCOUT_DATA = {
         "Eat"
       ],
       "name": "Jewel of the South",
-      "subtitle": "James Beard Award winner for Outstanding Bar in America \u2014 intimate 1830s Quarter tavern & courtyard",
+      "subtitle": "James Beard Award winner for Outstanding Bar in America — intimate 1830s Quarter tavern & courtyard",
       "neighborhood": "French Quarter (1026 St Louis St)",
       "cluster": "French Quarter",
       "official_url": "https://www.jewelnola.com/",
       "verified_date": "2026-12-27",
-      "hours": "Wed\u2013Sun 5:00 PM \u2013 11:00 PM (Closed Mon & Tue)",
+      "hours": "Wed–Sun 5:00 PM – 11:00 PM (Closed Mon & Tue)",
       "next_step": "Save strictly for a 4-6 guy cocktail-nerd splinter group (or inquire full courtyard private buyout).",
       "price_pp": {
         "12": 60,
@@ -6176,7 +6176,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "breaks",
           "label": "Too Intimate for 12",
-          "detail": "Tiny historic tavern \u2014 regular reservations cap small parties; 12 unannounced won't get in."
+          "detail": "Tiny historic tavern — regular reservations cap small parties; 12 unannounced won't get in."
         },
         "15": {
           "status": "breaks",
@@ -6191,21 +6191,21 @@ window.NOLA_SCOUT_DATA = {
         "10": {
           "status": "breaks",
           "label": "Too Intimate for 10",
-          "detail": "Tiny historic tavern \u2014 regular reservations cap small parties; 12 unannounced won't get in."
+          "detail": "Tiny historic tavern — regular reservations cap small parties; 12 unannounced won't get in."
         }
       },
       "facts": {
         "bar_type": "James Beard #1 Craft Cocktail Tavern",
-        "peak_window": "5:30 PM \u2013 10:30 PM",
+        "peak_window": "5:30 PM – 10:30 PM",
         "entry_policy": "Reservations strongly recommended (max ~6 online)",
         "group_entry_12": "Not feasible without private event buyout",
         "group_entry_18": "Impossible walk-in",
         "outdoor_vs_ac": "Tiny AC parlor + intimate Creole courtyard",
-        "dress_or_age": "21+ \u00b7 Smart casual"
+        "dress_or_age": "21+ · Smart casual"
       },
       "catches": [
         {
-          "text": "Tiny historic cottage \u2014 included here specifically to warn you NOT to march 12-18 guys up to the door.",
+          "text": "Tiny historic cottage — included here specifically to warn you NOT to march 12-18 guys up to the door.",
           "source_label": "Jewel of the South",
           "source_url": "https://www.jewelnola.com/",
           "source_type": "official"
@@ -6219,7 +6219,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "pros": [
         {
-          "text": "Literally won the James Beard Award for Best Bar in the US \u2014 world-class Brandy Crusta & small plates if 4 guys split off.",
+          "text": "Literally won the James Beard Award for Best Bar in the US — world-class Brandy Crusta & small plates if 4 guys split off.",
           "source_label": "The Infatuation",
           "source_url": "https://www.theinfatuation.com/new-orleans/guides/best-new-orleans-bars",
           "source_type": "infatuation"
@@ -6232,8 +6232,8 @@ window.NOLA_SCOUT_DATA = {
         }
       ],
       "social_pulse": {
-        "consensus": "Viral \u2014 Watch the Catch",
-        "summary": "World's-best cocktail nerd gem \u2014 awesome for a 4-guy side quest, hard no for the full 12\u201318 crew."
+        "consensus": "Viral — Watch the Catch",
+        "summary": "World's-best cocktail nerd gem — awesome for a 4-guy side quest, hard no for the full 12–18 crew."
       },
       "sources": [
         {
@@ -6273,8 +6273,8 @@ window.NOLA_SCOUT_DATA = {
         "fri_night",
         "sat_night"
       ],
-      "card_pro": "James Beard #1 Bar in America \u2014 world-class cocktails if 3\u20135 guys split off for 1 drink.",
-      "card_catch": "Tiny historic cottage breaks for 10\u201318 (included specifically so you don't march 18 guys there)."
+      "card_pro": "James Beard #1 Bar in America — world-class cocktails if 3–5 guys split off for 1 drink.",
+      "card_catch": "Tiny historic cottage breaks for 10–18 (included specifically so you don't march 18 guys there)."
     },
     {
       "id": "preservation-hall",
@@ -6283,19 +6283,19 @@ window.NOLA_SCOUT_DATA = {
         "Day"
       ],
       "name": "Preservation Hall",
-      "subtitle": "Intimate 1961 French Quarter acoustic jazz sanctuary \u2014 45-min sets with zero microphones & pure NOLA soul",
+      "subtitle": "Intimate 1961 French Quarter acoustic jazz sanctuary — 45-min sets with zero microphones & pure NOLA soul",
       "neighborhood": "French Quarter (726 St. Peter St)",
       "cluster": "French Quarter",
       "official_url": "https://www.preservationhall.com/",
       "verified_date": "2026-12-27",
-      "hours": "Nightly 45-min sets ~5:00 PM \u2013 10:30 PM (confirm ticket release)",
-      "next_step": "Buy reserved advance Big Shot / seated tickets together weeks ahead (or price a private afternoon set for 15\u201318).",
+      "hours": "Nightly 45-min sets ~5:00 PM – 10:30 PM (confirm ticket release)",
+      "next_step": "Buy reserved advance Big Shot / seated tickets together weeks ahead (or price a private afternoon set for 15–18).",
       "price_pp": {
         "10": 50,
         "12": 50,
         "15": 50,
         "18": 50,
-        "basis": "Advance reserved tickets (~$45-55/pp; NO bar inside \u2014 bring a plastic go-cup!)"
+        "basis": "Advance reserved tickets (~$45-55/pp; NO bar inside — bring a plastic go-cup!)"
       },
       "fit": {
         "10": {
@@ -6311,22 +6311,22 @@ window.NOLA_SCOUT_DATA = {
         "15": {
           "status": "conditional",
           "label": "Book Early / Private Set",
-          "detail": "Tiny room (~100 total capacity) \u2014 lock advance tickets 4+ weeks out so everyone gets the same showtime."
+          "detail": "Tiny room (~100 total capacity) — lock advance tickets 4+ weeks out so everyone gets the same showtime."
         },
         "18": {
           "status": "conditional",
           "label": "Buy Early or Private",
-          "detail": "18 is ~20% of the whole room \u2014 never line up GA; book advance tickets together or inquire private 45-min set."
+          "detail": "18 is ~20% of the whole room — never line up GA; book advance tickets together or inquire private 45-min set."
         }
       },
       "facts": {
         "bar_type": "Historic Acoustic Traditional Jazz Hall",
-        "peak_window": "6:00 PM \u2013 9:30 PM (45-min sets \u2014 ideal before Frenchmen or dinner)",
+        "peak_window": "6:00 PM – 9:30 PM (45-min sets — ideal before Frenchmen or dinner)",
         "entry_policy": "Advance reserved tickets strongly recommended (GA line can be 45+ min)",
         "group_entry_12": "Easy with advance reserved tickets",
         "group_entry_18": "Requires early bulk ticket purchase or private buyout inquiry",
-        "outdoor_vs_ac": "Tiny historic room (AC installed, still cozy/packed \u2014 NO bar or restrooms inside!)",
-        "dress_or_age": "All ages \u00b7 Casual \u00b7 Plastic go-cups allowed inside!"
+        "outdoor_vs_ac": "Tiny historic room (AC installed, still cozy/packed — NO bar or restrooms inside!)",
+        "dress_or_age": "All ages · Casual · Plastic go-cups allowed inside!"
       },
       "valid_slots": [
         "thu_night",
@@ -6334,10 +6334,10 @@ window.NOLA_SCOUT_DATA = {
         "sat_night"
       ],
       "card_pro": "Unforgettable 45-min acoustic NOLA jazz set right off Bourbon/Royal; plastic go-cups allowed.",
-      "card_catch": "Tiny room with NO bar inside \u2014 must buy advance reserved tickets together (never wait in GA line).",
+      "card_catch": "Tiny room with NO bar inside — must buy advance reserved tickets together (never wait in GA line).",
       "pros": [
         {
-          "text": "Bucket-list 45-minute authentic New Orleans jazz experience \u2014 short enough to slot cleanly between dinner and bars.",
+          "text": "Bucket-list 45-minute authentic New Orleans jazz experience — short enough to slot cleanly between dinner and bars.",
           "source_label": "Preservation Hall Official",
           "source_url": "https://www.preservationhall.com/",
           "source_type": "official"
@@ -6351,13 +6351,13 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "No bar and no alcohol sold inside, and the historic room is tiny \u2014 GA walk-up lines eat an hour.",
+          "text": "No bar and no alcohol sold inside, and the historic room is tiny — GA walk-up lines eat an hour.",
           "source_label": "Preservation Hall Official",
           "source_url": "https://www.preservationhall.com/",
           "source_type": "official"
         },
         {
-          "text": "Quiet listening-room etiquette during the 45-min set \u2014 not a loud talking bar.",
+          "text": "Quiet listening-room etiquette during the 45-min set — not a loud talking bar.",
           "source_label": "Preservation Hall Official",
           "source_url": "https://www.preservationhall.com/",
           "source_type": "official"
@@ -6403,13 +6403,13 @@ window.NOLA_SCOUT_DATA = {
         "Eat"
       ],
       "name": "Bayou Beer Garden",
-      "subtitle": "Sprawling Mid-City sports bar & beer garden \u2014 huge patios, dozens of TVs, and effortless 18-guy walk-in",
+      "subtitle": "Sprawling Mid-City sports bar & beer garden — huge patios, dozens of TVs, and effortless 18-guy walk-in",
       "neighborhood": "Mid-City (326 N Norman C Francis Pkwy)",
       "cluster": "Mid-City",
       "official_url": "https://www.bayoubeergarden.com/",
       "verified_date": "2026-12-27",
-      "hours": "Daily 11:00 AM \u2013 2:00 AM (kitchen open late)",
-      "next_step": "No booking needed \u2014 #1 call for watching Saturday college football or Sunday Saints games with 12\u201318 guys.",
+      "hours": "Daily 11:00 AM – 2:00 AM (kitchen open late)",
+      "next_step": "No booking needed — #1 call for watching Saturday college football or Sunday Saints games with 12–18 guys.",
       "price_pp": {
         "10": 38,
         "12": 38,
@@ -6441,12 +6441,12 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Sprawling Sports Bar & Beer Garden",
-        "peak_window": "Sat College Football (11 AM \u2013 8 PM) & late nights till 2 AM",
-        "entry_policy": "Free walk-in \u00b7 21+ after evening hours",
+        "peak_window": "Sat College Football (11 AM – 8 PM) & late nights till 2 AM",
+        "entry_policy": "Free walk-in · 21+ after evening hours",
         "group_entry_12": "Effortless walk-in",
         "group_entry_18": "Effortless walk-in (plus Bayou Wine Garden next door)",
         "outdoor_vs_ac": "Large AC indoor sports bar + huge shaded courtyard",
-        "dress_or_age": "Casual \u00b7 21+"
+        "dress_or_age": "Casual · 21+"
       },
       "valid_slots": [
         "thu_night",
@@ -6456,7 +6456,7 @@ window.NOLA_SCOUT_DATA = {
         "sat_night",
         "sun_brunch"
       ],
-      "card_pro": "Massive AC + patio sports bar open till 2 AM \u2014 #1 call for football Saturdays with 18 guys.",
+      "card_pro": "Massive AC + patio sports bar open till 2 AM — #1 call for football Saturdays with 18 guys.",
       "card_catch": "12-min Uber out to Mid-City; neighborhood sports-bar vibe rather than French Quarter spectacle.",
       "pros": [
         {
@@ -6466,7 +6466,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Literally 3 minutes from Parkway Bakery and Neyow's \u2014 effortless Mid-City afternoon chain.",
+          "text": "Literally 3 minutes from Parkway Bakery and Neyow's — effortless Mid-City afternoon chain.",
           "source_label": "NewOrleans.com",
           "source_url": "https://www.neworleans.com/listing/bayou-beer-garden/37299/",
           "source_type": "official"
@@ -6474,7 +6474,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "12-min Uber from CBD/Quarter \u2014 best paired with Parkway, Toups', or Rock 'n' Bowl in Mid-City.",
+          "text": "12-min Uber from CBD/Quarter — best paired with Parkway, Toups', or Rock 'n' Bowl in Mid-City.",
           "source_label": "Bayou Beer Garden Official",
           "source_url": "https://www.bayoubeergarden.com/",
           "source_type": "official"
@@ -6523,19 +6523,19 @@ window.NOLA_SCOUT_DATA = {
       "tab": "night",
       "also_works": [],
       "name": "Tipitina's",
-      "subtitle": "Legendary 1977 Uptown funk, brass & rhythm-and-blues music hall \u2014 huge room built for loud late nights",
+      "subtitle": "Legendary 1977 Uptown funk, brass & rhythm-and-blues music hall — huge room built for loud late nights",
       "neighborhood": "Uptown (501 Napoleon Ave)",
       "cluster": "Irish Channel / Garden District",
       "official_url": "https://tipitinas.com/",
       "verified_date": "2026-12-27",
-      "hours": "Show nights typically Doors 8\u20139 PM \u00b7 Music 9:30 PM \u2013 1:30 AM (check calendar!)",
-      "next_step": "Check Tipitina's Aug/Sep 2027 concert calendar 4\u20136 weeks out (note: free Friday shows run in summer!).",
+      "hours": "Show nights typically Doors 8–9 PM · Music 9:30 PM – 1:30 AM (check calendar!)",
+      "next_step": "Check Tipitina's Aug/Sep 2027 concert calendar 4–6 weeks out (note: free Friday shows run in summer!).",
       "price_pp": {
         "10": 52,
         "12": 52,
         "15": 52,
         "18": 52,
-        "basis": "Show ticket ($20\u2013$35; summer Fridays often free) + 3-4 drinks + Uber"
+        "basis": "Show ticket ($20–$35; summer Fridays often free) + 3-4 drinks + Uber"
       },
       "fit": {
         "10": {
@@ -6546,7 +6546,7 @@ window.NOLA_SCOUT_DATA = {
         "12": {
           "status": "works",
           "label": "Big Music Hall",
-          "detail": "Zero table minimums \u2014 grab balcony rail spots or hit the floor."
+          "detail": "Zero table minimums — grab balcony rail spots or hit the floor."
         },
         "15": {
           "status": "works",
@@ -6561,19 +6561,19 @@ window.NOLA_SCOUT_DATA = {
       },
       "facts": {
         "bar_type": "Legendary Live Funk & Brass Music Venue",
-        "peak_window": "9:30 PM \u2013 1:30 AM (calendar-dependent!)",
+        "peak_window": "9:30 PM – 1:30 AM (calendar-dependent!)",
         "entry_policy": "Ticketed shows (buy online ahead); Free Fridays series runs in summer",
         "group_entry_12": "Easy GA admission",
         "group_entry_18": "Easy GA admission (800+ cap)",
         "outdoor_vs_ac": "Indoor AC concert hall (gets sweaty when packed!)",
-        "dress_or_age": "18+/21+ (varies by show) \u00b7 Totally casual"
+        "dress_or_age": "18+/21+ (varies by show) · Totally casual"
       },
       "valid_slots": [
         "thu_night",
         "fri_night",
         "sat_night"
       ],
-      "card_pro": "Iconic NOLA funk/brass hall (800+ cap) \u2014 zero friction for 18 guys; summer Fridays often free.",
+      "card_pro": "Iconic NOLA funk/brass hall (800+ cap) — zero friction for 18 guys; summer Fridays often free.",
       "card_catch": "Calendar-dependent (not open every night) and a 12-min Uber Uptown away from Frenchmen/Quarter.",
       "pros": [
         {
@@ -6583,7 +6583,7 @@ window.NOLA_SCOUT_DATA = {
           "source_type": "official"
         },
         {
-          "text": "Huge 800-person room means zero door squeeze for 18 guys \u2014 plus famous Free Fridays summer concert series in August.",
+          "text": "Huge 800-person room means zero door squeeze for 18 guys — plus famous Free Fridays summer concert series in August.",
           "source_label": "Tipitina's Official",
           "source_url": "https://tipitinas.com/",
           "source_type": "official"
@@ -6591,7 +6591,7 @@ window.NOLA_SCOUT_DATA = {
       ],
       "catches": [
         {
-          "text": "Only open on scheduled show nights \u2014 check the exact weekend calendar once dates lock.",
+          "text": "Only open on scheduled show nights — check the exact weekend calendar once dates lock.",
           "source_label": "Tipitina's Official",
           "source_url": "https://tipitinas.com/",
           "source_type": "official"
@@ -6634,6 +6634,246 @@ window.NOLA_SCOUT_DATA = {
         "photos/tipitinas_2.jpg",
         "photos/tipitinas_3.jpg"
       ]
+    },
+    {
+      "id": "clesis-seafood",
+      "tab": "eat",
+      "also_works": [
+        "day"
+      ],
+      "name": "Clesi's Seafood Restaurant & Catering",
+      "subtitle": "Mid-City Boiled Gulf Shrimp, Blue Crabs & Outdoor Courtyard Patio",
+      "neighborhood": "Mid-City (4323 Bienville St)",
+      "cluster": "Mid-City",
+      "official_url": "https://www.clesicatering.com/",
+      "verified_date": "2026-12-28",
+      "hours": "Mon–Thu 11:00am–9:00pm, Fri–Sat 11:00am–10:00pm, Sun 11:00am–9:00pm",
+      "next_step": "Call (504) 909-0108 or book courtyard/event space ahead for 10–18; confirm wild Gulf shrimp & blue crab boil trays for Aug/Sep.",
+      "price_pp": {
+        "10": 55,
+        "12": 55,
+        "15": 58,
+        "18": 58,
+        "basis": "Boiled Gulf white shrimp & blue crab trays + oysters + beers + tax/tip"
+      },
+      "fit": {
+        "10": {
+          "status": "works",
+          "label": "Fits 10 (Patio / Group Table)",
+          "detail": "Courtyard patio & indoor tables handle 10 cleanly with call-ahead reservation."
+        },
+        "12": {
+          "status": "works",
+          "label": "Fits 12 (Patio / Group Table)",
+          "detail": "Popular group seafood boil patio; reserve courtyard section in advance."
+        },
+        "15": {
+          "status": "works",
+          "label": "Fits 15 (Courtyard Event)",
+          "detail": "Dedicated private/semi-private courtyard space accommodates 15–18 with boil platters."
+        },
+        "18": {
+          "status": "works",
+          "label": "Fits 18 (Courtyard Event)",
+          "detail": "Easy full-squad sit-down seafood boil with zero cleanup back at the hotel."
+        }
+      },
+      "facts": {
+        "cuisine": "Louisiana Seafood Boil (Wild Gulf Shrimp, Blue Crabs, Oysters, Po-Boys)",
+        "meal_slots": "Lunch & Dinner daily (open Thu–Sun)",
+        "max_regular_table": "10–12 call-ahead; 15–18+ via courtyard/private event inquiry",
+        "pdr_capacity": "Dedicated courtyard & private event spaces for 15–50+",
+        "min_spend": "Standard menu/trays for 10–12; custom boil package quote for 15–18+",
+        "gratuity_tax": "~10.2% tax + 20% large-party gratuity",
+        "booking_window": "Call 2–4 weeks ahead for 10–18 courtyard seating",
+        "noise_vibe": "Relaxed backyard courtyard with string lights, zero dress code"
+      },
+      "catches": [
+        {
+          "text": "10 min Uber XL each way from CBD/Quarter to Mid-City — not walkable.",
+          "source_label": "OSRM Route",
+          "source_url": "https://www.clesicatering.com/"
+        },
+        {
+          "text": "Live Louisiana crawfish is off-season in Aug/Sep — order peak wild Gulf white shrimp, blue crabs, and chargrilled oysters instead.",
+          "source_label": "Seasonality Check",
+          "source_url": "https://www.clesicatering.com/"
+        },
+        {
+          "text": "Courtyard patio is outdoor/open-air — confirm covered/indoor fallback in Aug/Sep heat or afternoon storms.",
+          "source_label": "Clesi's",
+          "source_url": "https://www.clesicatering.com/"
+        }
+      ],
+      "pros": [
+        {
+          "text": "Delivers the full Louisiana seafood boil experience on a relaxed string-lit courtyard with zero hotel kitchen/mess drama.",
+          "source_label": "Clesi's",
+          "source_url": "https://www.clesicatering.com/"
+        },
+        {
+          "text": "Open 7 days a week including Sundays, and works whether you stay in a hotel (no kitchen) or a suite.",
+          "source_label": "Clesi's Hours",
+          "source_url": "https://www.clesicatering.com/"
+        },
+        {
+          "text": "Handles 10–18 guys easily with boiled trays, raw/chargrilled oysters, and cold beer at ~$55/pp.",
+          "source_label": "Clesi's Events",
+          "source_url": "https://www.clesicatering.com/private-events"
+        }
+      ],
+      "social_pulse": {
+        "consensus": "Local & TikTok Boil Staple",
+        "summary": "Mid-City's go-to outdoor patio boil spot for groups wanting trays of Gulf shrimp, blue crabs, and oysters without hosting cleanup."
+      },
+      "sources": [
+        {
+          "label": "Clesi's Official Site",
+          "url": "https://www.clesicatering.com/"
+        },
+        {
+          "label": "Clesi's Private Events",
+          "url": "https://www.clesicatering.com/private-events"
+        }
+      ],
+      "scores": {
+        "food_quality": 90,
+        "group_fit": 94,
+        "atmosphere_energy": 90,
+        "lower_cost": 92,
+        "booking_ease": 88
+      },
+      "lat": 29.97822,
+      "lon": -90.10189,
+      "address": "4323 Bienville St, New Orleans, LA 70119",
+      "photos": [
+        "photos/clesis-seafood-1.jpg",
+        "photos/clesis-seafood-2.jpg"
+      ],
+      "valid_slots": [
+        "thu_night",
+        "fri_day",
+        "fri_dinner",
+        "sat_day",
+        "sat_dinner",
+        "sun_brunch"
+      ],
+      "card_pro": "String-lit Mid-City boil patio for Gulf shrimp, blue crabs & oysters — zero hotel cleanup.",
+      "card_catch": "10 min Uber to Mid-City; crawfish off-season in Aug/Sep (order Gulf shrimp & crabs)."
+    },
+    {
+      "id": "atchafalaya",
+      "tab": "eat",
+      "also_works": [],
+      "name": "Atchafalaya",
+      "subtitle": "Irish Channel Cottage Brunch & Legendary DIY Bloody Mary Bar",
+      "neighborhood": "Irish Channel / Garden District (901 Louisiana Ave)",
+      "cluster": "Irish Channel / Garden District",
+      "official_url": "https://www.atchafalayarestaurant.com/",
+      "verified_date": "2026-12-28",
+      "hours": "Brunch Thu–Mon ~10:00am–2:30pm; Dinner Wed–Sun 5:30pm–9:30pm (verify seasonal Aug/Sep schedule)",
+      "next_step": "Contact Atchafalaya private dining early for 10–18 brunch (inquire about semi-private poker room vs split tables).",
+      "price_pp": {
+        "10": 62,
+        "12": 62,
+        "15": 68,
+        "18": 68,
+        "basis": "Creole brunch entree + DIY Bloody Mary Bar + coffee/beignets + tax/tip"
+      },
+      "fit": {
+        "10": {
+          "status": "works",
+          "label": "Fits 10 (Book Ahead)",
+          "detail": "Cozy cottage layout; reserve well ahead or request semi-private space for 10."
+        },
+        "12": {
+          "status": "works",
+          "label": "Fits 12 (Semi-Private / Early)",
+          "detail": "Fits 12 via early private/semi-private booking (e.g., poker room area)."
+        },
+        "15": {
+          "status": "conditional",
+          "label": "Private Room / Split (15)",
+          "detail": "Intimate cottage footprint; 15 requires formal private dining arrangement or split tables."
+        },
+        "18": {
+          "status": "conditional",
+          "label": "Private Room Required (18)",
+          "detail": "Cannot walk in or standard-book 18; requires private dining contract well ahead."
+        }
+      },
+      "facts": {
+        "cuisine": "Contemporary Creole-Cajun Brunch & Dinner",
+        "meal_slots": "Weekend Brunch (flagship) & Dinner",
+        "max_regular_table": "6–8 standard online; 10–18 via restaurant/private dining inquiry",
+        "pdr_capacity": "Two intimate private/semi-private spaces (poker room / reception setups up to ~30)",
+        "min_spend": "Standard brunch check (~$60/pp) for 10–12; custom minimum for private buyout",
+        "gratuity_tax": "~10.2% tax + 20% group gratuity",
+        "booking_window": "Book 45–60 days out for weekend brunch",
+        "noise_vibe": "Charming 1800s cottage with live weekend acoustic/jazz brunch music"
+      },
+      "catches": [
+        {
+          "text": "Cozy 1800s residential cottage footprint — 15–18 requires formal private/semi-private dining coordination well in advance.",
+          "source_label": "Atchafalaya",
+          "source_url": "https://www.atchafalayarestaurant.com/private-dining"
+        },
+        {
+          "text": "8–10 min Uber XL from CBD/Warehouse to Irish Channel (pairs naturally with Tchoupitoulas breweries right after).",
+          "source_label": "OSRM Route",
+          "source_url": "https://www.atchafalayarestaurant.com/"
+        }
+      ],
+      "pros": [
+        {
+          "text": "Famous build-your-own Bloody Mary Bar (hot sauces, pickled veggies, bacon, house mixes) + elevated Creole brunch (shrimp & grits, duck hash).",
+          "source_label": "Atchafalaya Brunch",
+          "source_url": "https://www.atchafalayarestaurant.com/brunch"
+        },
+        {
+          "text": "Live music on weekend brunches and sits right next to Magazine St / Irish Channel breweries for an effortless Saturday flow.",
+          "source_label": "Atchafalaya",
+          "source_url": "https://www.atchafalayarestaurant.com/"
+        }
+      ],
+      "social_pulse": {
+        "consensus": "Infatuation & Reddit Brunch Anchor",
+        "summary": "Consistently named one of NOLA's best Saturday/Sunday Bloody Mary brunches — ideal recovery meal before an Irish Channel brewery afternoon."
+      },
+      "sources": [
+        {
+          "label": "Atchafalaya Official Site",
+          "url": "https://www.atchafalayarestaurant.com/"
+        },
+        {
+          "label": "Atchafalaya Private Dining",
+          "url": "https://www.atchafalayarestaurant.com/private-dining"
+        }
+      ],
+      "scores": {
+        "food_quality": 93,
+        "group_fit": 78,
+        "atmosphere_energy": 92,
+        "lower_cost": 84,
+        "booking_ease": 74
+      },
+      "lat": 29.92134,
+      "lon": -90.08769,
+      "address": "901 Louisiana Ave, New Orleans, LA 70115",
+      "photos": [
+        "photos/atchafalaya-1.jpg",
+        "photos/atchafalaya-2.jpg",
+        "photos/atchafalaya-3.jpg"
+      ],
+      "valid_slots": [
+        "fri_day",
+        "sat_day",
+        "sun_brunch",
+        "fri_dinner",
+        "sat_dinner"
+      ],
+      "card_pro": "Iconic DIY Bloody Mary bar + Creole brunch in an Irish Channel cottage with weekend music.",
+      "card_catch": "Intimate cottage footprint — reserve 45–60 days out; 15–18 needs private/semi-private setup."
     }
   ],
   "routes": {
@@ -6924,6 +7164,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 10,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 4.16,
+        "walk_min": 83,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.36,
+        "walk_min": 47,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "the-revelry": {
@@ -7213,6 +7467,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 9,
         "mode": "ride",
         "late_note": "Ride late night (2-3 Uber XLs)"
+      },
+      "clesis-seafood": {
+        "walk_mi": 4.14,
+        "walk_min": 83,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 1.98,
+        "walk_min": 40,
+        "ride_min": 7,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "888-baronne": {
@@ -7502,6 +7770,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 10,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.85,
+        "walk_min": 77,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.37,
+        "walk_min": 47,
+        "ride_min": 8,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "nopsi-hotel": {
@@ -7791,6 +8073,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 12,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 2.84,
+        "walk_min": 57,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 3.15,
+        "walk_min": 63,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "the-barnett": {
@@ -8080,6 +8376,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 11,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.1,
+        "walk_min": 62,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.78,
+        "walk_min": 56,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "virgin-hotels": {
@@ -8369,6 +8679,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 11,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.13,
+        "walk_min": 63,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.77,
+        "walk_min": 55,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "residence-inn-cbd": {
@@ -8658,6 +8982,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 11,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.15,
+        "walk_min": 63,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.7,
+        "walk_min": 54,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "the-eliza-jane": {
@@ -8947,6 +9285,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 12,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.26,
+        "walk_min": 65,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.64,
+        "walk_min": 53,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "hotel-monteleone": {
@@ -9236,6 +9588,20 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 12,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 2.84,
+        "walk_min": 57,
+        "ride_min": 9,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 2.97,
+        "walk_min": 59,
+        "ride_min": 10,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     },
     "hotel-provincial": {
@@ -9525,7 +9891,201 @@ window.NOLA_SCOUT_DATA = {
         "ride_min": 16,
         "mode": "ride",
         "late_note": "2-3 Uber XLs"
+      },
+      "clesis-seafood": {
+        "walk_mi": 3.28,
+        "walk_min": 66,
+        "ride_min": 11,
+        "mode": "ride",
+        "late_note": "Uber XL recommended (Mid-City)"
+      },
+      "atchafalaya": {
+        "walk_mi": 3.69,
+        "walk_min": 74,
+        "ride_min": 14,
+        "mode": "ride",
+        "late_note": "Uber XL or St. Charles streetcar + walk (Irish Channel)"
       }
     }
-  }
+  },
+  "prior_page_map": [
+    {
+      "letter": "A",
+      "prior_name": "The Downtown Group Suites",
+      "summary": "Broken out into real bookable Warehouse/CBD multi-suite properties on the Stay tab.",
+      "active_ids": [
+        "hotel-perle",
+        "the-revelry",
+        "888-baronne"
+      ],
+      "ruled_out_ids": []
+    },
+    {
+      "letter": "B",
+      "prior_name": "The Historic Courtyard Suites",
+      "summary": "Represented by Hotel Provincial (scales cleanly to 18 with hotel bag hold) and Hotel Monteleone. Licensed B&B compounds cap out at 12–13 beds.",
+      "active_ids": [
+        "hotel-provincial",
+        "hotel-monteleone"
+      ],
+      "ruled_out_ids": [
+        "creole-complex-bnb"
+      ]
+    },
+    {
+      "letter": "C",
+      "prior_name": "The Quarter-Edge Brick Lofts",
+      "summary": "Split during audit: 888 Baronne (whose 7 actual brick-loft photos were on Base C) stays active, joined by legal Canal-edge hotels Residence Inn St. Charles & The Eliza Jane. Roami at Factors Row was RULED OUT for its $1,000 no-gathering eviction clause.",
+      "active_ids": [
+        "888-baronne",
+        "residence-inn-cbd",
+        "the-eliza-jane"
+      ],
+      "ruled_out_ids": [
+        "roami-factors-row"
+      ]
+    }
+  ],
+  "audited_out": [
+    {
+      "id": "roami-factors-row",
+      "name": "Roami at Factors Row",
+      "tab": "stay",
+      "status": "Ruled out (House Rules)",
+      "prior_ref": "Was half of Base C ('The Quarter-Edge Brick Lofts') on the earlier vibe selector",
+      "reason": "Official Roami House Rules strictly prohibit events, parties, and gatherings of any kind with a $1,000 fine and immediate eviction without refund, enforce 9pm quiet hours with noise sensors, ban unregistered visitors, and rely on sofa beds in their 5-bed unit.",
+      "replacement_ids": [
+        "888-baronne",
+        "residence-inn-cbd",
+        "the-eliza-jane"
+      ],
+      "source_label": "Roami House Rules",
+      "source_url": "https://www.roami.com/house-rules"
+    },
+    {
+      "id": "residential-airbnb-str",
+      "name": "Residential Airbnb / VRBO Houses",
+      "tab": "stay",
+      "status": "Ruled out (City Law)",
+      "prior_ref": "Excluded across all rounds",
+      "reason": "Orleans Parish residential short-term rental law caps residential STRs at 6 guests and requires a live-in owner — unlicensed large-group houses risk city enforcement cancellations before arrival.",
+      "replacement_ids": [
+        "hotel-perle",
+        "the-revelry",
+        "888-baronne"
+      ],
+      "source_label": "City of New Orleans STR",
+      "source_url": "https://nola.gov/next/short-term-rentals/home/"
+    },
+    {
+      "id": "mint-house-riverside",
+      "name": "Mint House New Orleans–Riverside",
+      "tab": "stay",
+      "status": "Cut (Unverified)",
+      "prior_ref": "Evaluated during Round 2 housing sweep",
+      "reason": "Exact street address and commercial lodging permit were unresolved across public records, and no published 12–18 separate-bed layout or group common room exists.",
+      "replacement_ids": [
+        "residence-inn-cbd",
+        "hotel-perle"
+      ],
+      "source_label": "New Orleans CityBusiness",
+      "source_url": "https://neworleanscitybusiness.com/"
+    },
+    {
+      "id": "creole-complex-bnb",
+      "name": "The Creole Complex B&B",
+      "tab": "stay",
+      "status": "Cut (Caps at 12–13)",
+      "prior_ref": "Cited in Base B planner notes",
+      "reason": "Caps out around 12–13 beds (breaks if 15–18 RSVP) and lacks hotel front-desk Sunday luggage storage. Hotel Provincial delivers the same historic brick courtyard archetype and scales cleanly to 18.",
+      "replacement_ids": [
+        "hotel-provincial"
+      ],
+      "source_label": "Hotel Provincial",
+      "source_url": "https://www.hotelprovincial.com/"
+    },
+    {
+      "id": "bevi-seafood",
+      "name": "Bevi Seafood Co.",
+      "tab": "eat",
+      "status": "Ruled out (Closed)",
+      "prior_ref": "Listed on earlier vibe selector boil anchor",
+      "reason": "Permanently closed its Mid-City brick-and-mortar storefront in 2023 (only ran limited spring crawfish pop-ups; unavailable in Aug/Sep). Replaced by Clesi's Seafood patio and the In-Suite Boil option.",
+      "replacement_ids": [
+        "clesis-seafood",
+        "in-suite-boil-chef"
+      ],
+      "source_label": "Hoodline NOLA",
+      "source_url": "https://www.clesicatering.com/"
+    },
+    {
+      "id": "coops-place",
+      "name": "Coop's Place",
+      "tab": "eat",
+      "status": "Splinter only (Too small)",
+      "prior_ref": "Mentioned on earlier vibe selector jambalaya anchor",
+      "reason": "Great rabbit & sausage jambalaya, but a tiny gritty tavern with zero reservations that cannot seat 10–18 guys together. Fine for 3–4 guys splitting off; use Napoleon House or Cochon for full-group meals.",
+      "replacement_ids": [
+        "napoleon-house",
+        "cochon"
+      ],
+      "source_label": "Napoleon House",
+      "source_url": "https://www.napoleonhouse.com/"
+    },
+    {
+      "id": "domilises-poboy",
+      "name": "Domilise's Po-Boy & Bar",
+      "tab": "eat",
+      "status": "Cut (Closed Sun / Tiny)",
+      "prior_ref": "Evaluated during Round 2 food sweep",
+      "reason": "Closed Sundays, tiny ~20-seat Uptown room, and 20+ min ride from CBD. Parkway Bakery is open Sundays with a big patio that absorbs 10–18 guys easily.",
+      "replacement_ids": [
+        "parkway-bakery"
+      ],
+      "source_label": "Parkway Bakery",
+      "source_url": "https://parkwaypoorboys.com/"
+    },
+    {
+      "id": "bar-tonique",
+      "name": "Bar Tonique",
+      "tab": "night",
+      "status": "Splinter only (Too small)",
+      "prior_ref": "Mentioned on earlier vibe selector Bloody Mary notes",
+      "reason": "Legendary Saturday Bacon Bloody Mary on N. Rampart, but an intimate ~4-person-per-table cocktail room that cannot fit 12–18 guys at once. Great for a 3–4 guy detour; use Atchafalaya for group Bloody Mary brunch.",
+      "replacement_ids": [
+        "atchafalaya",
+        "erin-rose"
+      ],
+      "source_label": "Atchafalaya",
+      "source_url": "https://www.atchafalayarestaurant.com/"
+    },
+    {
+      "id": "maple-leaf-bar",
+      "name": "Maple Leaf Bar",
+      "tab": "night",
+      "status": "Cut (Far Uptown)",
+      "prior_ref": "Evaluated during Round 2 nightlife sweep",
+      "reason": "Iconic Uptown live music room, but 25 min each way from CBD/Quarter. Frenchmen Street and Tipitina's cover live brass & funk with far easier group logistics.",
+      "replacement_ids": [
+        "frenchmen-street",
+        "tipitinas"
+      ],
+      "source_label": "Tipitina's",
+      "source_url": "https://www.tipitinas.com/"
+    },
+    {
+      "id": "private-mini-second-line",
+      "name": "Private Mini Second-Line Parade",
+      "tab": "day",
+      "status": "Cut by Joe",
+      "prior_ref": "Removed from earlier vibe selector",
+      "reason": "Explicitly cut per Joe's feedback as gimmicky/over-produced; experience live brass organically on Frenchmen Street or at Preservation Hall instead.",
+      "replacement_ids": [
+        "frenchmen-street",
+        "preservation-hall"
+      ],
+      "source_label": "Preservation Hall",
+      "source_url": "https://www.preservationhall.com/"
+    }
+  ]
 };
