@@ -51,15 +51,19 @@
 
     <aside class="mappane" id="mapPane" aria-label="Interactive New Orleans map">
       <div class="map-overlay-top">
-        <label class="map-pill"><input type="checkbox" id="chkAllPins" /> All categories</label>
-        <button type="button" class="map-pill" id="btnRecenter">Recenter on Base</button>
+        <div class="map-pills-left">
+          <label class="map-pill"><input type="checkbox" id="chkZones" checked /> Areas &amp; streets</label>
+          <label class="map-pill"><input type="checkbox" id="chkAllPins" /> All categories</label>
+        </div>
+        <button type="button" class="map-pill" id="btnRecenter">Recenter</button>
       </div>
       <div id="map"></div>
       <div class="map-legend" aria-hidden="true">
         <span><i style="background:#174a3a"></i>Base / In</span>
         <span><i style="background:#9e6216"></i>Maybe</span>
         <span><i style="background:#2e3431"></i>Unrated</span>
-        <span>Rings: 10 and 20 min walk</span>
+        <span>Rings: 10 &amp; 20 min walk</span>
+        <span>Shaded: neighborhoods &amp; key streets</span>
       </div>
     </aside>
   </main>

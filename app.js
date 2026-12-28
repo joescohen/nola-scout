@@ -84,6 +84,7 @@
     cluster: "all",
     sort: "score",
     q: "",
+    showZones: true,
     showAllPins: false,
     triage: {}, // placeId -> "in" | "maybe" | "out"
     tray: {},   // slotId -> placeId
@@ -284,10 +285,131 @@
   }
 
   // ---- LEAFLET MAP ----
+  const NOLA_ZONES = [
+    {
+      name: "French Quarter",
+      short: "French Quarter",
+      cluster: "French Quarter",
+      color: "#b07617",
+      vibe: "Historic core · Bourbon, Royal & classic Creole dining",
+      verdict: "Highest walkability for classic NOLA bars, oysters, and balconies. Hardest curb pickup for 3-4 Uber XLs — walk to Canal St or Rampart to hail rides.",
+      labelPos: [29.9612, -90.0666],
+      coords: [[29.9502, -90.0629], [29.9562, -90.0742], [29.9660, -90.0655], [29.9606, -90.0566]],
+    },
+    {
+      name: "CBD / Warehouse District",
+      short: "CBD / Warehouse",
+      cluster: "CBD / Warehouse",
+      color: "#174a3a",
+      vibe: "Best group home base · big hotels, top restaurants, easy Ubers",
+      verdict: "Top bachelor-group home base: legal large suites & hotel blocks, Cochon/Peche/Herbsaint dinners, 5-12 min walk across Canal to the Quarter, and effortless van pickups.",
+      labelPos: [29.9476, -90.0785],
+      coords: [[29.9502, -90.0629], [29.9556, -90.0748], [29.9445, -90.0785], [29.9388, -90.0672], [29.9415, -90.0615]],
+    },
+    {
+      name: "Marigny / Frenchmen",
+      short: "Marigny / Frenchmen",
+      cluster: "Marigny / Bywater",
+      color: "#684299",
+      vibe: "Live brass & jazz corridor · less touristy than Bourbon",
+      verdict: "Best late-night live music stretch in town (Spotted Cat, d.b.a., Blue Nile, Paladar 511). Walkable from the lower Quarter or a 6-8 min Uber from CBD.",
+      labelPos: [29.9654, -90.0528],
+      coords: [[29.9606, -90.0566], [29.9668, -90.0642], [29.9685, -90.0510], [29.9620, -90.0490]],
+    },
+    {
+      name: "Garden District / Irish Channel",
+      short: "Garden Dist. / Irish Ch.",
+      cluster: "Irish Channel / Garden District",
+      color: "#1e7278",
+      vibe: "Daytime patios, breweries, Magazine St & Commander's",
+      verdict: "Best daytime hangout zone: Tchoup Yard, Miel/Urban South breweries, Hot Tin rooftop, and Commander's Palace. 10-14 min Uber or St. Charles streetcar from CBD.",
+      labelPos: [29.9278, -90.0802],
+      coords: [[29.9412, -90.0740], [29.9385, -90.0652], [29.9168, -90.0958], [29.9268, -90.0985]],
+    },
+    {
+      name: "Bywater",
+      short: "Bywater",
+      cluster: "Marigny / Bywater",
+      color: "#a85232",
+      vibe: "Chill daytime patios · Bacchanal, Parleaux & The Joint BBQ",
+      verdict: "Laid-back afternoon oasis past the railroad tracks: Bacchanal Wine backyard, Parleaux Beer Lab, and The Joint BBQ. 10-12 min Uber from CBD.",
+      labelPos: [29.9632, -90.0398],
+      coords: [[29.9620, -90.0490], [29.9685, -90.0510], [29.9665, -90.0305], [29.9588, -90.0310]],
+    },
+    {
+      name: "Mid-City",
+      short: "Mid-City",
+      cluster: "Mid-City",
+      color: "#425b78",
+      vibe: "Local eats & Bayou St. John · Parkway Po-Boys & Toups'",
+      verdict: "Worth a daytime Uber (12-15 min from CBD) for Parkway Bakery po-boys, Toups' Meatery, or wrong-side-of-town hangover food away from Quarter crowds.",
+      labelPos: [29.9720, -90.1005],
+      coords: [[29.9635, -90.0880], [29.9785, -90.0880], [29.9785, -90.1060], [29.9635, -90.1180]],
+    },
+  ];
+
+  const NOLA_STREETS = [
+    {
+      name: "Bourbon St",
+      role: "Classic Quarter nightlife strip",
+      color: "#b53b27",
+      verdict: "Do it once for ~2 hours (Lafitte's Blacksmith Shop, Pat O's courtyard, or a private balcony), then pivot to Frenchmen or Royal before it gets repetitive.",
+      labelPos: [29.9593, -90.0649],
+      coords: [[29.95392, -90.06970], [29.96345, -90.06121]],
+    },
+    {
+      name: "Royal St",
+      role: "Prettiest Quarter stroll & cocktail corridor",
+      color: "#9b6316",
+      verdict: "One block off Bourbon with 10x the class: Hotel Monteleone Carousel Bar, Mr. B's Bistro, antique galleries, and daytime street jazz without the chaos.",
+      labelPos: [29.9565, -90.0659],
+      coords: [[29.95336, -90.06880], [29.96280, -90.06033]],
+    },
+    {
+      name: "Frenchmen St",
+      role: "#1 live brass, funk & jazz street",
+      color: "#673c9c",
+      verdict: "The undisputed live-music corridor (Spotted Cat, d.b.a., Blue Nile, Bamboula's). Best Friday or Saturday night anchor after dinner.",
+      labelPos: [29.9640, -90.0578],
+      coords: [[29.96165, -90.05745], [29.96459, -90.05793], [29.96685, -90.05810]],
+    },
+    {
+      name: "Canal St",
+      role: "Quarter / CBD dividing line & ride pickup",
+      color: "#425157",
+      dash: "7 6",
+      verdict: "Separates the French Quarter from CBD/Warehouse. Wide boulevard with streetcars — the cleanest curb for meeting party vans or multiple Uber XLs.",
+      labelPos: [29.9522, -90.0665],
+      coords: [[29.95025, -90.06285], [29.95336, -90.06880], [29.95625, -90.07420]],
+    },
+    {
+      name: "St. Charles Ave",
+      role: "Historic streetcar spine (CBD → Garden Dist.)",
+      color: "#174a3a",
+      verdict: "Runs past Hotel Perle, Herbsaint, and Residence Inn straight down to the Pontchartrain Hotel (Hot Tin) and Garden District mansions.",
+      labelPos: [29.9378, -90.0764],
+      coords: [[29.95295, -90.06916], [29.94299, -90.07183], [29.93524, -90.07913], [29.93064, -90.08597]],
+    },
+    {
+      name: "Magazine St",
+      role: "Warehouse dining → Garden Dist. & Irish Channel bars",
+      color: "#1a6e73",
+      verdict: "Connects flagship Warehouse dinners (Peche, Compere Lapin, Cochon nearby on Tchoupitoulas) straight down to Lower Garden District & Irish Channel bars and breweries.",
+      labelPos: [29.9396, -90.0709],
+      coords: [[29.95192, -90.06728], [29.94661, -90.06863], [29.93927, -90.07107], [29.93422, -90.07231], [29.92945, -90.07681], [29.92602, -90.08251]],
+    },
+  ];
+
   let map = null;
+  let overlaysLayer = null;
   let markersLayer = null;
   let ringsLayer = null;
   const markerById = {};
+
+  function syncZoomClass() {
+    if (!map) return;
+    map.getContainer().classList.toggle("zoom-far", map.getZoom() < 13);
+  }
 
   function initMap() {
     map = L.map("map", { zoomControl: false, scrollWheelZoom: true }).setView([29.951, -90.068], 14);
@@ -296,8 +418,88 @@
       attribution: "&copy; OpenStreetMap contributors",
       maxZoom: 19,
     }).addTo(map);
+    map.createPane("zonesPane").style.zIndex = 360;
+    map.createPane("streetsPane").style.zIndex = 385;
+    map.createPane("labelsPane").style.zIndex = 460;
+    overlaysLayer = L.layerGroup().addTo(map);
     ringsLayer = L.layerGroup().addTo(map);
     markersLayer = L.layerGroup().addTo(map);
+    map.on("zoomend", syncZoomClass);
+    syncZoomClass();
+  }
+
+  function renderMapOverlays() {
+    if (!map || !overlaysLayer) return;
+    overlaysLayer.clearLayers();
+    if (!state.showZones) return;
+
+    for (const z of NOLA_ZONES) {
+      const isActive = state.cluster === z.cluster;
+      const popHtml = `
+        <div class="pop-title" style="color:${z.color}">${esc(z.name)}</div>
+        <div class="pop-meta" style="font-weight:700;color:var(--ink)">${esc(z.vibe)}</div>
+        <div class="pop-meta">${esc(z.verdict)}</div>
+        <div class="pop-acts">
+          <button type="button" class="pop-btn ${isActive ? "sec" : ""}" data-filter-cluster="${esc(z.cluster)}">${isActive ? "Show all areas" : `Filter to ${esc(z.cluster)}`}</button>
+        </div>
+      `;
+      L.polygon(z.coords, {
+        pane: "zonesPane",
+        color: z.color,
+        weight: isActive ? 2.6 : 1.8,
+        dashArray: isActive ? null : "5 5",
+        opacity: isActive ? 0.9 : 0.65,
+        fillColor: z.color,
+        fillOpacity: isActive ? 0.2 : 0.115,
+      }).addTo(overlaysLayer).bindPopup(popHtml, { maxWidth: 260, autoPanPaddingTopLeft: [16, 68], autoPanPaddingBottomRight: [16, 52] });
+
+      const zIcon = L.divIcon({
+        className: "ns-zone-lbl",
+        html: `<span class="zone-chip ${isActive ? "active" : ""}" style="--zc:${z.color}"><i></i>${esc(z.short)}</span>`,
+        iconSize: [0, 0],
+        iconAnchor: [0, 0],
+      });
+      L.marker(z.labelPos, { pane: "labelsPane", icon: zIcon, zIndexOffset: 10 })
+        .addTo(overlaysLayer)
+        .bindPopup(popHtml, { maxWidth: 260, autoPanPaddingTopLeft: [16, 68], autoPanPaddingBottomRight: [16, 52] });
+    }
+
+    for (const s of NOLA_STREETS) {
+      const popHtml = `
+        <div class="pop-title" style="color:${s.color}">${esc(s.name)}</div>
+        <div class="pop-meta" style="font-weight:700;color:var(--ink)">${esc(s.role)}</div>
+        <div class="pop-meta" style="margin-bottom:0">${esc(s.verdict)}</div>
+      `;
+      L.polyline(s.coords, {
+        pane: "streetsPane",
+        color: "#ffffff",
+        weight: 7,
+        opacity: 0.65,
+        lineCap: "round",
+        lineJoin: "round",
+        interactive: false,
+      }).addTo(overlaysLayer);
+
+      L.polyline(s.coords, {
+        pane: "streetsPane",
+        color: s.color,
+        weight: 4,
+        opacity: 0.86,
+        dashArray: s.dash || null,
+        lineCap: "round",
+        lineJoin: "round",
+      }).addTo(overlaysLayer).bindPopup(popHtml, { maxWidth: 250, autoPanPaddingTopLeft: [16, 68], autoPanPaddingBottomRight: [16, 52] });
+
+      const sIcon = L.divIcon({
+        className: "ns-street-lbl",
+        html: `<span class="street-chip" style="--sc:${s.color}">${esc(s.name)}</span>`,
+        iconSize: [0, 0],
+        iconAnchor: [0, 0],
+      });
+      L.marker(s.labelPos, { pane: "labelsPane", icon: sIcon, zIndexOffset: 20 })
+        .addTo(overlaysLayer)
+        .bindPopup(popHtml, { maxWidth: 250, autoPanPaddingTopLeft: [16, 68], autoPanPaddingBottomRight: [16, 52] });
+    }
   }
 
   function tabIconName(tab) {
@@ -309,6 +511,7 @@
 
   function renderMap(visiblePlaces, focusId = null) {
     if (!map) return;
+    renderMapOverlays();
     markersLayer.clearLayers();
     ringsLayer.clearLayers();
     Object.keys(markerById).forEach((k) => delete markerById[k]);
@@ -380,7 +583,7 @@
       `;
       const m = L.marker([p.lat, p.lon], { icon, zIndexOffset: isBase ? 1000 : inCurrent ? 500 : 100 })
         .addTo(markersLayer)
-        .bindPopup(popHtml, { maxWidth: 260 });
+        .bindPopup(popHtml, { maxWidth: 260, autoPanPaddingTopLeft: [16, 68], autoPanPaddingBottomRight: [16, 52] });
       markerById[p.id] = m;
     }
   }
@@ -1266,6 +1469,13 @@
       state[el.dataset.flt] = !state[el.dataset.flt];
       renderAll();
       renderFilterChips();
+    } else if ((el = t("[data-filter-cluster]"))) {
+      const target = el.dataset.filterCluster;
+      state.cluster = state.cluster === target ? "all" : target;
+      if (map) map.closePopup();
+      if (!isDesktop() && state.mapOpen) openMobileMap(false);
+      renderAll();
+      showToast(state.cluster === "all" ? "Showing all areas" : `Filtered to ${state.cluster}`);
     } else if ((el = t("[data-cluster]"))) {
       state.cluster = el.dataset.cluster;
       renderAll();
@@ -1321,6 +1531,10 @@
       if (assign) assignSlot(assign.dataset.assign, assign.value);
     });
 
+    document.getElementById("chkZones").addEventListener("change", (e) => {
+      state.showZones = e.target.checked;
+      renderMapOverlays();
+    });
     document.getElementById("chkAllPins").addEventListener("change", (e) => {
       state.showAllPins = e.target.checked;
       renderMap(getFilteredPlaces());
